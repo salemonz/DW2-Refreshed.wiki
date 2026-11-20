@@ -36,13 +36,6 @@ The **Refreshed** mods give *Distant Worlds 2* a new look and clearer informatio
 |---|---|---|
 | [Refreshed Resources](Refreshed-Resources) | New art for every resource, on colored backgrounds that tell you what each one does for your colonies. | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3130622140) |
 
-### Retired
-
-| Mod | Status |
-|---|---|
-| [Refreshed Ship Symbols](Refreshed-Ship-Symbols) | Replaced by [Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays). Still works, no longer updated. |
-
-
 ## Guides
 
 - [Installing](Installing): Steam, without Steam, or by hand, and how to update and remove mods

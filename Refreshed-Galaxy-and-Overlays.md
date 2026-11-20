@@ -199,7 +199,7 @@ The first switch turns the whole group off and brings back the game's own overla
 **Refreshed mods**
 
 - [Refreshed Planets and Stars](Refreshed-Planets-and-Stars) covers planets, stars up close and system skies. This mod covers the galaxy map. They pair well and either works alone. With both installed, they share one shader compile window at startup.
-- [Refreshed Ship Symbols](Refreshed-Ship-Symbols) is retired and replaced by this mod. With both installed, this mod's symbols are used while "A symbol for every ship role" is on. Turn that setting off to see Ship Symbols' art instead.
+- Refreshed Ship Symbols is retired and replaced by this mod. With both installed, this mod's symbols are used while "A symbol for every ship role" is on. Turn that setting off to see Ship Symbols' art instead.
 
 **Other mods**
 

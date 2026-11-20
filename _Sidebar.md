@@ -23,9 +23,6 @@
 **Colonies**
 - [Resources](Refreshed-Resources)
 
-**Retired**
-- [Ship Symbols](Refreshed-Ship-Symbols)
-
 **Links**
 - [Releases](https://github.com/salemonz/DW2-Refreshed/releases)
 - [Report a problem](https://github.com/salemonz/DW2-Refreshed/issues)

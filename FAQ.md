@@ -13,7 +13,7 @@ Yes, all of them. A few changes only apply to things created afterwards (for exa
 Most can be removed safely. Check the mod's page before removing one mid-game.
 
 **Do I need Steam?**
-No. Install from DW2 Mod Launcher's **Browse Mod Catalog**, or download from [Releases](https://github.com/salemonz/DW2-Refreshed/releases). See [Installing](Installing).
+No. Install from DW2 Mod Launcher's **Browse Mod Catalog**, or download from [Releases](https://github.com/salemonz/DW2-Refreshed/releases). See [Installing](Installing). The one exception for now is [Refreshed Resources](Refreshed-Resources): the catalog doesn't list art-only mods yet, so it's on Steam only.
 
 **Why do they need DW2 Mod Launcher?**
 Most of the mods include code that changes how the game draws and behaves, beyond what data files alone can do. The launcher loads that code, applies the mods' data changes cleanly and holds their settings. Refreshed Resources is art only and also works from the game's own Modifications menu.

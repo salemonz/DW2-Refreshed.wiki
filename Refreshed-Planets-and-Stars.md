@@ -1,0 +1,175 @@
+**Planets, stars and skies redone up close: real-looking worlds, glowing lava, living city lights and blazing stars.**
+
+## At a glance
+
+- **Current version:** 1.3.3
+- **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
+- **What it touches:** visual only. Nothing changes gameplay.
+- **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
+- **Requires:** [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases) (1.0.41 or newer for the setting pictures and grayed-out settings). Tested with Distant Worlds 2 version 1.3.8.4.
+- **First launch:** after installing or updating, the game starts on its own shaders while the mod's compile in the background (about 20 seconds on a recent PC). A small "Compiling shaders" window shows the progress, and each part switches over as soon as it's ready. Later launches are normal.
+
+**Looking for the galaxy map?** The galaxy backdrop, nebulae, star dots, territory, pirate zones and system names are now their own mod, [Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays). Without it the galaxy map shows the game's own look.
+
+## What it does
+
+Everything is drawn by new shaders, generated on the fly from each planet's own data, so every world in your galaxy looks different and nothing is a reused texture. Every part has its own setting and falls back to the game's own look when you turn it off.
+
+### Planets
+
+The base game (left) and Refreshed (right), same planet, same view:
+
+![The same planet in the base game and with the mod](https://i.imgur.com/NYkJuKJ.jpeg)
+
+- **Real surfaces.** Biomes follow the climate: forests, deserts, tundra and ice caps where they belong, mountain ranges, smooth deep oceans with lighter shallows, and rivers traced downhill once per planet so they join, never loop and reach seas and lakes. Hills and valleys catch the sunlight.
+- **Lava worlds.** Dark rough terrain with broad regions of cooling lava, wisps of hotter lava, lava lakes and yellow-white hot spots. Ash plumes rise over the lava and glow orange from the light of the surface lava.
+- **Clouds and weather.** Three cloud layers with shadows, and broad storms that build, mature and thin out. Ocean worlds see the most storms and deserts only the odd weak one. Clouds never repeat. Turn cover up or down, or off, in the settings.
+- **Thinner atmospheres.** A bright rim on the day side and a warm twilight band, fading out like real air.
+- **City lights driven by population.** Lights grow from a capital region as a world fills up and shrink when it empties, in each people's own color and settlement pattern, along coasts and rivers, with dark regions left even on crowded worlds.
+- **Auroras** around the poles on the night side, colored by each world's air, brighter around active stars. Brightness, size, height and how many worlds have them are all adjustable.
+- **Bombardment leaves scars.** Fires spread after each strike and die down within months; charred land stays until the planet is repaired.
+- **Gas giants and rings.** Many belts and zones with sheared edges, blue-green ice giants, brown dwarfs glowing through their clouds, and Saturn-, Jupiter- or Uranus-like rings shadowed by their planet.
+- **Other worlds:** Io-like sulphur worlds, cratered airless moons, and icy moons with long blue fractures and ridges like Saturn's moon Enceladus.
+
+**Rivers, ice and auroras.** A tundra world with rivers traced downhill, frozen lakes and an aurora over the night side.
+
+![A tundra world with rivers, frozen lakes and an aurora](https://i.imgur.com/MQfjy9l.jpeg)
+
+**Lava worlds.** Regions of cooling lava and hot lakes on dark rock, under drifting ash.
+
+![A lava world](https://i.imgur.com/pcmEIFc.jpeg)
+
+**Sulphur worlds** look like Io: sulphur plains, ringed calderas and white frost.
+
+![A sulphur world](https://i.imgur.com/IXvcysV.jpeg)
+
+**Gas giants.** Sheared belts and zones on a brown dwarf, and an ice giant's soft blue haze.
+
+![A brown dwarf with sheared belts](https://i.imgur.com/qJdMcv9.jpeg)
+
+![An ice giant](https://i.imgur.com/gIzGXgi.jpeg)
+
+**Bombardment.** A planet under bombardment: fire fronts burning across the land, charred ground behind them.
+
+![A planet under bombardment](https://i.imgur.com/qK7ry4b.jpeg)
+
+### Stars and skies
+
+- **Stars up close:** a blinding disc with a churning surface and a soft haze in the star's color, each type told apart; neutron stars with twin beams.
+- **Black holes** with a black shadow, a thin photon ring and a hot accretion disc bent over the top by gravity.
+- **System skies:** faint wispy nebulae colored by where the system sits in the galaxy, with sparse pinpoint stars, so the system itself stays the focus.
+- **Your own sky.** Nebula brightness, star brightness and star count are adjustable down to a pure black sky.
+
+![A star up close](https://i.imgur.com/I2NFL43.jpeg)
+
+![A black hole](https://i.imgur.com/LXIg9Dh.jpeg)
+
+![A system sky](https://i.imgur.com/ZQfVifm.jpeg)
+
+### Main menu
+
+A framed planet vista (a crescent world with city lights, an ice, volcanic or desert world, or an icy moon) drifting slowly under a yellow star, instead of a random planet with a station in the camera's face.
+
+![A main menu vista](https://i.imgur.com/yLwxOlh.jpeg)
+
+## Settings
+
+Open the DW2 Mod Launcher, select Refreshed Planets and Stars and open its mod settings. Settings apply the next time you start the game. In launcher 1.0.41 or newer, hover a setting to see a picture of what it does, and settings that need another one are grayed out while that one is off.
+
+Every on/off switch falls back to the game's own look when you turn it off.
+
+### Stars and skies
+
+| Setting | Options | Default | What it does |
+|---|---|---|---|
+| Stars up close | On or off | On | New look for stars in the System and Location views: a blinding near-white disc with darker edges, a churning surface and a corona in the star's color. |
+| Star colors by type | On or off | On | Truer star colors by type in the System and Location views: deep red dwarfs, orange giants, warm yellow-white main sequence, bluish white dwarfs and blue giants. The galaxy map's star colors are in [Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays). |
+| Realistic black holes | On or off | On | Black holes with a real black shadow, a thin bright photon ring and a hot accretion disc whose far side is bent up over the hole by its gravity. |
+| Realistic system skies | On or off | On | The sky behind planets and ships: wispy nebulae with dust lanes in colors from where the system sits in the galaxy (warm near the core, blue-white in the arms, the glow of nearby nebulae), and crisp pinpoint stars. |
+| Sky nebulae | None, Normal, Bright | Normal | How bright the nebula clouds in the sky are. None gives a black sky. Needs realistic system skies. |
+| Background stars | None, Normal, Dense, Bright | Normal | The stars in the sky behind planets and ships. Dense: twice as many. Bright: the same stars, brighter. The game's own star field setting also counts. Needs realistic system skies. |
+
+### Planets
+
+| Setting | Options | Default | What it does |
+|---|---|---|---|
+| Realistic planet surfaces | On or off | On | Rocky worlds with mixed biomes, polar ice that varies by planet, ocean shallows and sun glint, rivers traced downhill, terrain relief, lava worlds, Io-like sulphur worlds, cratered airless worlds, and scars where planets were bombarded. |
+| City lights by population | On or off | On | Night-side city lights that grow from a capital region as population rises and shrink when it falls, in each people's own color and settlement pattern, following coasts and rivers and avoiding mountains, ice, deserts and lava. Needs realistic planet surfaces. |
+| Realistic planet atmospheres | On or off | On | A thin atmosphere that fades out like real air: a bright rim on the day side, a warm twilight band and nothing on the night side. |
+| Auroras | On or off | On | Glowing aurora curtains around the poles on the night side, colored by each world's air and brighter around active stars. Needs realistic atmospheres. |
+| Aurora reach | Polar, Normal, Wide | Normal | How far the aurora ovals reach from the poles. Normal is about 70 degrees latitude; Wide reaches well toward the equator. Needs auroras. |
+| Realistic planet clouds | On or off | On | Clouds close to the ground, with storm systems, thunderstorms with lightning (most on ocean worlds), volcanic ash plumes over lava worlds, slow drifting motion and matching cloud shadows. |
+| Cloud cover | None, Clearer, Normal, Heavy | Normal | How cloudy planets are. None: no clouds at all (and no lightning). Needs realistic planet clouds. |
+| Realistic gas giants | On or off | On | Gas giants with many belts and zones, jets that shear the band edges into curls and soft mottled poles; ice giants as smooth blue-green haze; brown dwarfs glowing through their clouds. Each planet keeps its own colors. |
+| Realistic planet rings | On or off | On | Saturn-like bright rings with gaps and fine ringlets, thin dusty Jupiter-like rings, or a few dark Uranus-like ringlets; lit by the sun and shadowed by the planet. |
+
+### Main menu
+
+| Setting | Options | Default | What it does |
+|---|---|---|---|
+| Main menu vistas | On or off | On | The main menu shows a framed planet vista from a proper distance, instead of a random planet and station right in front of the camera. |
+
+### Fine-tuning
+
+Exact strengths, used only with **Fine-tune by hand** on. The sliders are grayed out while it's off. They replace the Sky nebulae, Background stars, Cloud cover and Aurora reach choices, and start from Normal (1 is the designed look).
+
+| Setting | Range | Default | What it does |
+|---|---|---|---|
+| Fine-tune by hand | On or off | Off | Use the sliders below instead of the named choices. |
+| Sky nebula brightness | 0 to 2 | 1 | How bright the nebula clouds in the sky are. 0 gives a black sky. Needs realistic system skies. |
+| Sky star brightness | 0 to 3 | 1 | How bright the background stars in the System and Location views are. 0: no stars. Needs realistic system skies. |
+| Sky star count | 0 to 2 | 1 | How many background stars the System and Location views show. 0: none. The game's own star field setting also counts. Needs realistic system skies. |
+| Cloud cover amount | 0 to 1.5 | 1 | How cloudy planets are. 0.5 is noticeably clearer; 0 means no clouds at all (and no lightning). Needs realistic planet clouds. |
+| Lightning brightness | 0 to 2 | 1 | How bright thunderstorm and ash lightning flashes are on the night side. 0: no lightning. Needs realistic planet clouds. |
+| Aurora brightness | 0 to 3 | 1 | How bright auroras are. 0: none. |
+| Planets with auroras | 0 to 1 | 1 | Share of planets that have auroras: 1 is every world whose air can glow, 0.5 about half of them. The same planets keep theirs. |
+| Star activity | 0 to 2 | 1 | How much the star matters: active stars (red dwarfs, neutron stars, blue giants) drive brighter auroras, quiet white dwarfs fainter ones. 0 makes every star alike; 2 doubles the difference. |
+| Aurora oval size | 0.5 to 2 | 1 | How far the aurora ovals reach from the poles. 1 is about 70 degrees latitude; higher reaches further toward the equator. |
+| Aurora curtain height | 0.5 to 2.5 | 1 | How tall the aurora curtains rise above the ground. |
+
+If you changed the sliders in a version before 1.3.0, your values stay in use until you pick one of the named choices.
+
+## Compatibility
+
+- **[Refreshed Lighting](Refreshed-Lighting):** pairs well. This mod looks right on the game's own lighting and best with Refreshed Lighting.
+- **[Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays):** the galaxy map half of what used to be this mod. Use both for the full look. With both installed, they share one "Compiling shaders" window on first launch.
+- **[Refreshed Visual Effects](Refreshed-Visual-Effects):** no overlap.
+- **DW2-XL:** works with it, including its extra planet and star types.
+- **Control The Stars:** works with it. Its star density and nebula settings apply to this mod's skies too.
+- **Conflicts:** a mod that also replaces planet, star or sky shaders will conflict.
+- **Load order:** no special order needed.
+
+## Troubleshooting
+
+- **The first launch looks like the base game for a while:** that's the shaders compiling in the background. Wait for the "Compiling shaders" window to finish (about 20 seconds on a recent PC). Later launches are normal.
+- **The galaxy map looks like the base game:** the galaxy map is now [Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays). Install that mod too.
+- **The sky is black or has no stars:** check **Sky nebulae** and **Background stars**, the game's own star field setting, and Control The Stars' settings if you use it.
+- **Frame rate drops up close to planets:** close-ups cost about 0.5 to 1.5 ms per frame, ocean worlds the most. Turning off **Realistic planet clouds** or setting **Cloud cover** lower helps the most on ocean worlds.
+- **One part looks wrong:** turn that part's switch off to get the game's own look for it while you report the problem.
+
+For general steps, see [Troubleshooting](Troubleshooting).
+
+## Version history
+
+**1.3.3 (2026-11-18)**
+- Main menu: planets have their atmosphere again (the mod had hidden it there), with auroras kept faint so they don't take over the view.
+- Main menu: the star is always a yellow Class G star, so giant and supergiant stars no longer crowd or cut into the view.
+
+**1.3.2 (2026-11-17)**
+- US spelling on the mod page and in the mod's messages.
+
+**1.3.1 (2026-11-16)**
+- The main menu no longer shows gas giants: their bands shimmered as the view drifted. In their place, a new vista: an icy moon with its fractures and ridges.
+- Main menu: moons no longer peek out from behind the menu panel; the view turns until they are clear of it.
+
+**1.3.0 (2026-11-15)**
+- Simpler settings: Sky nebulae, Background stars, Cloud cover and Aurora reach are now named choices (like None, Normal, Bright) instead of number sliders. Hover any setting in the launcher to see a picture of what it does.
+- Settings that need another one now gray out while it is off: the sky choices need realistic system skies, city lights need realistic surfaces, auroras need realistic atmospheres, cloud cover needs realistic clouds.
+- The exact sliders are still there under "Fine-tune by hand". If you changed any of them before, your values stay in use until you pick one of the new choices.
+- The pictures and grayed-out settings need DW2 Mod Launcher 1.0.41 or newer; older launchers show the settings without them.
+- The mod page text is updated for the new settings.
+
+**1.2.3 (2026-11-15)**
+- Icy moons redone after Saturn's moon Enceladus: bright white ice with long, curving ice-blue fractures, belts of parallel ridges and fine glacier-like wrinkles beside them, thin cracks across the surface, and fewer craters on the young, ridged plains.
+
+Older versions are listed on the [Releases](https://github.com/salemonz/DW2-Refreshed/releases) page.

@@ -1,0 +1,33 @@
+**[DW2 Refreshed](Home)**
+
+**Guides**
+- [Installing](Installing)
+- [Mod Settings](Mod-Settings)
+- [Compatibility](Compatibility)
+- [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
+
+**Ships and battles**
+- [Lighting](Refreshed-Lighting)
+- [Visual Effects](Refreshed-Visual-Effects)
+- [Shipset Colors](Refreshed-Shipset-Colors)
+
+**Galaxy and planets**
+- [Galaxy and Overlays](Refreshed-Galaxy-and-Overlays)
+- [Planets and Stars](Refreshed-Planets-and-Stars)
+
+**Empires and ground war**
+- [Flags](Refreshed-Flags)
+- [Ground Units](Refreshed-Ground-Units)
+- [Troop Symbols](Refreshed-Troop-Symbols)
+
+**Colonies**
+- [Resources](Refreshed-Resources)
+
+**Retired**
+- [Ship Symbols](Refreshed-Ship-Symbols)
+
+**Links**
+- [Releases](https://github.com/salemonz/DW2-Refreshed/releases)
+- [Report a problem](https://github.com/salemonz/DW2-Refreshed/issues)
+- [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher)

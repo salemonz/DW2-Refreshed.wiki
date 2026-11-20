@@ -1,0 +1,156 @@
+**Combat visuals you can read at a glance: shields that shimmer when hit and shatter when they fail, armor damage you can see, ships that die in stages, and strike craft trails you can follow.**
+
+## At a glance
+
+- **Current version:** 1.0.17
+- **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
+- **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
+- **Saves:** safe to add to a game in progress. Works on new games and existing saves.
+- **Requires:** [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases). Tested with Distant Worlds 2 version 1.3.8.4.
+
+## What it does
+
+In the base game every hit aims at the exact center of a ship, shields fizzle in the center of the ship, and most battles come down to thick colored beam bars and random fireballs. This mod rebuilds combat visuals so you can read a battle at a glance: who's shielded, who's burning, what's firing, and what's about to die.
+
+Nearly everything is drawn by new shaders written for this mod, and it covers all 463 ship and station models in the game. Inspired by EVE Online, X4, Homeworld, Starsector and Star Trek.
+
+Every comparison below is the same scene with the mod off (left) and on (right).
+
+![The same battle with the mod off and on](https://i.imgur.com/54i6X1V.jpeg)
+
+### Shields
+
+- **A real shield shell.** Every hull gets a closed shell shaped to it, near invisible until struck.
+- **Shots stop at the shield.** Beams, bolts and missiles end on the shell while it's up, with a shimmer where they struck.
+- **Missed shots don't just end.** They keep flying and fade out past their target.
+- **Five shimmer styles,** each with its own color and character: early shields in crude amber, mainline shields in watery cyan, advanced shields in oily violet, rippling green or glassy silver.
+
+![Shield shimmer where shots strike](https://i.imgur.com/V53Iqao.gif)
+
+**Shield collapse.** The shell shatters into shards when it fails, and shots reach the hull until it recharges.
+
+![A shield shattering into shards](https://i.imgur.com/ybS1tgX.gif)
+
+### Hits
+
+- **Hits spread across the hull.** Each shot lands at its own point instead of at the ship's center.
+- **Armor burns.** Hits leave heated patches that cool from orange to red, so you can see armor damage happening.
+- **Missile craters** with a scorched middle and a glowing torn edge.
+- **Different weapons, different hits.** Energy bolts pop, kinetic slugs glance off shields in a white spark, and beams hold a bright contact point.
+
+### Weapons
+
+- **Beams:** thin lances with a white-hot core instead of thick colored bars. Each family fires differently: pulsing lasers, racing rail streams, flickering lances. They start at the turret, with a small muzzle glow.
+- **Bolts:** 52 direct-fire weapons in six styles that climb with tech level, from plain kinetic needles and energy bolts up to darts, comets and exotic shapes.
+- **Missiles:** a hot engine streak and a thin smoke trail along the path they actually fly, so you can watch a salvo leave the tubes and curl onto its target. They pop when shot down.
+
+![A missile salvo with engine streaks and smoke trails](https://i.imgur.com/BnfUoSs.gif)
+
+- **Energy torpedoes:** 43 weapons in five looks: Flare, Star, Rays, Vortex and Tendrils. Volatile packets of energy barely held together. They break up in sparks when shot down.
+
+![Energy torpedoes in flight](https://i.imgur.com/6JzKhZJ.gif)
+
+### Ships
+
+**Engine plumes.** Short and bright, white-hot at the nozzle with each engine family's color, instead of long pale ribbons.
+
+![New engine plumes](https://i.imgur.com/bNtAMvz.gif)
+
+**Warp** (Star Trek inspired). Ships stretch along their heading into a flash, then snap back on arrival, in the color of their drive.
+
+![A ship warping out](https://i.imgur.com/6B5KNB5.gif)
+
+**Strike craft trails** (Homeworld inspired). Fine engine ribbons and flares, so you can find fighters in a battle and tell them from missile smoke.
+
+![Strike craft with engine trails](https://i.imgur.com/aEsrsGd.gif)
+
+**Running lights** (EVE Online inspired). Soft strobes in place of solid dots, with flashing patterns by race. They fade away at distance.
+
+![Running lights strobing on a ship](https://i.imgur.com/NCOhskK.gif)
+
+### Stations
+
+**Docking lanes.** Every docking bay gets a lane of faint lights in space along its approach, so you can see where ships come and go.
+
+- **Each race has its own lanes:** colors, one to three rows of chase lights, and rhythm.
+- **Parking spots:** ships docked out in open space sit over a small box of lights flashing in unison.
+- **Station running lights:** Ackdarian, Haakonish and pirate stations, which had none, now have running lights in their race's colors and flash patterns. Derelict stations stay dark.
+
+![Docking lanes at a station](https://i.imgur.com/ZHxKFPK.gif)
+
+### Damage
+
+The lava-core look is gone. Hulls scorch with blackened sections that keep their panel detail, burn through in patches, and carry thin red-orange edges that glow during battle and cool afterward.
+
+![Hull damage on a ship](https://i.imgur.com/7PVOClE.gif)
+
+### Death
+
+Ships no longer just vanish in one fireball. They die in stages.
+
+- **The lead-up.** Small explosions chain across the hull and quicken, up to 16 on stations and capital ships, while the wreck drifts on.
+- **The finale.** The hull goes in a full-size fireball, with a thin energy shockwave running far out and fading.
+- **Scaled by size,** from about a second on a small ship to over three on a station.
+- **Less explosion noise.** The constant fireballs from ordinary hits are gone. Shield shimmer and armor burns already show when a ship or station is taking hits.
+
+![A ship dying in stages](https://i.imgur.com/W9ndWdt.gif)
+
+### Construction
+
+Ships don't pop in fully formed under a gray construction grid. They start as open space and build out from the stern in uneven blocks, with islands ahead of the work and holes left behind it. Bare gray frame comes first, finished hull follows, and the running lights come on when it's done.
+
+![A ship partly built](https://i.imgur.com/aPwwGCS.jpeg)
+
+![A ship building out from the stern](https://i.imgur.com/DXsStii.gif)
+
+![A ship near the end of construction](https://i.imgur.com/wK09Qbb.jpeg)
+
+### At any zoom
+
+Effects are built to read from fleet view as well as up close. Beams, missiles and engines thin to fine lines of light in the distance instead of swelling into blobs.
+
+### Credits
+
+Lead-up explosion art comes from Distant Worlds: Universe. Finale fireballs are the game's own. Everything else was made for this mod.
+
+## Settings
+
+Refreshed Visual Effects has no player settings. Enable it in the DW2 Mod Launcher and every effect is on.
+
+## Compatibility
+
+- **[Refreshed Lighting](Refreshed-Lighting):** pairs well. Shields, beams and engines read clearly against its darker scene.
+- **[Refreshed Planets and Stars](Refreshed-Planets-and-Stars):** no overlap. Weapon fire and death explosions draw correctly over planet rings.
+- **Other mods:** tested alongside a list of 23 mods with no conflicts. Troop Logistics works with it, and Settings Keeper is not needed.
+- **Weapons from other mods:** weapons that use the game's stock bolt art should pick up a matching style, but that hasn't been tested.
+- **Conflicts:** a mod that replaces the same shaders will conflict.
+- **Load order:** no special order needed.
+
+## Troubleshooting
+
+- **Engine plumes look like the game's own and the game's status line shows a warning:** the mod's art files didn't load. Unsubscribe and resubscribe on the Workshop (or reinstall the mod folder), then restart the game.
+- **Frame rate drops in big fights:** expected to a degree. The effects cost roughly 5 ms a frame in a 200-ship fight.
+- **Weapon effects missing:** make sure you're on the latest version and that no other mod replaces the same weapon or shield shaders.
+
+For general steps, see [Troubleshooting](Troubleshooting).
+
+## Version history
+
+**1.0.17 (2026-11-19)**
+- Stations that had no running lights (Ackdarian, Haakonish and pirate stations) now have them, placed along their outer hulls like other races' stations, in their race's colors and flash patterns. Derelict stations stay dark.
+
+**1.0.16 (2026-11-19)**
+- Ship death explosions stay where the ship died when you pan the camera, instead of drifting along with the view.
+- Ship death explosions now show over planet rings behind them, instead of being painted over by the ring.
+
+**1.0.15 (2026-11-17)**
+- US spelling on the mod page.
+
+**1.0.14 (2026-11-15)**
+- Docking lanes: every station with docking bays now has faint lights in space marking each bay's approach, styled differently for each race. While a ship arrives or leaves, a chase runs along the lane toward the bay or away from it.
+- Ships parked in open space beside a station get a box of lights flashing under them.
+
+**1.0.13 (2026-11-13)**
+- Fixes an error that could occur in big battles, which briefly let shots pass through shields for a frame.
+
+Older versions are listed on the [Releases](https://github.com/salemonz/DW2-Refreshed/releases) page.

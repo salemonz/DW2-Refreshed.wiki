@@ -15,6 +15,7 @@
 **Galaxy and planets**
 - [Galaxy and Overlays](Refreshed-Galaxy-and-Overlays)
 - [Planets and Stars](Refreshed-Planets-and-Stars)
+- [Orbital Traffic](Refreshed-Orbital-Traffic)
 
 **Empires and ground war**
 - [Flags](Refreshed-Flags)

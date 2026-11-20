@@ -22,6 +22,7 @@ The **Refreshed** mods give *Distant Worlds 2* a new look and clearer informatio
 |---|---|---|
 | [Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays) | A better-looking galaxy, plus map overlays, ship symbols and panels that say more and stay out of the way. | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109) |
 | [Refreshed Planets and Stars](Refreshed-Planets-and-Stars) | Planets, stars and skies redone up close: real-looking worlds, glowing lava, city lights, blazing stars. | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190) |
+| [Refreshed Orbital Traffic](Refreshed-Orbital-Traffic) | Developed worlds come alive: civilian craft stream between traffic hubs in low orbit, to your spaceports and in and out of warp, styled for every race. | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3842774959) |
 
 ### Empires and ground war
 

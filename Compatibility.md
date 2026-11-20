@@ -10,6 +10,7 @@ Each Refreshed mod works on its own, and they're made to work together. You neve
 | [Lighting](Refreshed-Lighting) + [Planets and Stars](Refreshed-Planets-and-Stars) | Planets and Stars looks right without Lighting and best with it. |
 | [Planets and Stars](Refreshed-Planets-and-Stars) + [Galaxy and Overlays](Refreshed-Galaxy-and-Overlays) | Planets and Stars covers planets, stars up close and skies; Galaxy and Overlays covers the galaxy map. Together they share one shader compile at startup. |
 | [Flags](Refreshed-Flags) + [Shipset Colors](Refreshed-Shipset-Colors) | Partners. Flags has the Empire Color button and Shipset Colors the Ship Color button next to it. Update both together. |
+| [Orbital Traffic](Refreshed-Orbital-Traffic) + [Planets and Stars](Refreshed-Planets-and-Stars) or [Lighting](Refreshed-Lighting) | Pairs well: the traffic sits just above Planets and Stars' atmospheres and is lit by the same star light. Works alone too. |
 
 
 | [Resources](Refreshed-Resources) | Doesn't overlap any other Refreshed mod. |

@@ -1,0 +1,100 @@
+**Developed worlds come alive: small civilian craft stream between traffic hub stations in low orbit, down to the planet, out to your spaceports, and in and out of warp.**
+
+![Craft round an Ackdarian traffic hub over an ocean world](https://i.imgur.com/sIfGkXO.gif)
+
+## At a glance
+
+- **Current version:** 0.9.0
+- **Steam Workshop:** [Refreshed Orbital Traffic](https://steamcommunity.com/sharedfiles/filedetails/?id=3842774959)
+- **What it touches:** visual only. No real ships, nothing to select, nothing that changes gameplay or game data.
+- **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
+- **Requires:** the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases), 1.0.41 or newer to see the setting pictures.
+- **Tested with:** Distant Worlds 2 version 1.3.8.4.
+
+## What it does
+
+Zoom in on a colony of a billion people or more and you'll see:
+
+- **Traffic hubs:** small twin-disc stations just above the atmosphere. Craft fly in and out of the gap between the two discs from any direction.
+- **Streams:** two-way lanes of small craft between every pair of hubs, on gentle arcs round the planet. Traffic is uneven, like real traffic: loose groups with gaps between, craft easing out of a hub, cruising, and slowing to dock.
+- **Down to the planet:** a light stream from each hub to the surface and back.
+- **Your spaceports:** a few streams run between the hubs and the colony's own spaceports, in and out along the edges of a docking bay, leaving the middle to the game's own ships.
+- **Comings and goings:** civilian craft drop out of warp a way out from the planet and fly in to dock at a hub or one of your spaceports; others leave them and warp away, with a short stretch and glow (no flash).
+
+![A Haakonish hub on the horizon, with craft streaming past](https://i.imgur.com/sl6VeCm.jpeg)
+
+Streams fanning out from a hub across the planet:
+
+![Streams of craft fanning out from a Gizurean hub](https://i.imgur.com/rxgT2G4.gif)
+
+### Every race its own
+
+All 14 races with their own ships (the 13 playable races and the Shakturi) have their own hub, styled after their stations: round, square, hexagonal, a star, a triangle, a jellyfish bell, a thorned seed pod, a crowned crag and more. The craft come in three sizes taken from each race's own civilian ships, with a few lit windows and engine glow.
+
+A colony uses its owner's race, so its hubs match the empire's own ships and stations. Pirate colonies use Human hubs and craft.
+
+![The traffic hub of every race](https://i.imgur.com/SbWuxWF.jpeg)
+
+![A Gizurean hub over a desert world](https://i.imgur.com/26pT9Td.jpeg)
+
+### Growth, decline and war
+
+Traffic grows with the colony, in steps:
+
+| Population | Hubs | Craft arriving and leaving (Normal density) |
+|---|---|---|
+| Under 1 billion | none | none |
+| 1 billion | 3 | about 6 |
+| 2.5 billion | 4 | about 9 |
+| 5 billion | 5 | about 13 |
+| 8 billion | 6 | about 18 |
+
+- **Streams thicken** as the colony grows, and each new hub spreads the craft over more streams.
+- **No flicker:** a hub is only taken away when the population falls well below its line.
+- **Built and taken apart:** a new hub is built in a few seconds, filling in from the base. When a colony shrinks, a hub is taken apart.
+- **War:** when a colony is attacked or invaded, no new craft set out, those already flying finish their trips, and traffic picks up again a while after the fighting ends. The hubs stay. A hub lost during the fighting explodes in a small fireball.
+
+### Day and night
+
+Hubs and craft are lit by the system's star and fall into the planet's shadow on the night side, where the hubs' windows and floodlights glow softly. Hubs drift slowly round the planet.
+
+![A Haakonish hub on the night side, over the city lights](https://i.imgur.com/weyh9eT.jpeg)
+
+## Settings
+
+Open the **DW2 Mod Launcher**, select **Refreshed Orbital Traffic**, and open its mod settings. Hover a setting to see a picture of what it does (launcher 1.0.41 or newer). **Settings apply on the next game launch.**
+
+| Setting | Options | Default | What it does |
+|---|---|---|---|
+| Orbital traffic | On, Off | On | Shows civilian traffic and traffic hubs round colonies of a billion people or more, in the planet view. Off: nothing is drawn. |
+| Traffic density | Light, Normal, Busy | Normal | How many craft fly. Light has half as many as Normal; Busy about half again as many. Traffic also grows with the colony's population. |
+| Traffic hubs at most | 3, 4, 5, 6 | 6 | The most traffic hubs a colony gets. Every hub sends craft to every other hub, so more hubs means more streams. Craft arriving and leaving still follow the colony's population. |
+
+## Good to know
+
+- **Kept subtle on purpose:** busy enough to read as life, never covering the planet. Craft are small next to the game's ships and show best zoomed in close. Craft too small to see fade out instead of flickering, and nothing is drawn once you zoom out to the system.
+- **First appearance:** the first time a colony comes into view after launching, the traffic takes a few seconds to appear while its shader compiles in the background.
+- **Performance:** one draw per colony on screen, a small fraction of a millisecond per frame.
+
+## Compatibility
+
+- **Works alone.**
+- **[Refreshed Planets and Stars](Refreshed-Planets-and-Stars):** pairs well. The traffic sits just above its atmospheres and clouds.
+- **[Refreshed Lighting](Refreshed-Lighting):** pairs well. The traffic is lit by the same star light.
+- **DW2-XL:** works with it (same races and ships).
+- **Conflicts:** none known. It draws its own traffic and changes none of the game's ships, stations or shaders.
+
+## Troubleshooting
+
+- **No traffic at all:** the colony needs a billion people or more, and you need to be zoomed in to the planet view. Check that **Orbital traffic** is on, and give it a few seconds after the first colony comes into view.
+- **Traffic stopped:** the colony is under attack or being invaded. Traffic picks up again a while after the fighting ends.
+- **Too busy or too quiet:** change **Traffic density**, or lower **Traffic hubs at most**.
+
+For general steps, see [Troubleshooting](Troubleshooting).
+
+## Version history
+
+**0.9.0 (2026-11-19)**
+- First release, on Steam and in DW2 Mod Launcher's Browse Mod Catalog.
+
+Yes, GenAI is used in my workflow.

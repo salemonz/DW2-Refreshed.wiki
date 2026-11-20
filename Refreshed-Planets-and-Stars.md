@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** 1.3.3
+- **Current version:** 1.3.4
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -150,6 +150,9 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.3.4 (2026-11-19)**
+- Now also available without Steam: install it from DW2 Mod Launcher's Browse Mod Catalog.
 
 **1.3.3 (2026-11-18)**
 - Main menu: planets have their atmosphere again (the mod had hidden it there), with auroras kept faint so they don't take over the view.

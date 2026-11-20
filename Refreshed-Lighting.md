@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** 1.3.1
+- **Current version:** 1.3.2
 - **Steam Workshop:** [Refreshed Lighting](https://steamcommunity.com/sharedfiles/filedetails/?id=3836570075)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -82,6 +82,9 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.3.2 (2026-11-19)**
+- Now also available without Steam: install it from DW2 Mod Launcher's Browse Mod Catalog.
 
 **1.3.1 (2026-11-17)**
 - US spelling in the settings, the mod page and the mod's messages.

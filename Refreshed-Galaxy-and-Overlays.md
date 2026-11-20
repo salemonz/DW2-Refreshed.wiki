@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** 0.9.11
+- **Current version:** 0.9.12
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -223,6 +223,9 @@ The first switch turns the whole group off and brings back the game's own overla
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**0.9.12 (2026-11-19)**
+- Now also available without Steam: install it from DW2 Mod Launcher's Browse Mod Catalog.
 
 **0.9.11 (2026-11-19)**
 

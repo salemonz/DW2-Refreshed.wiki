@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** 1.1.2
+- **Current version:** 1.1.3
 - **Steam Workshop:** [Refreshed Ground Units v2](https://steamcommunity.com/sharedfiles/filedetails/?id=3828649663)
 - **What it touches:** troop art and the screens that show troops. It changes no game data: the images are set in code, not by replacing the troop files.
 - **Existing saves:** safe to add to a running game, including saves started with the old Refreshed Ground Units or without any mod. Safe to remove.
@@ -116,6 +116,10 @@ Troop Logistics has these features too. Each mod draws a feature only while its 
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.1.3** (2026-11-19)
+- Now also available without Steam: install it from DW2 Mod Launcher's Browse Mod Catalog.
+- Mod page: Refreshed Troop Symbols is retired; its pictures are this mod's "Alternate symbols" set.
 
 **1.1.2** (2026-11-17)
 - US spelling in the settings text.

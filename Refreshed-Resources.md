@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** 1.3.0
+- **Current version:** 1.3.2
 - **Steam Workshop:** [Refreshed Resources](https://steamcommunity.com/sharedfiles/filedetails/?id=3130622140)
 - **What it touches:** visual only. It replaces the resource pictures: no data files, no code.
 - **Existing saves:** safe to add to or remove from a running game.
@@ -78,6 +78,9 @@ DW2 loads mod art only when the game starts. After turning the mod on in the gam
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.3.1 and 1.3.2** (2026-11-19)
+- Mod page links to this wiki. Same art as 1.3.0.
 
 **1.3.0** (2026-11-08)
 - Version number corrected: the 1.2.1 update from 2026-10-28 is now 1.3.0. Nothing else changed.

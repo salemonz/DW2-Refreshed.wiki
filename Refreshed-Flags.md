@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** 1.0.0
+- **Current version:** 1.0.1
 - **Steam Workshop:** [Refreshed Flags v2](https://steamcommunity.com/sharedfiles/filedetails/?id=3829956114)
 - **What it touches:** flag art and the flag picker. It changes no game data: the flags live in their own folder, and the picker and editor changes are made in code.
 - **Existing saves:** safe to add to a running game. AI flags change only for empires created afterwards.
@@ -96,6 +96,9 @@ Open the DW2 Mod Launcher, select Refreshed Flags v2 in the mod list and open it
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.1** (2026-11-19)
+- Now also available without Steam: install it from DW2 Mod Launcher's Browse Mod Catalog.
 
 **1.0.0** (2026-11-15)
 - Empire color has moved here from Refreshed Shipset Colors: an Empire Color button right of the flag on the Your Empire and Refugee Fleet pages, with a Flag entry to go back to the flag's color, and the same Flag entry on the Game Editor's Primary Color.

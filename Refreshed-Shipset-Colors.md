@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** 1.2.0
+- **Current version:** 1.2.1
 - **Steam Workshop:** [Refreshed Shipset Colors](https://steamcommunity.com/sharedfiles/filedetails/?id=3833408745)
 - **What it touches:** ship looks only. It doesn't change any game data. The colors live in their own art bundle and everything else is done in code.
 - **Existing saves:** safe to add to a running game (ships stay Default until you pick a color in the Game Editor) and safe to remove (ships go back to Default).
@@ -119,6 +119,9 @@ Open the **DW2 Mod Launcher**, select **Refreshed Shipset Colors**, and open its
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.2.1 (2026-11-19)**
+- Now also available without Steam: install it from DW2 Mod Launcher's Browse Mod Catalog.
 
 **1.2.0 (2026-11-15)**
 

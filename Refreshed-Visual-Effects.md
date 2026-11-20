@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** 1.0.17
+- **Current version:** 1.0.18
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -135,6 +135,9 @@ Refreshed Visual Effects has no player settings. Enable it in the DW2 Mod Launch
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.18 (2026-11-19)**
+- Now also available without Steam: install it from DW2 Mod Launcher's Browse Mod Catalog.
 
 **1.0.17 (2026-11-19)**
 - Stations that had no running lights (Ackdarian, Haakonish and pirate stations) now have them, placed along their outer hulls like other races' stations, in their race's colors and flash patterns. Derelict stations stay dark.

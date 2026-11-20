@@ -98,7 +98,7 @@ Troop Logistics has these features too. Each mod draws a feature only while its 
 ## Compatibility
 
 - **Changes no game data.** The old version replaced the game's troop definition files; this one sets the images in code, so it works alongside other mods that change troops.
-- **[Refreshed Troop Symbols](Refreshed-Troop-Symbols):** pairs well (tested together). This mod draws each race's troop art; Troop Symbols' pictures show up on the battle cards and in the colony panel's troop rows when the "Vanilla symbols" icon style is on.
+- **[Refreshed Troop Symbols](Refreshed-Troop-Symbols) (retired):** this mod's "Alternate symbols" set is the newer version of its art, so you don't need it. If you keep it, its pictures replace the game's symbols everywhere, including the battle cards and the colony panel's troop rows when the "Vanilla symbols" icon style is on.
 - **XL:** works with it, and adds art for XL's militias, advanced armor, battle droids and battlebots.
 - **Troop Logistics:** both mods can draw the colony summary's troop rows, its characters and artifacts row, and the troop icons, with the same settings in each. Turn a feature off in one mod to let the other draw it. With both on, the mod later in the load order does it. Troop Logistics brings its own stack click and pickup arrows to its rows. While Troop Logistics draws the troop rows, this mod's icon choice applies only with Troop Logistics' "Full color icons in the summary panel" setting off.
 - **Other launcher mods:** marked as compatible in the DW2 Mod Launcher with Troop Logistics, Coherent R&D, Freighter Logistics, Diplomatic Corps and Ship Logistics. They share some interface hooks with this mod, each acting on its own items, so the launcher doesn't warn about them.

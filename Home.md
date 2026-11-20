@@ -29,7 +29,6 @@ The **Refreshed** mods give *Distant Worlds 2* a new look and clearer informatio
 |---|---|---|
 | [Refreshed Flags](Refreshed-Flags) | Hundreds of new flags for every race, AI empires that fly them, a flag picker that shows them all, and flag changes mid-game. | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3829956114) |
 | [Refreshed Ground Units](Refreshed-Ground-Units) | Every race fights with its own ground troops, in full color, on a ground combat screen you can read. | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3828649663) |
-| [Refreshed Troop Symbols](Refreshed-Troop-Symbols) | A symbol for every kind of ground troop: a soldier for infantry, a tank for armor, a mech for titans. | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3181966610) |
 
 ### Colonies
 
@@ -42,6 +41,7 @@ The **Refreshed** mods give *Distant Worlds 2* a new look and clearer informatio
 | Mod | Status |
 |---|---|
 | [Refreshed Ship Symbols](Refreshed-Ship-Symbols) | Replaced by [Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays). Still works, no longer updated. |
+| [Refreshed Troop Symbols](Refreshed-Troop-Symbols) | Replaced by [Refreshed Ground Units](Refreshed-Ground-Units). Still works, no longer updated. |
 
 ## Guides
 

@@ -27,4 +27,4 @@ Each mod's page lists all of its settings with their defaults:
 - [Refreshed Flags](Refreshed-Flags#settings)
 - [Refreshed Ground Units](Refreshed-Ground-Units#settings)
 
-Refreshed Troop Symbols and Refreshed Resources have no settings.
+Refreshed Resources has no settings.

@@ -20,7 +20,7 @@ It gives every kind of ship its own symbol on the galaxy map: a crate for freigh
 
 ![Refreshed Ship Symbols](https://i.imgur.com/E35wHah.png)
 
-Troop symbols are in their own mod, [Refreshed Troop Symbols](Refreshed-Troop-Symbols).
+Troop symbols are in [Refreshed Ground Units](Refreshed-Ground-Units).
 
 ## Keeping this mod's art with Refreshed Galaxy and Overlays
 

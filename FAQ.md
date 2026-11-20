@@ -16,7 +16,7 @@ Most can be removed safely. Check the mod's page before removing one mid-game.
 No. Install from DW2 Mod Launcher's **Browse Mod Catalog**, or download from [Releases](https://github.com/salemonz/DW2-Refreshed/releases). See [Installing](Installing).
 
 **Why do they need DW2 Mod Launcher?**
-Most of the mods include code that changes how the game draws and behaves, beyond what data files alone can do. The launcher loads that code, applies the mods' data changes cleanly and holds their settings. Troop Symbols and Resources are art only and also work from the game's own Modifications menu.
+Most of the mods include code that changes how the game draws and behaves, beyond what data files alone can do. The launcher loads that code, applies the mods' data changes cleanly and holds their settings. Refreshed Resources is art only and also works from the game's own Modifications menu.
 
 **Do they cost frame rate?**
 They're built to keep the cost small. The visual mods' pages note anything measured, and settings for slower graphics cards where there are any.

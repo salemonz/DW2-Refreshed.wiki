@@ -1,6 +1,6 @@
 # Installing
 
-The Refreshed mods need **[DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases)**. It loads the mods' code into the game, applies their changes to the game's data and holds their settings. Install it first. (Two art-only mods, [Troop Symbols](Refreshed-Troop-Symbols) and [Resources](Refreshed-Resources), also work from the game's own Modifications menu, but the launcher is still the easiest way to manage them.)
+The Refreshed mods need **[DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases)**. It loads the mods' code into the game, applies their changes to the game's data and holds their settings. Install it first. ([Refreshed Resources](Refreshed-Resources) is art only and also works from the game's own Modifications menu, but the launcher is still the easiest way to manage it.)
 
 ## 1. Install DW2 Mod Launcher
 
@@ -56,4 +56,4 @@ Uncheck it in the launcher, then unsubscribe on Steam, or right-click it and cho
 
 ## Old versions
 
-Some mods replaced older Steam items: **Refreshed Flags v2** replaces the old Refreshed Flags and the per-race flag mods, **Refreshed Ground Units v2** replaces the old Refreshed Ground Units, and **Refreshed Galaxy and Overlays** replaces Refreshed Ship Symbols. Unsubscribe from the old one first. The mod pages say what happens to your saves.
+Some mods replaced older Steam items: **Refreshed Flags v2** replaces the old Refreshed Flags and the per-race flag mods, **Refreshed Ground Units v2** replaces the old Refreshed Ground Units, and **Refreshed Galaxy and Overlays** replaces Refreshed Ship Symbols. Unsubscribe from the old one first. Refreshed Troop Symbols is retired too, replaced by Refreshed Ground Units v2, but it can stay installed alongside it. The mod pages say what happens to your saves.

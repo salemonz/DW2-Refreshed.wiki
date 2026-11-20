@@ -19,13 +19,13 @@
 **Empires and ground war**
 - [Flags](Refreshed-Flags)
 - [Ground Units](Refreshed-Ground-Units)
-- [Troop Symbols](Refreshed-Troop-Symbols)
 
 **Colonies**
 - [Resources](Refreshed-Resources)
 
 **Retired**
 - [Ship Symbols](Refreshed-Ship-Symbols)
+- [Troop Symbols](Refreshed-Troop-Symbols)
 
 **Links**
 - [Releases](https://github.com/salemonz/DW2-Refreshed/releases)

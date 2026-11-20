@@ -2,9 +2,9 @@
 
 ## At a glance
 
-- **Current version:** 1.3.2
+- **Current version:** 1.3.4
 - **Steam Workshop:** [Refreshed Resources](https://steamcommunity.com/sharedfiles/filedetails/?id=3130622140)
-- **Without Steam:** not yet. The launcher's mod catalog doesn't list art-only mods yet, so this one is on Steam only for now.
+- **Without Steam:** in DW2 Mod Launcher's **Browse Mod Catalog**, or from [Releases](https://github.com/salemonz/DW2-Refreshed/releases). See [Installing](Installing).
 - **What it touches:** visual only. It replaces the resource pictures: no data files, no code.
 - **Existing saves:** safe to add to or remove from a running game.
 - **Requirements:** nothing else. Works with the game's own Modifications menu, and with the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases) if you use it. Tested with Distant Worlds 2 version 1.3.8.0, including the Shakturi and Shadows Rising resources.
@@ -80,7 +80,10 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.3.1 and 1.3.2** (2026-11-19)
+**1.3.4** (2026-11-19)
+- Now also available without Steam, in the launcher's mod catalog. Same art as 1.3.0.
+
+**1.3.1 to 1.3.3** (2026-11-19)
 - Mod page links to this wiki. Same art as 1.3.0.
 
 **1.3.0** (2026-11-08)

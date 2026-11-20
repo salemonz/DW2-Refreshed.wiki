@@ -22,7 +22,7 @@ Steam keeps it up to date.
 
 ### Without Steam (GOG, direct purchase, or by choice)
 
-Every Refreshed mod except [Refreshed Resources](Refreshed-Resources) (Steam only for now) is in the launcher's catalog.
+Every Refreshed mod is in the launcher's catalog.
 
 1. In DW2 Mod Launcher, click **Browse Mod Catalog**.
 2. Search for **Refreshed**, select the mod and install it. If it needs another mod, the launcher can fetch that too.

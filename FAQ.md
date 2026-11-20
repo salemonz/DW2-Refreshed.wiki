@@ -28,7 +28,7 @@ Usually, yes. See [Compatibility](Compatibility).
 Each mod's page lists the game version it was tested with. They're kept up to date as the game updates.
 
 **Is AI used to make them?**
-Some parts of the art are made with help from generative AI.
+Yes, GenAI is used in my workflow.
 
 **Where do I report a bug or suggest something?**
 [Issues](https://github.com/salemonz/DW2-Refreshed/issues). See [Troubleshooting](Troubleshooting#reporting-a-problem) for what to include.

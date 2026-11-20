@@ -4,7 +4,7 @@ The **Refreshed** mods give *Distant Worlds 2* a new look and clearer informatio
 
 **New here?** Start with [Installing](Installing). Something wrong? See [Troubleshooting](Troubleshooting).
 
-> **A note on how they're made:** some parts of these mods are made with help from generative AI.
+> Yes, GenAI is used in my workflow.
 
 ## The mods
 

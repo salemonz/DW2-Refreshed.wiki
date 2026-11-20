@@ -4,7 +4,7 @@
 
 ## At a glance
 
-- **Current version:** 0.9.0
+- **Current version:** 0.9.1
 - **Steam Workshop:** [Refreshed Orbital Traffic](https://steamcommunity.com/sharedfiles/filedetails/?id=3842774959)
 - **What it touches:** visual only. No real ships, nothing to select, nothing that changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -93,6 +93,9 @@ Open the **DW2 Mod Launcher**, select **Refreshed Orbital Traffic**, and open it
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**0.9.1 (2026-11-20)**
+- Fixed: traffic hubs and craft no longer show up among the warp streaks when you follow a ship in hyperspace after it leaves a colony's system.
 
 **0.9.0 (2026-11-19)**
 - First release, on Steam and in DW2 Mod Launcher's Browse Mod Catalog.

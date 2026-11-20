@@ -41,7 +41,7 @@ The **Refreshed** mods give *Distant Worlds 2* a new look and clearer informatio
 | Mod | Status |
 |---|---|
 | [Refreshed Ship Symbols](Refreshed-Ship-Symbols) | Replaced by [Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays). Still works, no longer updated. |
-| [Refreshed Troop Symbols](Refreshed-Troop-Symbols) | Replaced by [Refreshed Ground Units](Refreshed-Ground-Units). Still works, no longer updated. |
+
 
 ## Guides
 

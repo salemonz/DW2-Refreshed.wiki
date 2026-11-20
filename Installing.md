@@ -56,4 +56,4 @@ Uncheck it in the launcher, then unsubscribe on Steam, or right-click it and cho
 
 ## Old versions
 
-Some mods replaced older Steam items: **Refreshed Flags v2** replaces the old Refreshed Flags and the per-race flag mods, **Refreshed Ground Units v2** replaces the old Refreshed Ground Units, and **Refreshed Galaxy and Overlays** replaces Refreshed Ship Symbols. Unsubscribe from the old one first. Refreshed Troop Symbols is retired too, replaced by Refreshed Ground Units v2, but it can stay installed alongside it. The mod pages say what happens to your saves.
+Some mods replaced older Steam items: **Refreshed Flags v2** replaces the old Refreshed Flags and the per-race flag mods, **Refreshed Ground Units v2** replaces the old Refreshed Ground Units, and **Refreshed Galaxy and Overlays** replaces Refreshed Ship Symbols. Unsubscribe from the old one first. The mod pages say what happens to your saves.

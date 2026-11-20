@@ -10,7 +10,7 @@ Each Refreshed mod works on its own, and they're made to work together. You neve
 | [Lighting](Refreshed-Lighting) + [Planets and Stars](Refreshed-Planets-and-Stars) | Planets and Stars looks right without Lighting and best with it. |
 | [Planets and Stars](Refreshed-Planets-and-Stars) + [Galaxy and Overlays](Refreshed-Galaxy-and-Overlays) | Planets and Stars covers planets, stars up close and skies; Galaxy and Overlays covers the galaxy map. Together they share one shader compile at startup. |
 | [Flags](Refreshed-Flags) + [Shipset Colors](Refreshed-Shipset-Colors) | Partners. Flags has the Empire Color button and Shipset Colors the Ship Color button next to it. Update both together. |
-| [Ground Units](Refreshed-Ground-Units) replaces [Troop Symbols](Refreshed-Troop-Symbols) | Ground Units' "Alternate symbols" set is the newer version of Troop Symbols' art. Keep Troop Symbols only if you want its symbols everywhere the game draws troops, including Ground Units' battle cards. |
+
 | [Galaxy and Overlays](Refreshed-Galaxy-and-Overlays) replaces [Ship Symbols](Refreshed-Ship-Symbols) | With both installed, Galaxy and Overlays' symbols are used. Its page explains how to keep Ship Symbols' art instead. |
 | [Resources](Refreshed-Resources) | Doesn't overlap any other Refreshed mod. |
 
@@ -21,7 +21,7 @@ Unsubscribe from these before using the new ones:
 - **Refreshed Flags v2** replaces the old Refreshed Flags and the per-race flag mods. Empires in old saves that used those flags show no flag until you pick one with the Game Editor's Flag button. See [Refreshed Flags](Refreshed-Flags).
 - **Refreshed Ground Units v2** replaces the old Refreshed Ground Units. Old saves keep working.
 - **Refreshed Galaxy and Overlays** replaces Refreshed Ship Symbols.
-- **Refreshed Ground Units v2** also replaces Refreshed Troop Symbols. Troop Symbols can stay installed with it; see its page.
+
 
 ## Other mods
 

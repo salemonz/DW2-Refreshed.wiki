@@ -50,7 +50,7 @@ The game draws most map information as filled, colored shapes on the map surface
 
 Everything gets a small drop shadow so it reads over territory and nebulae.
 
-![Markers and areas on the galaxy map](https://i.imgur.com/VSU8zsS.jpeg)
+![Markers and areas on the galaxy map](https://i.imgur.com/Gfdj2Z7.jpeg)
 
 #### A selection that stays out of the way
 
@@ -72,12 +72,12 @@ Close in, ship symbols draw over the ship models, not under them.
 
 Areas are drawn where they meet the map.
 
-- **Nebula boundaries** (still turned on and off with the game's map overlay button) become exact outlines: storms in the game's key colors with a soft band inside, plain nebulae dotted, overlaps merged, and names on hover. Instead of gray bubbles, you can see whether your fleet's route crosses an ion storm.
+- **Nebula boundaries** (still turned on and off with the game's map overlay button) become exact outlines. Each explored storm is its own disc in a deep shade of its storm color with a crisp edge, so overlapping and nested storms show where their colors mix. Nebulae you haven't explored are faint gray pools with a dashed edge that build up where they overlap; explored plain nebulae are dotted. Hover an outline for its name. Dark Galaxy uses a quieter version. Instead of gray bubbles, you can see whether your fleet's route crosses an ion storm.
 - **Long-range scanner coverage** works the same way: one merged outline instead of white spheres.
 - **Fuel range** is one clean dashed ring with a "Fuel 35/300" label, red when the tank is low.
 - **A selected fleet** gets the same ring, in place of the game's yellow and orange circles. It reaches as far as the fleet's lowest-fuel ship can go, and its label gives that ship's fuel ("Fuel 64% (lowest)").
 
-![Nebula, storm and fuel range outlines](https://i.imgur.com/sMOntIu.jpeg)
+![Nebulae, storms and fuel range](https://i.imgur.com/dpgTTPY.jpeg)
 
 #### Colony rings that tell you something
 
@@ -88,18 +88,18 @@ Areas are drawn where they meet the map.
 
 #### Ship symbols, badges and panels
 
-- **A symbol for every ship role** (27 instead of the game's 9 shapes), sized by class: escorts to capital ships, three freighter sizes, every kind of station. Fleets show their role mark in crisp corner brackets. Station symbols are drawn half again as large as ship symbols.
+- **A symbol for every ship role** (27 instead of the game's 9 shapes), sized by class. Warships are pointed. Civilian ships are pills with their job cut out (a pick for mining, a magnifying glass for explorers, an adult and a child for passengers); freighters, the most common, are hollow with one, two or three crates for small, medium and large. Stations are hexagons with their job's mark (a pick for mining, an umbrella for resorts, an eye for monitoring), and spaceports carry the ship arrow with a ring per size. Fleets show their role mark in crisp corner brackets. Station symbols are drawn half again as large as ship symbols.
 - **Status badges** beside your ships in trouble: boarded, ion-disabled, can't jump, retreating, low or no fuel.
-- **Stations on the badges:** station symbols stay off the galaxy map. The system badge lists them, a diamond marks where your mining stations work, and hovering it (or a planet panel in the system view) lists what they mine.
-- **Resources:** hover a badge to see what else the system holds, faded beside what you mine. On your own systems this shows at all times when the game's Location Badges are set to Detailed. A sparkle after a name marks a super-luxury, or a resource your empire is short of that you don't mine there yet.
-- **Calmer system badges:** faint at rest, never piled up (your systems and capitals win the space), full strength when something's wrong. Alert discs for danger, enemy fleets, invasions and boarding.
+- **Stations on the badges:** station symbols stay off the galaxy map. The system badge lists them, a pick marks where your mining stations work, and hovering it (or a planet panel in the system view) lists what they mine.
+- **Resources:** hover a badge to see what else the system holds, in a gray tray (led by an outline pick) under what you mine. On your own systems this shows at all times when the game's Location Badges are set to Detailed. A sparkle after a name marks a super-luxury, or a resource your empire is short of that you don't mine there yet.
+- **Calmer system badges:** faint at rest, never piled up (your systems and capitals win the space), full strength when something's wrong. Alert discs for danger, enemy fleets, invasions, boarding, plagues (a green virus) and disasters (an ochre volcano); a planet's hover panel names the plague or disaster and how long it has left. Ground strength shows for every empire's colonies as the game shows it: exact for yours and those in sight, the game's estimate otherwise.
 - **This mod's panels for every hover** (ships, fleets, bases, planets, stars, creatures, debris) and quieter planet panels in the system view. They follow the game's User interface size.
 - **Pings** as fixed-size markers: places waiting to be looked at, list items you point at, places a list highlights, and message locations, with an arrow at the screen edge when off screen.
 - **Build buttons and hotkeys** show role symbols instead of tiny hull pictures.
 
-![Ship role symbols](https://i.imgur.com/Y8mpIBV.png)
+![Ship role symbols](https://i.imgur.com/rdXmMSu.png)
 
-![System badges and panels](https://i.imgur.com/VJZ5e2J.png)
+![System badges and panels](https://i.imgur.com/IjJUQX8.png)
 
 ![Hover panels and planet panels](https://i.imgur.com/BRPMh1w.jpeg)
 
@@ -117,6 +117,10 @@ Sizes: **Overlay size** scales everything this mod draws. On top of that, the ga
 |---|---|---|---|
 | Galaxy map look | Bold Galaxy, Dark Galaxy | Bold Galaxy | The overall look of the galaxy map. Bold Galaxy: the galaxy built from its stars with its glow and nebulae, and bold territory with a see-through fill. Dark Galaxy: black space with faint distant stars, no galaxy glow, quiet nebulae, dark territory fills in each empire's color with brighter borders, and brighter map overlays. **Use custom look** (below), when on, replaces either one. Star, ship symbol, name and overlay settings apply with every look. |
 | Overlay size | Normal, Larger, Largest | Normal | Size of everything this mod draws over the map and in its panels: ship symbols and reticles, system badges, planet and hover panels, colony rings and links, map pings, range rings, nebula outlines, and their icons and text. Larger is a quarter bigger, Largest half again as big. |
+| Border width | Thin, Normal, Thick, Thickest | Normal | How thick empire borders are, with Bold or Dark territory. |
+| Border opacity | 0.2 to 2 | 1 | How strong the borders and the glow along them are, relative to the chosen look (Dark Galaxy's are already softer). |
+| Nebula cloud opacity | 0 to 1.5 | 1 | How strong the nebula clouds on the map are: the colored clouds of storms and the dark dust of plain nebulae, relative to the chosen look. 0 hides them. |
+| Nebula Boundaries fill opacity | 0 to 2 | 1 | How strong the filled areas are while the Nebula Boundaries overlay is on: each storm's disc and the pools of unexplored nebulae. The outlines stay. 0 is outlines only. |
 
 ### Custom look
 
@@ -152,7 +156,7 @@ The first switch turns the whole group off and brings back the game's symbols an
 | Setting | Options or range | Default | What it does |
 |---|---|---|---|
 | Use this mod's ship symbols (off: the game's own) | On / Off | On | Off restores the game's ship, station and fleet symbols and its selection ring, whatever the settings below say. |
-| A symbol for every ship role | On / Off | On | Each kind of ship, station and fleet gets its own symbol: warships pointed, civilian ships rounded, stations square, fleets in corner brackets with their role's mark. Space creatures keep the game's symbol. Off: the game's few shared symbols. |
+| A symbol for every ship role | On / Off | On | Each kind of ship, station and fleet gets its own symbol: warships pointed, civilian ships rounded (freighters hollow), stations hexagons, fleets in corner brackets with their role's mark. Space creatures keep the game's symbol. Off: the game's few shared symbols. |
 | Ship symbols at a fixed size | On / Off | On | Ship and fleet symbols stay the same size on screen at every zoom (a little larger close in) and face the screen, instead of growing until they crowd the map. |
 | Upright ship symbols | On / Off | On | Keeps ship and fleet symbols upright at any map rotation (the game draws them upside down in its default view). See [Compatibility](#compatibility) for Troop Logistics and other mods that turn symbols. |
 | Ship symbol shadows | On / Off | On | A small dark drop shadow toward the bottom right, so symbols stand out over territory and nebulae. It stays bottom right when you rotate the map. |
@@ -170,7 +174,7 @@ The first switch turns the whole group off and brings back every one of the game
 | Use this mod's panels (off: the game's own) | On / Off | On | Calmer system badges on the galaxy map, planet panels in the system and location views, and this mod's hover panels. Off restores all the game's panels. |
 | Hover panels | On / Off | On | This mod's panel when you hover a ship, fleet, planet, star, space creature or debris, in the owner's colors with role symbols and status. Off: the game's hover pop-ups. |
 | Planet panels | On / Off | On | Quiet planet panels in the system and location views: colonies show population, mood, bases and troops at rest, other planets just a faint name; everything, including resources, on hover. |
-| Alert icons | On / Off | On | Small alert discs (danger, enemy fleet, invasion or siege, boarding) on system badges and planet panels, with a colored stripe on the panel's left edge. An alerted badge shows at full strength. |
+| Alert icons | On / Off | On | Small alert discs (danger, enemy fleet, invasion or siege, boarding, plague, disaster) on system badges and planet panels, with a colored stripe on the panel's left edge. An alerted badge shows at full strength. |
 | Badge opacity | Subtle, Normal, Strong | Normal | How strongly badges and planet names show at rest. Normal: your systems 80%, other empires' 55%, uncolonized names faint. Subtle is quieter, Strong closer to the game. Hovered, selected and alerted badges are always at full strength. |
 
 ### Map overlays
@@ -183,7 +187,7 @@ The first switch turns the whole group off and brings back the game's own overla
 | Links to capital as trunks and spurs | On / Off | On | A spaceport's link toward the capital as a solid line, a colony's link to its nearest spaceport as a dotted line, both thin and in the empire's color, with a small ring where a link passes through another empire's system. Off: the game's dashed lines. |
 | Colony rings and base diamonds | On / Off | On | A double thin ring for a colony (one faint ring for outposts only), a short arc for each other empire with a colony there, and a diamond around systems with a base (not mining stations). Off: the game's filled circles. |
 | Clearer fuel range | On / Off | On | The selected ship's or fleet's fuel range as amber dashes with a faint band inside (red-orange below a quarter tank) and a small label; a fleet's ring is set by its lowest-fuel ship. Leaves out the jump range circle, since fuel is what limits a trip. |
-| Clearer area boundaries | On / Off | On | Nebulae, storms and long-range scanner coverage as outlines where they meet the map, in place of hazy bubbles and white spheres. Shows with the game's Nebula Boundaries or Long Range Scanners overlay on. Hover a nebula's outline for its name. |
+| Clearer area boundaries | On / Off | On | Nebulae, storms and long-range scanner coverage drawn where they meet the map, in place of hazy bubbles and white spheres: each storm a disc in a deep shade of its color with its own outline, unexplored nebulae as gray pools. Shows with the game's Nebula Boundaries or Long Range Scanners overlay on. Hover a nebula's outline for its name. |
 | Clearer map pings | On / Off | On | Pings as fixed-size markers: a gold ring with ticks for places waiting to be looked at, a white ring with closing brackets for things pointed at in a list, slowly turning red-orange arcs for places a list shows (such as Dangerous Locations), and rings in a message's color for its location, with an arrow at the screen edge when off screen. |
 | Overlay shadows | On / Off | On | The same small drop shadow as the ship symbols on circles around systems, lines between systems, travel lines and arrows, the selection circle, fuel range and colony markers. |
 | Territory and ship view buttons | On / Off | On | Adds the buttons left of the game's zoom buttons (Territory, Ships close in, Private sector). Off hides them. |
@@ -224,6 +228,9 @@ The first switch turns the whole group off and brings back the game's own overla
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.0 (not yet released)**
+- See the mod's changelog; this entry is filled in when the version is published.
 
 **0.9.17 (2026-11-21)**
 - Fixed: after loading another save, the previous game could stay in memory, and system badges could pick up the previous game's details while the save loaded.

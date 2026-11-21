@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.5.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.5.0)
+- **Current version:** [1.5.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.5.1)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -179,6 +179,9 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.5.1 (2026-11-21)**
+- The mod page now shows the planet art that came over from Refreshed Planets: surface scenes, outposts, ground battle maps and icons.
 
 **1.5.0 (2026-11-21)**
 - The art of the Refreshed Planets mod is now part of this mod (new "Planet art" settings, all on by default): planet and star icons, scenes from the surface behind a selected planet, colony landscapes, outpost scenes and ground battle maps, each with its own switch. If you used Refreshed Planets, disable it: the mod says so on the launcher's status line while both are enabled.

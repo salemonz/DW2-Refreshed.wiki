@@ -119,6 +119,7 @@ Every on/off switch falls back to the game's own look when you turn it off.
 | Aurora reach | Polar, Normal, Wide | Normal | How far the aurora ovals reach from the poles. Normal is about 70 degrees latitude; Wide reaches well toward the equator. Needs auroras. |
 | Realistic planet clouds | On or off | On | Clouds close to the ground, with storm systems, thunderstorms with lightning (most on ocean worlds), volcanic ash plumes over lava worlds, slow drifting motion and matching cloud shadows. |
 | Cloud cover | None, Clearer, Normal, Heavy | Normal | How cloudy planets are. None: no clouds at all (and no lightning). Needs realistic planet clouds. |
+| Weather | Calm, Some Storms, Full Weather | Full Weather | How stormy planets are. Full Weather: storm systems with lightning, thunderstorms that build their own towering clouds, and fuller cloud on wet worlds, so night sides keep some city lights under cloud. Some Storms: the same storms and lightning with clearer skies between them. Calm: clear skies, few storms and only rare lightning. Needs realistic planet clouds. |
 | Realistic gas giants | On or off | On | Gas giants with many belts and zones, jets that shear the band edges into curls and soft mottled poles; ice giants as smooth blue-green haze; brown dwarfs glowing through their clouds. Each planet keeps its own colors. |
 | Realistic planet rings | On or off | On | Saturn-like bright rings with gaps and fine ringlets, thin dusty Jupiter-like rings, or a few dark Uranus-like ringlets; lit by the sun and shadowed by the planet. |
 

@@ -4,7 +4,7 @@
 
 ## At a glance
 
-- **Current version:** [0.9.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Orbital-Traffic-v0.9.2)
+- **Current version:** [0.9.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Orbital-Traffic-v0.9.3)
 - **Steam Workshop:** [Refreshed Orbital Traffic](https://steamcommunity.com/sharedfiles/filedetails/?id=3842774959)
 - **What it touches:** visual only. No real ships, nothing to select, nothing that changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -93,6 +93,9 @@ Open the **DW2 Mod Launcher**, select **Refreshed Orbital Traffic**, and open it
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**0.9.3 (2026-11-20)**
+- Fixed: after loading another save or starting a new game, colonies could show the previous game's hub count and traffic for a while.
 
 **0.9.2 (2026-11-20)**
 - Fixed: hubs and traffic no longer show up round planets and moons with no colony. Looking at any world in a system with a colony drew that colony's traffic round the world in view instead.

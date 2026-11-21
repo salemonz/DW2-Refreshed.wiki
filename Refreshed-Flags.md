@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Flags-v1.0.1)
+- **Current version:** [1.0.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Flags-v1.0.2)
 - **Steam Workshop:** [Refreshed Flags v2](https://steamcommunity.com/sharedfiles/filedetails/?id=3829956114)
 - **What it touches:** flag art and the flag picker. It changes no game data: the flags live in their own folder, and the picker and editor changes are made in code.
 - **Existing saves:** safe to add to a running game. AI flags change only for empires created afterwards.
@@ -96,6 +96,9 @@ Open the DW2 Mod Launcher, select Refreshed Flags v2 in the mod list and open it
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.2** (2026-11-20)
+- Fixed: an empire color picked in a new-game setup you canceled no longer carries over to a new game started after playing a save; the color follows the flag again until you pick one.
 
 **1.0.1** (2026-11-19)
 - Now also available without Steam: install it from DW2 Mod Launcher's Browse Mod Catalog.

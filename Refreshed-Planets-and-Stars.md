@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.4.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.4.0)
+- **Current version:** [1.4.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.4.1)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -150,6 +150,9 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.4.1 (2026-11-20)**
+- Fixed: memory from earlier games is now freed when you load another save or start a new game.
 
 **1.4.0 (2026-11-20)**
 - Storms and lightning are back. Since 1.1.0 lightning had become very rare: storm systems now flash on their own again while they are at their strongest, and thunderstorms build their own towering clouds, so they show by day and hide the city lights under them at night.

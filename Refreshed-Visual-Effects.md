@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.20](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.20)
+- **Current version:** [1.0.21](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.21)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -135,6 +135,10 @@ Refreshed Visual Effects has no player settings. Enable it in the DW2 Mod Launch
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.21 (2026-11-21)**
+- Fixed: right after loading a save, station docking lights could briefly follow the previous game's stations.
+- Fixed: after watching a battle, the game you left could stay in memory when you loaded another save.
 
 **1.0.20 (2026-11-20)**
 - Fixed: after loading another save or starting a new game, beam and torpedo looks could follow the previous game's weapons, and strike craft trails from the previous game could linger.

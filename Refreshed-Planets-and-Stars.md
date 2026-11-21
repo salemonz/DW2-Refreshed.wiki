@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.4.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.4.1)
+- **Current version:** [1.4.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.4.2)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -150,6 +150,11 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.4.2 (2026-11-21)**
+- Fixed: after viewing planets up close, the game you left could stay in memory until you looked at planets up close in the new one.
+- Fuller weather on worlds that looked too clear for their rivers and lakes (Full Weather): algaic worlds, temperate oceans, grasslands, savanna and tundra get more cloud.
+- Storms follow each world's climate (Full Weather and Some Storms): ocean worlds have the most, then swamps, mangroves and algaic worlds, then continental worlds, grasslands, savanna and tundra; ice worlds, deserts and hothouse worlds see an occasional storm, and volcanic worlds none. Before, swamps had fewer storms than frozen oceans and deserts had none at all. Calm is unchanged.
 
 **1.4.1 (2026-11-20)**
 - Fixed: memory from earlier games is now freed when you load another save or start a new game.

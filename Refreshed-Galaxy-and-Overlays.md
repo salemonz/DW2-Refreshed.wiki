@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [0.9.16](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v0.9.16)
+- **Current version:** [0.9.17](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v0.9.17)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -224,6 +224,9 @@ The first switch turns the whole group off and brings back the game's own overla
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**0.9.17 (2026-11-21)**
+- Fixed: after loading another save, the previous game could stay in memory, and system badges could pick up the previous game's details while the save loaded.
 
 **0.9.16 (2026-11-20)**
 - Fixed: after loading another save or starting a new game, ship frames could keep the previous game's empire colors, Ship Construction could show the wrong role symbols, and system badges and planet panels could briefly show the previous game's details.

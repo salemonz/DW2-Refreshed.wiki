@@ -80,6 +80,9 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
+**1.3.5** (2026-11-20)
+- Mod page: the "No Steam?" note is back, now that the mod is in the launcher's catalog. Same art as 1.3.0.
+
 **1.3.4** (2026-11-19)
 - Now also available without Steam, in the launcher's mod catalog. Same art as 1.3.0.
 

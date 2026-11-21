@@ -151,6 +151,12 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
+**1.4.0 (2026-11-20)**
+- Storms and lightning are back. Since 1.1.0 lightning had become very rare: storm systems now flash on their own again while they are at their strongest, and thunderstorms build their own towering clouds, so they show by day and hide the city lights under them at night.
+- Lightning flashes no longer get cut off into straight edges and boxy corners; they now fade out softly.
+- Clouds at mid latitudes stretch a little along the jet streams, and thick clouds have a touch more depth (heavier cores, brighter thin edges).
+- New setting "Weather": Full Weather (default) also brings back the fuller cloud cover on ocean, continental and other wet worlds; Some Storms keeps the storms with the clearer skies of 1.1.0 to 1.3.5; Calm is the look of 1.1.0 to 1.3.5, with clear skies, few storms and only rare lightning.
+
 **1.3.5 (2026-11-20)**
 - Planet atmospheres up close: the air is now a thin rim instead of a wide bright band that ended in a hard edge. Views from farther out are unchanged.
 

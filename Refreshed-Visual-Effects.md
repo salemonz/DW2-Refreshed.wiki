@@ -136,6 +136,9 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
+**1.0.19 (2026-11-20)**
+- Missile smoke costs much less frame time in battles: in a missile-heavy raid the mod's per-frame work fell from about 3.5 ms to under 1 ms. Trails look the same.
+
 **1.0.18 (2026-11-19)**
 - Now also available without Steam: install it from DW2 Mod Launcher's Browse Mod Catalog.
 

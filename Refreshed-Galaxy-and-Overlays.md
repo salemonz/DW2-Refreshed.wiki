@@ -224,6 +224,14 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
+**0.9.14 (2026-11-20)**
+- A selected fleet now gets the same fuel range ring as a single ship, in place of the game's yellow and orange circles; the jump range circle is gone for fleets too. A fleet's ring reaches as far as its lowest-fuel ship can go, and its label gives that ship's fuel ("Fuel 64% (lowest)"), turning red-orange below a quarter tank.
+
+**0.9.13 (2026-11-20)**
+- Fixed: empire territory didn't update when a system changed hands next to an empire's existing space (a conquered system kept its old owner's color and border). It now redraws when the game updates its territory, as the game's own does.
+- Fixed: if the system badges had turned themselves off after an error, hovering a system made its badge disappear. The game's own badge now shows on hover in that case.
+- Fixed: mid game, the system badges, colony rings and links to capital could switch back to the game's look for the rest of the session. They now read the galaxy's ship list safely, and a single bad frame no longer turns any map feature off.
+
 **0.9.12 (2026-11-19)**
 - Now also available without Steam: install it from DW2 Mod Launcher's Browse Mod Catalog.
 

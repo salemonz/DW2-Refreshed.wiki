@@ -2,18 +2,20 @@
 
 ## At a glance
 
-- **Current version:** [1.4.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.4.2)
+- **Current version:** [1.5.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.5.0)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
 - **Requires:** [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases) (1.0.41 or newer for the setting pictures and grayed-out settings). Tested with Distant Worlds 2 version 1.3.8.4.
 - **First launch:** after installing or updating, the game starts on its own shaders while the mod's compile in the background (about 20 seconds on a recent PC). A small "Compiling shaders" window shows the progress, and each part switches over as soon as it's ready. Later launches are normal.
 
+**Used Refreshed Planets?** Its planet art is part of this mod since 1.5.0 (see [Planet art](#planet-art)). Disable the old mod: while both are enabled, the launcher's status line reminds you, and selected ships in orbit would show its ground scenes again.
+
 **Looking for the galaxy map?** The galaxy backdrop, nebulae, star dots, territory, pirate zones and system names are now their own mod, [Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays). Without it the galaxy map shows the game's own look.
 
 ## What it does
 
-Everything is drawn by new shaders, generated on the fly from each planet's own data, so every world in your galaxy looks different and nothing is a reused texture. Every part has its own setting and falls back to the game's own look when you turn it off.
+Planets and stars in space are drawn by new shaders, generated on the fly from each planet's own data, so every world in your galaxy looks different. The game's screens get hand-made planet art. Every part has its own setting and falls back to the game's own look when you turn it off.
 
 ### Planets
 
@@ -66,6 +68,21 @@ The base game (left) and Refreshed (right), same planet, same view:
 
 ![A system sky](https://i.imgur.com/ZQfVifm.jpeg)
 
+### Planet art
+
+The art of the former Refreshed Planets mod. The base game shows the same picture of a planet again and again: in the colony screen, behind a selection, even behind your troops. Instead you get:
+
+- **Scenes from the surface** behind a selected planet and in the colony screens: a rocky plain, an icy tundra, a lake below the mountains.
+- **Outpost scenes** for each kind of world.
+- **Tactical ground battle maps** behind your troops in the troop report, by biome, as in DW Universe.
+- **New planet and star icons.**
+
+Each set has its own switch. Selected ships and stations keep the game's view from orbit, so they don't look parked on the ground.
+
+![Old and new planet and star icons](https://i.imgur.com/NYpD1Nx.png)
+
+![Surface scenes and ground battle maps](https://i.imgur.com/2Q9n0Pk.png)
+
 ### Main menu
 
 A framed planet vista (a crescent world with city lights, an ice, volcanic or desert world, or an icy moon) drifting slowly under a yellow star, instead of a random planet with a station in the camera's face.
@@ -103,6 +120,17 @@ Every on/off switch falls back to the game's own look when you turn it off.
 | Realistic gas giants | On or off | On | Gas giants with many belts and zones, jets that shear the band edges into curls and soft mottled poles; ice giants as smooth blue-green haze; brown dwarfs glowing through their clouds. Each planet keeps its own colors. |
 | Realistic planet rings | On or off | On | Saturn-like bright rings with gaps and fine ringlets, thin dusty Jupiter-like rings, or a few dark Uranus-like ringlets; lit by the sun and shadowed by the planet. |
 
+### Planet art
+
+| Setting | Options | Default | What it does |
+|---|---|---|---|
+| Refreshed planet art | On or off | On | New pictures of planets, moons and stars in the game's screens. Off: the game's own pictures. The five below are grayed out while it's off. |
+| Planet and star icons | On or off | On | The small planet, moon and star pictures in lists and summaries. |
+| Selection backgrounds | On or off | On | A scene from the surface behind a selected planet or moon. Selected ships and stations keep the game's view from orbit. |
+| Colony landscapes | On or off | On | Scenes from the surface in the colony screens, and their hazy version for worlds you know little about. |
+| Outpost scenes | On or off | On | Scenes of outposts on each kind of world. |
+| Ground battle maps | On or off | On | Tactical maps of the ground behind troops in the troop report, by kind of world. |
+
 ### Main menu
 
 | Setting | Options | Default | What it does |
@@ -134,7 +162,8 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 - **[Refreshed Lighting](Refreshed-Lighting):** pairs well. This mod looks right on the game's own lighting and best with Refreshed Lighting.
 - **[Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays):** the galaxy map half of what used to be this mod. Use both for the full look. With both installed, they share one "Compiling shaders" window on first launch.
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** no overlap.
-- **DW2-XL:** works with it, including its extra planet and star types.
+- **Refreshed Planets (old mod):** included in this mod since 1.5.0. Disable it.
+- **DW2-XL:** works with it, including its extra planet and star types. XL's own planet art for its new types stays as XL has it.
 - **Control The Stars:** works with it. Its star density and nebula settings apply to this mod's skies too.
 - **Conflicts:** a mod that also replaces planet, star or sky shaders will conflict.
 - **Load order:** no special order needed.
@@ -150,6 +179,10 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.5.0 (2026-11-21)**
+- The art of the Refreshed Planets mod is now part of this mod (new "Planet art" settings, all on by default): planet and star icons, scenes from the surface behind a selected planet, colony landscapes, outpost scenes and ground battle maps, each with its own switch. If you used Refreshed Planets, disable it: the mod says so on the launcher's status line while both are enabled.
+- Selected ships and stations now keep the game's view from orbit behind them, instead of the planet's surface scene that made them look parked on the ground.
 
 **1.4.2 (2026-11-21)**
 - Fixed: after viewing planets up close, the game you left could stay in memory until you looked at planets up close in the new one.

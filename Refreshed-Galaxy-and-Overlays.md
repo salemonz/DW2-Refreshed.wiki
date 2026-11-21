@@ -75,6 +75,7 @@ Areas are drawn where they meet the map.
 - **Nebula boundaries** (still turned on and off with the game's map overlay button) become exact outlines: storms in the game's key colors with a soft band inside, plain nebulae dotted, overlaps merged, and names on hover. Instead of gray bubbles, you can see whether your fleet's route crosses an ion storm.
 - **Long-range scanner coverage** works the same way: one merged outline instead of white spheres.
 - **Fuel range** is one clean dashed ring with a "Fuel 35/300" label, red when the tank is low.
+- **A selected fleet** gets the same ring, in place of the game's yellow and orange circles. It reaches as far as the fleet's lowest-fuel ship can go, and its label gives that ship's fuel ("Fuel 64% (lowest)").
 
 ![Nebula, storm and fuel range outlines](https://i.imgur.com/sMOntIu.jpeg)
 
@@ -181,7 +182,7 @@ The first switch turns the whole group off and brings back the game's own overla
 | Use this mod's map overlays (off: the game's own) | On / Off | On | This mod's links to capital, colony rings and base diamonds, fuel range, area boundaries, map pings, overlay shadows and system names. Off restores the game's overlays. |
 | Links to capital as trunks and spurs | On / Off | On | A spaceport's link toward the capital as a solid line, a colony's link to its nearest spaceport as a dotted line, both thin and in the empire's color, with a small ring where a link passes through another empire's system. Off: the game's dashed lines. |
 | Colony rings and base diamonds | On / Off | On | A double thin ring for a colony (one faint ring for outposts only), a short arc for each other empire with a colony there, and a diamond around systems with a base (not mining stations). Off: the game's filled circles. |
-| Clearer fuel range | On / Off | On | The selected ship's fuel range as amber dashes with a faint band inside (red-orange below a quarter tank) and a small label. Leaves out the jump range circle, since fuel is what limits a trip. |
+| Clearer fuel range | On / Off | On | The selected ship's or fleet's fuel range as amber dashes with a faint band inside (red-orange below a quarter tank) and a small label; a fleet's ring is set by its lowest-fuel ship. Leaves out the jump range circle, since fuel is what limits a trip. |
 | Clearer area boundaries | On / Off | On | Nebulae, storms and long-range scanner coverage as outlines where they meet the map, in place of hazy bubbles and white spheres. Shows with the game's Nebula Boundaries or Long Range Scanners overlay on. Hover a nebula's outline for its name. |
 | Clearer map pings | On / Off | On | Pings as fixed-size markers: a gold ring with ticks for places waiting to be looked at, a white ring with closing brackets for things pointed at in a list, slowly turning red-orange arcs for places a list shows (such as Dangerous Locations), and rings in a message's color for its location, with an arrow at the screen edge when off screen. |
 | Overlay shadows | On / Off | On | The same small drop shadow as the ship symbols on circles around systems, lines between systems, travel lines and arrows, the selection circle, fuel range and colony markers. |

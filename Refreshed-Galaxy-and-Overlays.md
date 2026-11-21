@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [0.9.17](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v0.9.17)
+- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.0)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -229,8 +229,15 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.0 (not yet released)**
-- See the mod's changelog; this entry is filled in when the version is published.
+**1.0.0 (2026-11-21)**
+- Galaxy map badges hold steady: panning or tilting the map no longer makes names and badges flicker in and out, and a badge that does appear or go fades instead of popping.
+- Hovering a system no longer hides the names and badges around it; the hovered badge is drawn on top of them.
+- Ground strength now shows on badges, planet panels and planet hovers for every empire's colonies, as the game shows it: exact for your colonies and those in sight, the game's estimate otherwise.
+- On system badges, resources found but not yet mined sit in their own gray tray under the panel, led by an outline pick-axe, so they read as present but unclaimed.
+- Nebula Boundaries overlay: every explored storm is its own disc in a deep shade of its storm color with its own outline, so overlapping and nested storms show where their colors mix. Unexplored nebulae are dark slate discs with a dashed outline. Dark Galaxy uses a quieter version.
+- New symbols: a pick-axe for mining stations and ships, a solid umbrella for resorts, an eye for monitoring stations, a magnifying glass for explorers, an adult and a child for passenger ships. All stations are hexagons. Freighters are hollow with one, two or three crates for their size, and spaceports carry the ship arrow with a ring per size.
+- Plagues and disasters show as alerts (a green virus, an ochre volcano) on planet panels, planet hovers (with the name and time left) and system badges.
+- New settings: Border width, Border opacity, Nebula cloud opacity and Nebula Boundaries fill opacity, with any look.
 
 **0.9.17 (2026-11-21)**
 - Fixed: after loading another save, the previous game could stay in memory, and system badges could pick up the previous game's details while the save loaded.

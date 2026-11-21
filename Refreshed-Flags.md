@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** 1.0.1
+- **Current version:** [1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Flags-v1.0.1)
 - **Steam Workshop:** [Refreshed Flags v2](https://steamcommunity.com/sharedfiles/filedetails/?id=3829956114)
 - **What it touches:** flag art and the flag picker. It changes no game data: the flags live in their own folder, and the picker and editor changes are made in code.
 - **Existing saves:** safe to add to a running game. AI flags change only for empires created afterwards.

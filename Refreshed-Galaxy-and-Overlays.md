@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** 0.9.12
+- **Current version:** [0.9.14](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v0.9.14)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.

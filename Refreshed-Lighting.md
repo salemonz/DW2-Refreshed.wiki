@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** 1.3.2
+- **Current version:** [1.3.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Lighting-v1.3.2)
 - **Steam Workshop:** [Refreshed Lighting](https://steamcommunity.com/sharedfiles/filedetails/?id=3836570075)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.

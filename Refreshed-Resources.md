@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** 1.3.4
+- **Current version:** [1.3.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Resources-v1.3.5)
 - **Steam Workshop:** [Refreshed Resources](https://steamcommunity.com/sharedfiles/filedetails/?id=3130622140)
 - **Without Steam:** in DW2 Mod Launcher's **Browse Mod Catalog**, or from [Releases](https://github.com/salemonz/DW2-Refreshed/releases). See [Installing](Installing).
 - **What it touches:** visual only. It replaces the resource pictures: no data files, no code.

@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** 1.2.2
+- **Current version:** [1.2.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v1.2.2)
 - **Steam Workshop:** [Refreshed Shipset Colors](https://steamcommunity.com/sharedfiles/filedetails/?id=3833408745)
 - **What it touches:** ship looks only. It doesn't change any game data. The colors live in their own art bundle and everything else is done in code.
 - **Existing saves:** safe to add to a running game (ships stay Default until you pick a color in the Game Editor) and safe to remove (ships go back to Default).

@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [0.9.14](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v0.9.14)
+- **Current version:** [0.9.15](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v0.9.15)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -224,6 +224,9 @@ The first switch turns the whole group off and brings back the game's own overla
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**0.9.15 (2026-11-20)**
+- Fixed: in a system view, the system's galaxy-map hover badge (with its star type line) could stay by the star wherever the pointer was. It now shows only on the galaxy map, where the game shows its own.
 
 **0.9.14 (2026-11-20)**
 - A selected fleet now gets the same fuel range ring as a single ship, in place of the game's yellow and orange circles; the jump range circle is gone for fleets too. A fleet's ring reaches as far as its lowest-fuel ship can go, and its label gives that ship's fuel ("Fuel 64% (lowest)"), turning red-orange below a quarter tank.

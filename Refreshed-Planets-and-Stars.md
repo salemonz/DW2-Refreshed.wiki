@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.5.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.5.1)
+- **Current version:** [1.6.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.6.0)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -61,6 +61,7 @@ The base game (left) and Refreshed (right), same planet, same view:
 - **Black holes** with a black shadow, a thin photon ring and a hot accretion disc bent over the top by gravity.
 - **System skies:** faint wispy nebulae colored by where the system sits in the galaxy, with sparse pinpoint stars, so the system itself stays the focus.
 - **Your own sky.** Nebula brightness, star brightness and star count are adjustable down to a pure black sky.
+- **Clear view inside nebulae:** the thick haze the game draws over planets, stations and ships in nebula systems is thinned, and the sky glows with the nebula's color instead.
 
 ![A star up close](https://i.imgur.com/I2NFL43.jpeg)
 
@@ -105,6 +106,7 @@ Every on/off switch falls back to the game's own look when you turn it off.
 | Realistic system skies | On or off | On | The sky behind planets and ships: wispy nebulae with dust lanes in colors from where the system sits in the galaxy (warm near the core, blue-white in the arms, the glow of nearby nebulae), and crisp pinpoint stars. |
 | Sky nebulae | None, Normal, Bright | Normal | How bright the nebula clouds in the sky are. None gives a black sky. Needs realistic system skies. |
 | Background stars | None, Normal, Dense, Bright | Normal | The stars in the sky behind planets and ships. Dense: twice as many. Bright: the same stars, brighter. The game's own star field setting also counts. Needs realistic system skies. |
+| Nebula haze in systems | Off, Light, Game's own | Light | The haze the game draws in front of planets and ships in systems inside a nebula. Light: a thin haze, so planets, stations and ships stay easy to see. Off: no haze. Game's own: the game's thick haze. With Light or Off the sky takes on the nebula's color in its clouds, so you can still tell you're inside one. Storm clouds are drawn as the game draws them. |
 
 ### Planets
 
@@ -179,6 +181,9 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.6.0 (2026-11-21)**
+- New setting "Nebula haze in systems" (Light by default): in systems inside a nebula, the haze the game draws in front of planets, stations and ships is thinned, so they're easy to see. Off removes it, and Game's own keeps the game's thick haze. With Light or Off, the sky takes on the nebula's color in its clouds, so you can still tell you're inside one. Storm clouds are unchanged.
 
 **1.5.1 (2026-11-21)**
 - The mod page now shows the planet art that came over from Refreshed Planets: surface scenes, outposts, ground battle maps and icons.

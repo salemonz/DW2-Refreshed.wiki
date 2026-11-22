@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.2)
+- **Current version:** [1.0.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.3)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -239,7 +239,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.3 (not yet released)**
+**1.0.3 (2026-11-22)**
 - Fixed: the gray tray of resources "here, not mined" on system badges listed resources your colonies were already mining (a colony mines its own planet and asteroids in range). They now count as mined: they move to your mining row on the badge and are underlined on planet panels. The pick on line 2 still means your mining stations.
 - Fixed: in the system view, a colony on a moon (such as a capital on a gas giant's moon) showed only the planet's name at rest. Its panel now shows the colony's population, mood, bases and ground strength, and the capital star.
 - New pictures on the Workshop page and in this guide, with today's badges, symbols and panels, a guide to reading a system badge, and the setting pictures in the settings tables.

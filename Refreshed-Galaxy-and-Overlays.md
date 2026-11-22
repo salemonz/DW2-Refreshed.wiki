@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.0)
+- **Current version:** [1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.1)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -15,11 +15,11 @@
 
 ### Part 1: the galaxy
 
-Stars and empires first, with a quiet backdrop behind them. Pick a look in the launcher with **Galaxy map look**:
+Stars and empires first, with a quiet backdrop behind them. Pick a look in the launcher with **Galaxy Map Preset**:
 
 - **Bold Galaxy** (default): a backdrop built from your galaxy's own stars (core glow, arms, dust lanes, glowing nebulae) and bold territory with full-color emblems.
 - **Dark Galaxy**: black space with faint distant stars, quiet nebulae, and dark territory fills in each empire's color with clear borders.
-- **Custom look**: turn on **Use custom look** for your own mix of every background and territory setting.
+- **Adjust the preset**: change any background or territory setting, starting from the preset's own values. Take Dark Galaxy and make only its fill more solid, for example.
 
 The same view: the game, Bold Galaxy, Dark Galaxy.
 
@@ -90,6 +90,9 @@ Areas are drawn where they meet the map.
 
 - **A symbol for every ship role** (27 instead of the game's 9 shapes), sized by class. Warships are pointed. Civilian ships are pills with their job cut out (a pick for mining, a magnifying glass for explorers, an adult and a child for passengers); freighters, the most common, are hollow with one, two or three crates for small, medium and large. Stations are hexagons with their job's mark (a pick for mining, an umbrella for resorts, an eye for monitoring), and spaceports carry the ship arrow with a ring per size. Fleets show their role mark in crisp corner brackets. Station symbols are drawn half again as large as ship symbols.
 - **Status badges** beside your ships in trouble: boarded, ion-disabled, can't jump, retreating, low or no fuel.
+- **Builds:** ships and stations you're building get amber corners where the model will stand, their symbol in the middle while the model fills in, and a progress bar, in the system and location views. Ships on their way to be scrapped or retired show a small scrap icon close in.
+- **Pirates** carry a skull and crossbones: after the name on their hover panels, on the badge of any system with a known pirate base, and on their symbols in the system view (fading with the symbols as you zoom in, so battles stay clean).
+- **Derelicts** (abandoned ships and stations you can claim) show their outline as gray dashes from the system view in, and a dashed hexagon after their system's name on the galaxy map.
 - **Stations on the badges:** station symbols stay off the galaxy map. The system badge lists them, a pick marks where your mining stations work, and hovering it (or a planet panel in the system view) lists what they mine.
 - **Resources:** hover a badge to see what else the system holds, in a gray tray (led by an outline pick) under what you mine. On your own systems this shows at all times when the game's Location Badges are set to Detailed. A sparkle after a name marks a super-luxury, or a resource your empire is short of that you don't mine there yet.
 - **Calmer system badges:** faint at rest, never piled up (your systems and capitals win the space), full strength when something's wrong. Alert discs for danger, enemy fleets, invasions, boarding, plagues (a green virus) and disasters (an ochre volcano); a planet's hover panel names the plague or disaster and how long it has left. Ground strength shows for every empire's colonies as the game shows it: exact for yours and those in sight, the game's estimate otherwise.
@@ -115,30 +118,35 @@ Sizes: **Overlay size** scales everything this mod draws. On top of that, the ga
 
 | Setting | Options or range | Default | What it does |
 |---|---|---|---|
-| Galaxy map look | Bold Galaxy, Dark Galaxy | Bold Galaxy | The overall look of the galaxy map. Bold Galaxy: the galaxy built from its stars with its glow and nebulae, and bold territory with a see-through fill. Dark Galaxy: black space with faint distant stars, no galaxy glow, quiet nebulae, dark territory fills in each empire's color with brighter borders, and brighter map overlays. **Use custom look** (below), when on, replaces either one. Star, ship symbol, name and overlay settings apply with every look. |
-| Overlay size | Normal, Larger, Largest | Normal | Size of everything this mod draws over the map and in its panels: ship symbols and reticles, system badges, planet and hover panels, colony rings and links, map pings, range rings, nebula outlines, and their icons and text. Larger is a quarter bigger, Largest half again as big. |
+| Overlay size | Smaller, Normal, Larger | Normal | Size of everything this mod draws over the map and in its panels: ship symbols and reticles, system badges, planet and hover panels, colony rings and links, map pings, range rings, nebula outlines, and their icons and text. Smaller is a fifth smaller, Larger a fifth bigger. Normal is what Larger was before 1.0.1. |
 | Border width | Thin, Normal, Thick, Thickest | Normal | How thick empire borders are, with Bold or Dark territory. |
 | Border opacity | 0.2 to 2 | 1 | How strong the borders and the glow along them are, relative to the chosen look (Dark Galaxy's are already softer). |
 | Nebula cloud opacity | 0 to 1.5 | 1 | How strong the nebula clouds on the map are: the colored clouds of storms and the dark dust of plain nebulae, relative to the chosen look. 0 hides them. |
 | Nebula Boundaries fill opacity | 0 to 2 | 1 | How strong the filled areas are while the Nebula Boundaries overlay is on: each storm's disc and the pools of unexplored nebulae. The outlines stay. 0 is outlines only. |
 
-### Custom look
-
-These settings count only while **Use custom look** is on. Off, the Galaxy map look sets them and they are grayed out.
+### Galaxy Map Preset
 
 | Setting | Options or range | Default | What it does |
 |---|---|---|---|
-| Use custom look | On / Off | Off | Uses your own choices below in place of the Galaxy map look. |
-| Galaxy background | From the stars, Black with distant stars, Black, Game's swirl | From the stars | What the map shows behind the stars. From the stars: a backdrop built from your galaxy's own stars (core glow, arm light, dust lanes, distant stars and galaxies beyond), matching the galaxy shape you chose. Black with distant stars: black space with only faint distant stars and galaxies. Black: pure black. Game's swirl: the game's spiral swirl. With either black, the stars, territory and glowing nebulae stay. |
-| Galaxy glow | 0 to 2 | 1 | How bright the galaxy's core and arm light are. 0 is no glow, only the stars. Needs the background From the stars. |
-| Galaxy dust | 0 to 1.5 | 1 | How dark the dust lanes in the galaxy and the nebula dust clouds are. 0 is none. |
-| Glowing nebulae | 0 to 2 | 1 | How bright the colored glowing nebulae are. 0 is none. Needs the background From the stars. |
-| Distant stars and galaxies | 0 to 3 | 1 | How bright the faint stars and distant galaxies beyond your galaxy are. 0 is black space. Works with From the stars or Black with distant stars. |
-| Nebulae as dark dust | On / Off | On | Draws nebulae as dark dust clouds instead of brown haze. Off: the game's colors. |
-| Territory style | Bold, Dark, Game's own | Bold | Bold: a border line in each empire's color with a glow fading inward, a dark see-through fill, each empire's emblem in its own colors with its name in white, and stars drawn on top. Dark: as Bold, with dark fills of even brightness in each empire's color and brighter borders (the Dark Galaxy territory). Game's own: the game's territory. |
-| Territory fill opacity | 0.1 to 1 | 0.35 | How solid the inside of each territory is with Bold territory, zoomed out. It turns lighter as you zoom in. Higher is more solid. |
+| Galaxy Map Preset | Bold Galaxy, Dark Galaxy | Bold Galaxy | The overall look of the galaxy map. Bold Galaxy: the galaxy built from its stars with its glow and nebulae, and bold territory with a see-through fill. Dark Galaxy: black space with faint distant stars, no galaxy glow, quiet nebulae, dark territory fills in each empire's color with brighter borders, and brighter map overlays. The settings under Adjust the preset start from the chosen preset. Star, ship symbol, name and overlay settings apply with every preset. |
+
+### Adjust the preset
+
+Every setting here starts at the preset's own value: a slider at 1, or a choice at **Preset's choice**, leaves it as the preset has it. Sliders multiply the preset's value (1.5 is half again as much).
+
+| Setting | Options or range | Default | What it does |
+|---|---|---|---|
+| Galaxy background | Preset's choice, From the stars, Black with distant stars, Black, Game's swirl | Preset's choice | What the map shows behind the stars. From the stars: a backdrop built from your galaxy's own stars (core glow, arm light, dust lanes, distant stars and galaxies beyond), matching the galaxy shape you chose. Black with distant stars: black space with only faint distant stars and galaxies. Black: pure black. Game's swirl: the game's spiral swirl. Bold Galaxy uses From the stars, Dark Galaxy Black with distant stars. |
+| Galaxy glow | 0 to 2 | 1 | How bright the galaxy's core and arm light are. Needs the background From the stars; picking it over Dark Galaxy's black brings Bold Galaxy's glow. |
+| Galaxy dust | 0 to 1.5 | 1 | How dark the dust lanes and the nebula dust clouds are. 0 is none. |
+| Glowing nebulae | 0 to 4 | 1 | How bright the colored glowing nebulae are. Dark Galaxy's are a quarter of Bold Galaxy's, so 4 there matches Bold. Needs the background From the stars. |
+| Distant stars and galaxies | 0 to 3 | 1 | How bright the faint stars and distant galaxies beyond your galaxy are. 0 is black space. |
+| Nebulae as dark dust | Preset's choice, On, Off | Preset's choice | Nebulae as dark dust clouds instead of brown haze (both presets use dust). Off: the game's colors. |
+| Territory style | Preset's choice, Bold, Dark, Game's own | Preset's choice | Bold: a border line in each empire's color with a glow fading inward, a dark see-through fill, each empire's emblem in its own colors with its name in white, and stars drawn on top. Dark: as Bold, with dark fills of even brightness in each empire's color and brighter borders. Game's own: the game's territory. |
+| Territory fill opacity | 0.25 to 2.5 | 1 | How solid the inside of each territory is, zoomed out. It turns lighter as you zoom in. |
 | Emblem and name opacity | 0 to 2 | 1 | How visible each empire's emblem and name are in its territory. 0 hides them. |
-| Pirate zone opacity | 0 to 1.5 | 1 | How strong the hatching over pirate zones is. 0 hides it. |
+| Pirate zone opacity | 0 to 3 | 1 | How strong the hatching over pirate zones is (Dark Galaxy's is about a third of Bold Galaxy's). 0 hides it. |
+| Use my custom look from before | On / Off | Off | Only for players who used "Use custom look" before 1.0.1: on, those choices are the base instead of the preset, and the settings above adjust them. |
 
 ### Stars
 
@@ -172,7 +180,7 @@ The first switch turns the whole group off and brings back every one of the game
 | Setting | Options or range | Default | What it does |
 |---|---|---|---|
 | Use this mod's panels (off: the game's own) | On / Off | On | Calmer system badges on the galaxy map, planet panels in the system and location views, and this mod's hover panels. Off restores all the game's panels. |
-| Hover panels | On / Off | On | This mod's panel when you hover a ship, fleet, planet, star, space creature or debris, in the owner's colors with role symbols and status. Off: the game's hover pop-ups. |
+| Hover panels | On / Off | On | This mod's panel when you hover a ship, fleet, planet, star, space creature or debris, in the owner's colors with role symbols, status and the owner's flag. Off: the game's hover pop-ups. |
 | Planet panels | On / Off | On | Quiet planet panels in the system and location views: colonies show population, mood, bases and troops at rest, other planets just a faint name; everything, including resources, on hover. |
 | Alert icons | On / Off | On | Small alert discs (danger, enemy fleet, invasion or siege, boarding, plague, disaster) on system badges and planet panels, with a colored stripe on the panel's left edge. An alerted badge shows at full strength. |
 | Badge opacity | Subtle, Normal, Strong | Normal | How strongly badges and planet names show at rest. Normal: your systems 80%, other empires' 55%, uncolonized names faint. Subtle is quieter, Strong closer to the game. Hovered, selected and alerted badges are always at full strength. |
@@ -220,7 +228,7 @@ The first switch turns the whole group off and brings back the game's own overla
 - **A small window appears at startup.** On the first launch after installing or updating, the shaders compile for a few seconds. This is normal.
 - **The launcher's status line says "Bundle not loaded".** The game didn't load the mod's art and shaders. Check that the mod is enabled in the mod list, then reinstall it (unsubscribe and resubscribe on the Workshop) if it still shows.
 - **A setting does nothing.** Most settings need a game restart. Also check that it isn't grayed out under a group switch, and read the mod's status line in the launcher: it says when a part is left to another mod (for example upright symbols).
-- **Custom look settings have no effect.** Turn on "Use custom look" first.
+- **Everything got bigger after 1.0.1.** Overlay size now starts one step up. Pick Smaller for the old Normal size; if you had picked Larger before, you now get the biggest size, so pick Normal to go back.
 - **Territory, reticles or civilian ships seem missing.** Check the three buttons left of the zoom buttons. A button that isn't at its default turns orange.
 - **Symbols, badges or panels are too small or too large.** Change Overlay size, or the game's User interface size and Ship and Base Symbols Scale.
 - **You want the game's look back for one part.** Turn off that group's first switch ("Use this mod's ship symbols", "...panels" or "...map overlays").
@@ -228,6 +236,18 @@ The first switch turns the whole group off and brings back the game's own overla
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.1 (2026-11-21)**
+- Overlay size starts one step bigger: the new Normal is the old Larger, and the old Normal is now Smaller; Larger is the old Largest. If you had picked Larger before, you now get the biggest size; pick Normal to go back to what you had.
+- Galaxy Map Preset (was Galaxy map look) now has its own section, right above Adjust the preset.
+- Custom look is now Adjust the preset: every setting there starts from the chosen preset (sliders at 1 and choices at "Preset's choice" leave it as the preset has it), so you can take Bold or Dark Galaxy and change only the part you want. If you used Use custom look before, your choices stay as the base while "Use my custom look from before" is on; turn it off to start from a preset.
+- Nebula Boundaries overlay: explored plain nebulae are outlined with dashes instead of dots, which broke up when zoomed out (longer dashes than the outline of nebulae not yet explored, so the two still look different).
+- In the system and location views, ships and stations you are building are marked with amber corners where the model will stand, the ship's symbol in the middle while the model fills in, and a progress bar with the share done, so a fresh build is easy to find. Ships on their way to be scrapped or retired show a small scrap icon beside them close in.
+- Hover panels for ships, fleets, bases and colonized planets now show the owner's flag at the top right.
+- New symbol for Manual fleets: three ship arrows of different sizes in a staggered column, in place of the plain ring.
+- Derelicts (abandoned ships and stations you can claim) show their ship's outline as gray dashes in the system and location views, and a system with a known derelict gets a dashed hexagon after its name on the galaxy map.
+- Pirates are marked with a skull and crossbones: after the name on their ships' and bases' hover panels, after the name of any system with a known pirate base, and as a small skull on their ships' and bases' symbols in the system view, which fades out with the symbols as you zoom in so battles stay clean.
+- Top bar hotkeys: a fleet saved under a number key shows its fleet symbol (Attack, Defend, Invasion, Raid, Manual) instead of its lead ship's symbol.
 
 **1.0.0 (2026-11-21)**
 - Galaxy map badges hold steady: panning or tilting the map no longer makes names and badges flicker in and out, and a badge that does appear or go fades instead of popping.

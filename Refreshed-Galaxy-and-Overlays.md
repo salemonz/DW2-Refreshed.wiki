@@ -239,6 +239,11 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
+**1.0.3 (not yet released)**
+- Fixed: the gray tray of resources "here, not mined" on system badges listed resources your colonies were already mining (a colony mines its own planet and asteroids in range). They now count as mined: they move to your mining row on the badge and are underlined on planet panels. The pick on line 2 still means your mining stations.
+- Fixed: in the system view, a colony on a moon (such as a capital on a gas giant's moon) showed only the planet's name at rest. Its panel now shows the colony's population, mood, bases and ground strength, and the capital star.
+- New pictures on the Workshop page and in this guide, with today's badges, symbols and panels, a guide to reading a system badge, and the setting pictures in the settings tables.
+
 **1.0.2 (2026-11-21)**
 - The capital star on system badges, planet panels and hover panels now points straight up, in gold with an outline in the empire's color.
 - Ship symbols are crisper: each symbol now sits on whole screen pixels at a whole-pixel size (it was resampled differently every frame, soft and shimmering), small details such as crates, figures and the explorer's magnifier are sampled sharper, and thin lines on small symbols are no longer boosted into ragged edges.

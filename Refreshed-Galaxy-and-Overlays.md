@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.1)
+- **Current version:** [1.0.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.2)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -108,7 +108,7 @@ Areas are drawn where they meet the map.
 
 ## Settings
 
-Open the **DW2 Mod Launcher**, select **Refreshed Galaxy and Overlays**, and open its mod settings. Hover any setting to see a picture of what it does (launcher 1.0.41 or newer). **Settings apply on the next game launch.**
+Open the **DW2 Mod Launcher**, select **Refreshed Galaxy and Overlays**, and open its mod settings. Hover any setting to see a close-up picture of what it changes (launcher 1.0.41 or newer). **Settings apply on the next game launch.**
 
 Each group's first switch turns the whole group back to the game's look; the switches under it turn single parts off. A setting grayed out in the launcher has no effect until the switch above it is on.
 
@@ -118,11 +118,11 @@ Sizes: **Overlay size** scales everything this mod draws. On top of that, the ga
 
 | Setting | Options or range | Default | What it does |
 |---|---|---|---|
-| Overlay size | Smaller, Normal, Larger | Normal | Size of everything this mod draws over the map and in its panels: ship symbols and reticles, system badges, planet and hover panels, colony rings and links, map pings, range rings, nebula outlines, and their icons and text. Smaller is a fifth smaller, Larger a fifth bigger. Normal is what Larger was before 1.0.1. |
+| Overall overlay size | Smaller, Normal, Larger | Normal | Size of everything this mod draws over the map and in its panels: ship symbols and reticles, system badges, planet and hover panels, colony rings and links, map pings, range rings, nebula outlines, and their icons and text. Smaller is a fifth smaller, Larger a fifth bigger. Normal is what Larger was before 1.0.1. |
 | Border width | Thin, Normal, Thick, Thickest | Normal | How thick empire borders are, with Bold or Dark territory. |
 | Border opacity | 0.2 to 2 | 1 | How strong the borders and the glow along them are, relative to the chosen look (Dark Galaxy's are already softer). |
-| Nebula cloud opacity | 0 to 1.5 | 1 | How strong the nebula clouds on the map are: the colored clouds of storms and the dark dust of plain nebulae, relative to the chosen look. 0 hides them. |
-| Nebula Boundaries fill opacity | 0 to 2 | 1 | How strong the filled areas are while the Nebula Boundaries overlay is on: each storm's disc and the pools of unexplored nebulae. The outlines stay. 0 is outlines only. |
+| Nebula cloud graphics opacity | 0 to 1.5 | 1 | How strong the nebula clouds on the map are: the colored clouds of storms and the dark dust of plain nebulae, relative to the chosen look. 0 hides them. |
+| Nebula overlay map circles fill | 0 to 2 | 1 | How strong the filled areas are while the Nebula Boundaries overlay is on: each storm's disc and the pools of unexplored nebulae. The outlines stay. 0 is outlines only. |
 
 ### Galaxy Map Preset
 
@@ -163,14 +163,10 @@ The first switch turns the whole group off and brings back the game's symbols an
 
 | Setting | Options or range | Default | What it does |
 |---|---|---|---|
-| Use this mod's ship symbols (off: the game's own) | On / Off | On | Off restores the game's ship, station and fleet symbols and its selection ring, whatever the settings below say. |
+| Use this mod's ship symbols (off: the game's own) | On / Off | On | Off restores the game's ship, station and fleet symbols and its selection ring, whatever the settings below say. On, symbols always have a small shadow and outline, are as bright as their empire's border, and stay solid when small. |
 | A symbol for every ship role | On / Off | On | Each kind of ship, station and fleet gets its own symbol: warships pointed, civilian ships rounded (freighters hollow), stations hexagons, fleets in corner brackets with their role's mark. Space creatures keep the game's symbol. Off: the game's few shared symbols. |
 | Ship symbols at a fixed size | On / Off | On | Ship and fleet symbols stay the same size on screen at every zoom (a little larger close in) and face the screen, instead of growing until they crowd the map. |
 | Upright ship symbols | On / Off | On | Keeps ship and fleet symbols upright at any map rotation (the game draws them upside down in its default view). See [Compatibility](#compatibility) for Troop Logistics and other mods that turn symbols. |
-| Ship symbol shadows | On / Off | On | A small dark drop shadow toward the bottom right, so symbols stand out over territory and nebulae. It stays bottom right when you rotate the map. |
-| Ship symbol outline | On / Off | On | A thin dark outline all around, so symbols keep an edge over bright nebulae, territory and star glows. |
-| Symbols as bright as borders | On / Off | On | Draws symbols as bright as their empire's border, keeping its hue (the game darkens them). |
-| Solid symbol lines at a distance | On / Off | On | Keeps the thin lines of small symbols solid when zoomed out, where they would otherwise fade. |
 | Ship symbols close in and selection reticle | On / Off | On | In the system and location views, ship symbols fade out once you can see the ships. The selected and hovered ship, planet or star get the square reticle in place of the game's ring, and your ships in trouble show status badges. Shift + comma shows reticles around every ship. Needs A symbol for every ship role. |
 
 ### Panels
@@ -236,6 +232,13 @@ The first switch turns the whole group off and brings back the game's own overla
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.2 (2026-11-21)**
+- The capital star on system badges, planet panels and hover panels now points straight up, in gold with an outline in the empire's color.
+- Ship symbols are crisper: each symbol now sits on whole screen pixels at a whole-pixel size (it was resampled differently every frame, soft and shimmering), small details such as crates, figures and the explorer's magnifier are sampled sharper, and thin lines on small symbols are no longer boosted into ragged edges.
+- New pictures for every setting in the launcher, cropped close so the difference shows at the size the launcher draws them, with Vanilla | Mod or Low | High halves, and settings descriptions that say what each picture shows.
+- The four small symbol switches (shadow, outline, brightness, solid lines when small) are gone: they are always on with this mod's ship symbols. Values saved for them are ignored.
+- Renamed: Overall overlay size, Nebula cloud graphics opacity, Nebula overlay map circles fill.
 
 **1.0.1 (2026-11-21)**
 - Overlay size starts one step bigger: the new Normal is the old Larger, and the old Normal is now Smaller; Larger is the old Largest. If you had picked Larger before, you now get the biggest size; pick Normal to go back to what you had.

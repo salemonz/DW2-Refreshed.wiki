@@ -1,6 +1,6 @@
 **Developed worlds come alive: small civilian craft stream between traffic hub stations in low orbit, down to the planet, out to your spaceports, and in and out of warp.**
 
-![Craft round an Ackdarian traffic hub over an ocean world](https://i.imgur.com/sIfGkXO.gif)
+![Craft round an Ackdarian traffic hub over an ocean world](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/traffic/craft-round-ackdarian-traffic.gif)
 
 ## At a glance
 
@@ -21,11 +21,11 @@ Zoom in on a colony of a billion people or more and you'll see:
 - **Your spaceports:** a few streams run between the hubs and the colony's own spaceports, in and out along the edges of a docking bay, leaving the middle to the game's own ships.
 - **Comings and goings:** civilian craft drop out of warp a way out from the planet and fly in to dock at a hub or one of your spaceports; others leave them and warp away, with a short stretch and glow (no flash).
 
-![A Haakonish hub on the horizon, with craft streaming past](https://i.imgur.com/sl6VeCm.jpeg)
+![A Haakonish hub on the horizon, with craft streaming past](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/traffic/haakonish-hub-horizon-craft.jpg)
 
 Streams fanning out from a hub across the planet:
 
-![Streams of craft fanning out from a Gizurean hub](https://i.imgur.com/rxgT2G4.gif)
+![Streams of craft fanning out from a Gizurean hub](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/traffic/streams-craft-fanning-out.gif)
 
 ### Every race its own
 
@@ -33,9 +33,9 @@ All 14 races with their own ships (the 13 playable races and the Shakturi) have 
 
 A colony uses its owner's race, so its hubs match the empire's own ships and stations. Pirate colonies use Human hubs and craft.
 
-![The traffic hub of every race](https://i.imgur.com/SbWuxWF.jpeg)
+![The traffic hub of every race](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/traffic/traffic-hub-every-race.jpg)
 
-![A Gizurean hub over a desert world](https://i.imgur.com/26pT9Td.jpeg)
+![A Gizurean hub over a desert world](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/traffic/gizurean-hub-desert-world.jpg)
 
 ### Growth, decline and war
 
@@ -58,7 +58,7 @@ Traffic grows with the colony, in steps:
 
 Hubs and craft are lit by the system's star and fall into the planet's shadow on the night side, where the hubs' windows and floodlights glow softly. Hubs drift slowly round the planet.
 
-![A Haakonish hub on the night side, over the city lights](https://i.imgur.com/weyh9eT.jpeg)
+![A Haakonish hub on the night side, over the city lights](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/traffic/haakonish-hub-night-side.jpg)
 
 ## Settings
 

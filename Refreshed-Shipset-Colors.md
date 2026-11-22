@@ -19,17 +19,17 @@ Every shipset gets four new colors, and the game's original look stays as Defaul
 - **Ships being built** show your color too.
 - **The game's 2D ship images match**, so selection panels and design lists show the color you picked.
 
-![Recolored ships](https://i.imgur.com/V8B43bl.jpeg)
+![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships.jpg)
 
-![Recolored ships](https://i.imgur.com/X4cXmFp.jpeg)
+![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships-2.jpg)
 
-![Recolored ships](https://i.imgur.com/uaXODua.jpeg)
+![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships-3.jpg)
 
-![Recolored ships](https://i.imgur.com/K8fPU8x.jpeg)
+![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships-4.jpg)
 
-![Recolored ships](https://i.imgur.com/Gu6kw9w.jpeg)
+![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships-5.jpg)
 
-![Recolored ships](https://i.imgur.com/zV3yjuY.jpeg)
+![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships-6.jpg)
 
 ### Pick your ship color at new game setup
 
@@ -37,11 +37,11 @@ The Your Empire and Government page and the Refugee Fleet page get a **Ship Colo
 
 **Looking for the Empire Color button?** It moved to [Refreshed Flags v2](Refreshed-Flags-v2), next to the flag it belongs with. Use that mod to keep choosing your empire color separately from your flag.
 
-![The Ship Color button on the new game page](https://i.imgur.com/0QlZuIl.jpeg)
+![The Ship Color button on the new game page](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-button-new.jpg)
 
-![The Ship Color flyout](https://i.imgur.com/DuAFrVa.png)
+![The Ship Color flyout](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-flyout.png)
 
-![The Ship Color flyout](https://i.imgur.com/B9XjATC.png)
+![The Ship Color flyout](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-flyout-2.png)
 
 ### AI empires get colors too
 
@@ -51,9 +51,9 @@ In a new game, each AI empire of a race with colors picks one at random, with De
 
 The Game Editor's empire page gets a **Ship Color** row under Primary Color. Pick a color and that empire's ships change right away, with no reload.
 
-![The Ship Color row in the Game Editor](https://i.imgur.com/FTQppoJ.png)
+![The Ship Color row in the Game Editor](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-row-game.png)
 
-![Ships recolored from the Game Editor](https://i.imgur.com/lUdbAD7.png)
+![Ships recolored from the Game Editor](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ships-recolored-game-editor.png)
 
 ### Which races have colors
 

@@ -14,7 +14,7 @@ In the base game the star's light comes down steeply from above, and a bright, e
 
 The same scene with the mod off (left) and on (right):
 
-![The same scene with the mod off and on](https://i.imgur.com/ooYIEcd.jpeg)
+![The same scene with the mod off and on](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/lighting/same-scene-mod-off.jpg)
 
 - **Light from the star's side.** The star's light comes in low from its direction instead of from overhead. What you look at is partly lit and partly in shadow.
 - **Dark shadows, not gray ones.** The even fill light is cut way down. A faint cool light from the camera's side keeps hulls in shadow readable, so a ship never turns completely dark.
@@ -28,11 +28,11 @@ The same scene with the mod off (left) and on (right):
 
 **Every race's ships.** It's all lighting, so every hull in the game gets it, with no new textures needed.
 
-![Ships of several races under the new lighting](https://i.imgur.com/engswt7.jpeg)
+![Ships of several races under the new lighting](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/lighting/ships-several-races-under.jpg)
 
 **The shadow side.** With the star behind a ship, the hull you see is in shadow, lit only by the faint cool fill and its own lights.
 
-![A ship seen from its shadow side](https://i.imgur.com/iXGNPka.jpeg)
+![A ship seen from its shadow side](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/lighting/ship-seen-shadow-side.jpg)
 
 ## Settings
 

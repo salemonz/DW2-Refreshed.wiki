@@ -20,15 +20,15 @@ This is the new version of Refreshed Ground Units. If you use the old Refreshed 
 - **Battle cards.** Under each unit: its type symbol in its empire's color and a readable readiness (health) bar.
 - **Bigger unit pictures** wherever there's room.
 
-![Ground combat with per-race troops](https://i.imgur.com/yLmBcYc.png)
+![Ground combat with per-race troops](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/ground/ground-combat-perrace-troops.png)
 
-![Battle cards under each unit](https://i.imgur.com/L730xw6.png)
+![Battle cards under each unit](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/ground/battle-cards-under-each.png)
 
 ### Big garrisons
 
 When a planet holds more troops than fit in a column, the mod stacks units of the same kind under one picture, each with its own readiness bar. No more unreadable stacks.
 
-![Stacked units in a crowded column](https://i.imgur.com/zYliMhi.png)
+![Stacked units in a crowded column](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/ground/stacked-units-crowded-column.png)
 
 ### Colony panel
 
@@ -43,7 +43,7 @@ When a planet holds more troops than fit in a column, the mod stacks units of th
 - **Troops waiting for a transport** get a small arrow on their stack, and the tooltip says how many.
 - **No more useless buttons.** The move up, move down and move to top buttons the game shows for a selected troop are gone; they did nothing for troops.
 
-![The colony panel's troop rows](https://i.imgur.com/ksiC2Za.png)
+![The colony panel's troop rows](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/ground/colony-panels-troop-rows.png)
 
 ### The troops
 
@@ -53,15 +53,15 @@ The first version of this mod brought back a lot of the DW1 art, squeezed into D
 
 Playing with [XL](https://steamcommunity.com/sharedfiles/filedetails/?id=2916197192)? Its per-race militias and advanced armor (the last two columns), battle droids and battlebots get their own art too.
 
-![Troop art, part 1](https://i.imgur.com/LbAvSC9.png)
+![Troop art, part 1](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/ground/troop-art-part-1.png)
 
-![Troop art, part 2](https://i.imgur.com/KqC9AQM.png)
+![Troop art, part 2](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/ground/troop-art-part-2.png)
 
-![Troop art, part 3](https://i.imgur.com/TKlWeBx.png)
+![Troop art, part 3](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/ground/troop-art-part-3.png)
 
 Militias, raiders, battle robots and synthetics get their own art too:
 
-![Militias, raiders, robots and synthetics](https://i.imgur.com/brcn4VW.png)
+![Militias, raiders, robots and synthetics](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/ground/militias-raiders-robots-synthetics.png)
 
 ## Settings
 

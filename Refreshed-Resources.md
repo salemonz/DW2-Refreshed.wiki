@@ -17,22 +17,22 @@ The game's own resource art can be hard to decipher. Is that a metal, a gem or a
 - **Colored backgrounds** show each resource's colony bonus. Learn six colors and you can read any resource list in the game.
 - **Everywhere the game shows resources:** the empire's resource list, the colony panel, the Galactopedia and more.
 
-![Resources in the empire's resource list](https://i.imgur.com/TO7NE4o.png)
+![Resources in the empire's resource list](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/resources/resources-empires-resource-list.png)
 
-![Resources in the colony panel](https://i.imgur.com/oePbATC.png)
+![Resources in the colony panel](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/resources/resources-colony-panel.png)
 
 ### The color key
 
-![Color key of all 85 resources](https://i.imgur.com/2Pel4xn.png)
+![Color key of all 85 resources](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/resources/color-key-all-85.png)
 
 | Background | Example | Meaning |
 |---|---|---|
-| None | ![No background](https://i.imgur.com/dA3Qbd3.jpg) | Used to build ships and stations. No colony bonuses. |
-| Blue | ![Blue background](https://i.imgur.com/42gNlRI.jpg) | Colony Development. |
-| Green | ![Green background](https://i.imgur.com/G3vSnDB.jpg) | Colony Development and Colony Income. |
-| Magenta | ![Magenta background](https://i.imgur.com/Ew81Fjf.jpg) | Colony Development and Population Growth. |
-| Purple | ![Purple background](https://i.imgur.com/1RTS6SY.jpg) | Colony Development and Colony Happiness. |
-| Yellow | ![Yellow background](https://i.imgur.com/mMPn5Hw.jpg) | Super luxury: big bonuses to Colony Development, plus at least one other bonus. |
+| None | ![No background](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/resources/no-background.jpg) | Used to build ships and stations. No colony bonuses. |
+| Blue | ![Blue background](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/resources/blue-background.jpg) | Colony Development. |
+| Green | ![Green background](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/resources/green-background.jpg) | Colony Development and Colony Income. |
+| Magenta | ![Magenta background](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/resources/magenta-background.jpg) | Colony Development and Population Growth. |
+| Purple | ![Purple background](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/resources/purple-background.jpg) | Colony Development and Colony Happiness. |
+| Yellow | ![Yellow background](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/resources/yellow-background.jpg) | Super luxury: big bonuses to Colony Development, plus at least one other bonus. |
 
 Side bonuses (plague curing, research, troop recovery) don't change the color. Yapara Leaf cures plague, but it's a growth resource, so it's magenta.
 
@@ -40,7 +40,7 @@ Side bonuses (plague curing, research, troop recovery) don't change the color. Y
 
 The four resources from the Shadows Rising update get their own art: Yuterre Fungal Spores, Karakulas Spider Venom, Akridos Dragon Skin and Ash Worm Pearls. The art follows the game's own lore for each one: the dragon skin is the leathery bat-like wing, and the pearls sit on volcanic ash.
 
-![The four Shadows Rising resources](https://i.imgur.com/XRplMnY.png)
+![The four Shadows Rising resources](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/resources/four-shadows-rising-resources.png)
 
 ## Settings
 

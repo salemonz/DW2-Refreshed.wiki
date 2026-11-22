@@ -21,7 +21,7 @@ Planets and stars in space are drawn by new shaders, generated on the fly from e
 
 The base game (left) and Refreshed (right), same planet, same view:
 
-![The same planet in the base game and with the mod](https://i.imgur.com/NYkJuKJ.jpeg)
+![The same planet in the base game and with the mod](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/same-planet-base-game.jpg)
 
 - **Real surfaces.** Biomes follow the climate: forests, deserts, tundra and ice caps where they belong, mountain ranges, smooth deep oceans with lighter shallows, and rivers traced downhill once per planet so they join, never loop and reach seas and lakes. Hills and valleys catch the sunlight.
 - **Lava worlds.** Dark rough terrain with broad regions of cooling lava, wisps of hotter lava, lava lakes and yellow-white hot spots. Ash plumes rise over the lava and glow orange from the light of the surface lava.
@@ -35,25 +35,25 @@ The base game (left) and Refreshed (right), same planet, same view:
 
 **Rivers, ice and auroras.** A tundra world with rivers traced downhill, frozen lakes and an aurora over the night side.
 
-![A tundra world with rivers, frozen lakes and an aurora](https://i.imgur.com/MQfjy9l.jpeg)
+![A tundra world with rivers, frozen lakes and an aurora](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/tundra-world-rivers-frozen.jpg)
 
 **Lava worlds.** Regions of cooling lava and hot lakes on dark rock, under drifting ash.
 
-![A lava world](https://i.imgur.com/pcmEIFc.jpeg)
+![A lava world](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/lava-world.jpg)
 
 **Sulphur worlds** look like Io: sulphur plains, ringed calderas and white frost.
 
-![A sulphur world](https://i.imgur.com/IXvcysV.jpeg)
+![A sulphur world](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/sulphur-world.jpg)
 
 **Gas giants.** Sheared belts and zones on a brown dwarf, and an ice giant's soft blue haze.
 
-![A brown dwarf with sheared belts](https://i.imgur.com/qJdMcv9.jpeg)
+![A brown dwarf with sheared belts](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/brown-dwarf-sheared-belts.jpg)
 
-![An ice giant](https://i.imgur.com/gIzGXgi.jpeg)
+![An ice giant](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/ice-giant.jpg)
 
 **Bombardment.** A planet under bombardment: fire fronts burning across the land, charred ground behind them.
 
-![A planet under bombardment](https://i.imgur.com/qK7ry4b.jpeg)
+![A planet under bombardment](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/planet-under-bombardment.jpg)
 
 ### Stars and skies
 
@@ -63,11 +63,11 @@ The base game (left) and Refreshed (right), same planet, same view:
 - **Your own sky.** Nebula brightness, star brightness and star count are adjustable down to a pure black sky.
 - **Clear view inside nebulae:** the thick haze the game draws over planets, stations and ships in nebula systems is thinned, and the sky glows with the nebula's color instead.
 
-![A star up close](https://i.imgur.com/I2NFL43.jpeg)
+![A star up close](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/star-up-close.jpg)
 
-![A black hole](https://i.imgur.com/LXIg9Dh.jpeg)
+![A black hole](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/black-hole.jpg)
 
-![A system sky](https://i.imgur.com/ZQfVifm.jpeg)
+![A system sky](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/system-sky.jpg)
 
 ### Planet art
 
@@ -80,15 +80,15 @@ The art of the former Refreshed Planets mod. The base game shows the same pictur
 
 Each set has its own switch. Selected ships and stations keep the game's view from orbit, so they don't look parked on the ground.
 
-![Old and new planet and star icons](https://i.imgur.com/NYpD1Nx.png)
+![Old and new planet and star icons](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/old-new-planet-star.png)
 
-![Surface scenes and ground battle maps](https://i.imgur.com/2Q9n0Pk.png)
+![Surface scenes and ground battle maps](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/surface-scenes-ground-battle.png)
 
 ### Main menu
 
 A framed planet vista (a crescent world with city lights, an ice, volcanic or desert world, or an icy moon) drifting slowly under a yellow star, instead of a random planet with a station in the camera's face.
 
-![A main menu vista](https://i.imgur.com/yLwxOlh.jpeg)
+![A main menu vista](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/main-menu-vista.jpg)
 
 ## Settings
 

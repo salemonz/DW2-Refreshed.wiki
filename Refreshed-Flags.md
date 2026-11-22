@@ -18,11 +18,11 @@ This is the new version of Refreshed Flags. If you use the old Refreshed Flags o
 - **The game's own flags stay.** Nothing is replaced, so every vanilla flag is still there to pick.
 - **Empire colors match the flag**, just like the game's own flags.
 
-![New flags, part 1](https://i.imgur.com/RSQLzcQ.jpeg)
+![New flags, part 1](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/flags/new-flags-part-1.jpg)
 
-![New flags, part 2](https://i.imgur.com/A5q6dB4.jpeg)
+![New flags, part 2](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/flags/new-flags-part-2.jpg)
 
-![New flags, part 3](https://i.imgur.com/fPaeVqj.jpeg)
+![New flags, part 3](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/flags/new-flags-part-3.jpg)
 
 ### AI empires fly the new flags too
 
@@ -46,11 +46,11 @@ The game's flag picker is a small, unlabeled grid that runs off the screen once 
 - **Sized to your screen**, with a scroll wheel and scroll bar when it doesn't all fit.
 - **Pirate games get the same picker** for the pirate flags (Pirate Faction and Lone Pirate).
 
-![The grouped flag picker](https://i.imgur.com/RiW0fKW.jpeg)
+![The grouped flag picker](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/flags/grouped-flag-picker.jpg)
 
-![Scrolling through the race groups](https://i.imgur.com/9luT3Bd.jpeg)
+![Scrolling through the race groups](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/flags/scrolling-through-race-groups.jpg)
 
-![The pirate flag picker](https://i.imgur.com/1SIPBva.jpeg)
+![The pirate flag picker](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/flags/pirate-flag-picker.jpg)
 
 ### Choose your empire color
 
@@ -62,9 +62,9 @@ The Game Editor's empire page gets a **Flag** button, between Government and Pri
 
 Primary Color gets the same **Flag** entry at the top of its list, to put an empire back on its flag's color, and shows "Flag" while it has it.
 
-![The Flag button in the Game Editor](https://i.imgur.com/XHAJuBO.jpeg)
+![The Flag button in the Game Editor](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/flags/flag-button-game-editor.jpg)
 
-![Picking a new flag in the Game Editor](https://i.imgur.com/ELQUxq5.jpeg)
+![Picking a new flag in the Game Editor](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/flags/picking-new-flag-game.jpg)
 
 ## Settings
 

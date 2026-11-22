@@ -23,11 +23,11 @@ Stars and empires first, with a quiet backdrop behind them. Pick a look in the l
 
 The same view: the game, Bold Galaxy, Dark Galaxy.
 
-![The same view in the game's look, Bold Galaxy and Dark Galaxy](https://i.imgur.com/bBJ8rkh.jpeg)
+![The same view in the game's look, Bold Galaxy and Dark Galaxy](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/looks-compare.jpg)
 
 The whole galaxy.
 
-![The whole galaxy map](https://i.imgur.com/XWJvqmX.jpeg)
+![The whole galaxy map: the game, Bold Galaxy, Dark Galaxy](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/galaxy-whole.jpg)
 
 Also:
 
@@ -37,7 +37,7 @@ Also:
 - System names in their owner's color.
 - Each empire's emblem in full color, with its name laid into its territory.
 
-![Stars, nebulae, pirate zones and empire emblems](https://i.imgur.com/umBqVmb.jpeg)
+![Pirate zone stripes, emblems, stars by type, nebulae](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/galaxy-details.jpg)
 
 ### Part 2: the overlays
 
@@ -50,13 +50,13 @@ The game draws most map information as filled, colored shapes on the map surface
 
 Everything gets a small drop shadow so it reads over territory and nebulae.
 
-![Markers and areas on the galaxy map](https://i.imgur.com/Gfdj2Z7.jpeg)
+![Markers and areas on the galaxy map, the game and this mod](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/markers-before-after.jpg)
 
 #### A selection that stays out of the way
 
 The game's thick ring sat on top of the ship you picked. This mod uses a thin square reticle with corner brackets that gently pulse, sized to the ship, with its role and fleet mark inside. Hovering shows the same reticle, fainter.
 
-![The selection reticle](https://i.imgur.com/g9sWLai.gif)
+![The game's selection ring and this mod's reticle](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/reticle.gif)
 
 #### Three buttons
 
@@ -65,6 +65,8 @@ Three buttons sit to the left of the game's zoom buttons (bottom right). Your ch
 - **Territory:** Full, Borders only (no fill, so the galaxy shows through) or Off.
 - **Ships close in:** Normal, Tactical (reticles on every ship, also **Shift + comma**) or Clean (nothing over the ships, for watching battles).
 - **Private sector:** Full, Faded (the default) or Removed. It covers freighter, passenger and mining ship symbols, and mining and resort stations, to cut late-game clutter. A private ship you hover or select always shows.
+
+![The three buttons and their choices](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/buttons.png)
 
 Close in, ship symbols draw over the ship models, not under them.
 
@@ -77,7 +79,9 @@ Areas are drawn where they meet the map.
 - **Fuel range** is one clean dashed ring with a "Fuel 35/300" label, red when the tank is low.
 - **A selected fleet** gets the same ring, in place of the game's yellow and orange circles. It reaches as far as the fleet's lowest-fuel ship can go, and its label gives that ship's fuel ("Fuel 64% (lowest)").
 
-![Nebulae, storms and fuel range](https://i.imgur.com/dpgTTPY.jpeg)
+![Nebula Boundaries overlay: the game, Bold Galaxy, Dark Galaxy](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/nebulae-before-after.jpg)
+
+![Fuel range of a selected fleet](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/fuel-range.jpg)
 
 #### Colony rings that tell you something
 
@@ -100,11 +104,13 @@ Areas are drawn where they meet the map.
 - **Pings** as fixed-size markers: places waiting to be looked at, list items you point at, places a list highlights, and message locations, with an arrow at the screen edge when off screen.
 - **Build buttons and hotkeys** show role symbols instead of tiny hull pictures.
 
-![Ship role symbols](https://i.imgur.com/rdXmMSu.png)
+![Ship symbols: one shape per role](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/legend-symbols.png)
 
-![System badges and panels](https://i.imgur.com/IjJUQX8.png)
+![Reading a system badge, alerts, glyphs and map marks](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/legend-badges.png)
 
-![Hover panels and planet panels](https://i.imgur.com/BRPMh1w.jpeg)
+![Hover panels: system badge, ship, fleet, planet, station](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/panels.jpg)
+
+![The system view: the game and this mod](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/system-before-after.jpg)
 
 ## Settings
 
@@ -116,92 +122,92 @@ Sizes: **Overlay size** scales everything this mod draws. On top of that, the ga
 
 ### Galaxy map look
 
-| Setting | Options or range | Default | What it does |
-|---|---|---|---|
-| Overall overlay size | Smaller, Normal, Larger | Normal | Size of everything this mod draws over the map and in its panels: ship symbols and reticles, system badges, planet and hover panels, colony rings and links, map pings, range rings, nebula outlines, and their icons and text. Smaller is a fifth smaller, Larger a fifth bigger. Normal is what Larger was before 1.0.1. |
-| Border width | Thin, Normal, Thick, Thickest | Normal | How thick empire borders are, with Bold or Dark territory. |
-| Border opacity | 0.2 to 2 | 1 | How strong the borders and the glow along them are, relative to the chosen look (Dark Galaxy's are already softer). |
-| Nebula cloud graphics opacity | 0 to 1.5 | 1 | How strong the nebula clouds on the map are: the colored clouds of storms and the dark dust of plain nebulae, relative to the chosen look. 0 hides them. |
-| Nebula overlay map circles fill | 0 to 2 | 1 | How strong the filled areas are while the Nebula Boundaries overlay is on: each storm's disc and the pools of unexplored nebulae. The outlines stay. 0 is outlines only. |
+| Setting | Options or range | Default | What it does | Picture |
+|---|---|---|---|---|
+| Overall overlay size | Smaller, Normal, Larger | Normal | Size of everything this mod draws over the map and in its panels: ship symbols and reticles, system badges, planet and hover panels, colony rings and links, map pings, range rings, nebula outlines, and their icons and text. Smaller is a fifth smaller, Larger a fifth bigger. Normal is what Larger was before 1.0.1. | Smaller<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/overlay-size-smaller.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/overlay-size-smaller.jpg" width="150" alt="Overall overlay size: Smaller"></a><br>Normal<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/overlay-size-normal.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/overlay-size-normal.jpg" width="150" alt="Overall overlay size: Normal"></a><br>Larger<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/overlay-size-larger.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/overlay-size-larger.jpg" width="150" alt="Overall overlay size: Larger"></a> |
+| Border width | Thin, Normal, Thick, Thickest | Normal | How thick empire borders are, with Bold or Dark territory. | Thin<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/border-width-thin.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/border-width-thin.jpg" width="150" alt="Border width: Thin"></a><br>Normal<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/border-width-normal.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/border-width-normal.jpg" width="150" alt="Border width: Normal"></a><br>Thick<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/border-width-thick.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/border-width-thick.jpg" width="150" alt="Border width: Thick"></a><br>Thickest<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/border-width-thickest.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/border-width-thickest.jpg" width="150" alt="Border width: Thickest"></a> |
+| Border opacity | 0.2 to 2 | 1 | How strong the borders and the glow along them are, relative to the chosen look (Dark Galaxy's are already softer). | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/border-opacity.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/border-opacity.jpg" width="220" alt="Border opacity"></a> |
+| Nebula cloud graphics opacity | 0 to 1.5 | 1 | How strong the nebula clouds on the map are: the colored clouds of storms and the dark dust of plain nebulae, relative to the chosen look. 0 hides them. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/nebula-cloud-opacity.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/nebula-cloud-opacity.jpg" width="220" alt="Nebula cloud graphics opacity"></a> |
+| Nebula overlay map circles fill | 0 to 2 | 1 | How strong the filled areas are while the Nebula Boundaries overlay is on: each storm's disc and the pools of unexplored nebulae. The outlines stay. 0 is outlines only. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/nebula-fill-opacity.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/nebula-fill-opacity.jpg" width="220" alt="Nebula overlay map circles fill"></a> |
 
 ### Galaxy Map Preset
 
-| Setting | Options or range | Default | What it does |
-|---|---|---|---|
-| Galaxy Map Preset | Bold Galaxy, Dark Galaxy | Bold Galaxy | The overall look of the galaxy map. Bold Galaxy: the galaxy built from its stars with its glow and nebulae, and bold territory with a see-through fill. Dark Galaxy: black space with faint distant stars, no galaxy glow, quiet nebulae, dark territory fills in each empire's color with brighter borders, and brighter map overlays. The settings under Adjust the preset start from the chosen preset. Star, ship symbol, name and overlay settings apply with every preset. |
+| Setting | Options or range | Default | What it does | Picture |
+|---|---|---|---|---|
+| Galaxy Map Preset | Bold Galaxy, Dark Galaxy | Bold Galaxy | The overall look of the galaxy map. Bold Galaxy: the galaxy built from its stars with its glow and nebulae, and bold territory with a see-through fill. Dark Galaxy: black space with faint distant stars, no galaxy glow, quiet nebulae, dark territory fills in each empire's color with brighter borders, and brighter map overlays. The settings under Adjust the preset start from the chosen preset. Star, ship symbol, name and overlay settings apply with every preset. | Bold Galaxy<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/look-bold-galaxy.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/look-bold-galaxy.jpg" width="150" alt="Galaxy Map Preset: Bold Galaxy"></a><br>Dark Galaxy<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/look-dark-galaxy.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/look-dark-galaxy.jpg" width="150" alt="Galaxy Map Preset: Dark Galaxy"></a> |
 
 ### Adjust the preset
 
 Every setting here starts at the preset's own value: a slider at 1, or a choice at **Preset's choice**, leaves it as the preset has it. Sliders multiply the preset's value (1.5 is half again as much).
 
-| Setting | Options or range | Default | What it does |
-|---|---|---|---|
-| Galaxy background | Preset's choice, From the stars, Black with distant stars, Black, Game's swirl | Preset's choice | What the map shows behind the stars. From the stars: a backdrop built from your galaxy's own stars (core glow, arm light, dust lanes, distant stars and galaxies beyond), matching the galaxy shape you chose. Black with distant stars: black space with only faint distant stars and galaxies. Black: pure black. Game's swirl: the game's spiral swirl. Bold Galaxy uses From the stars, Dark Galaxy Black with distant stars. |
-| Galaxy glow | 0 to 2 | 1 | How bright the galaxy's core and arm light are. Needs the background From the stars; picking it over Dark Galaxy's black brings Bold Galaxy's glow. |
-| Galaxy dust | 0 to 1.5 | 1 | How dark the dust lanes and the nebula dust clouds are. 0 is none. |
-| Glowing nebulae | 0 to 4 | 1 | How bright the colored glowing nebulae are. Dark Galaxy's are a quarter of Bold Galaxy's, so 4 there matches Bold. Needs the background From the stars. |
-| Distant stars and galaxies | 0 to 3 | 1 | How bright the faint stars and distant galaxies beyond your galaxy are. 0 is black space. |
-| Nebulae as dark dust | Preset's choice, On, Off | Preset's choice | Nebulae as dark dust clouds instead of brown haze (both presets use dust). Off: the game's colors. |
-| Territory style | Preset's choice, Bold, Dark, Game's own | Preset's choice | Bold: a border line in each empire's color with a glow fading inward, a dark see-through fill, each empire's emblem in its own colors with its name in white, and stars drawn on top. Dark: as Bold, with dark fills of even brightness in each empire's color and brighter borders. Game's own: the game's territory. |
-| Territory fill opacity | 0.25 to 2.5 | 1 | How solid the inside of each territory is, zoomed out. It turns lighter as you zoom in. |
-| Emblem and name opacity | 0 to 2 | 1 | How visible each empire's emblem and name are in its territory. 0 hides them. |
-| Pirate zone opacity | 0 to 3 | 1 | How strong the hatching over pirate zones is (Dark Galaxy's is about a third of Bold Galaxy's). 0 hides it. |
-| Use my custom look from before | On / Off | Off | Only for players who used "Use custom look" before 1.0.1: on, those choices are the base instead of the preset, and the settings above adjust them. |
+| Setting | Options or range | Default | What it does | Picture |
+|---|---|---|---|---|
+| Galaxy background | Preset's choice, From the stars, Black with distant stars, Black, Game's swirl | Preset's choice | What the map shows behind the stars. From the stars: a backdrop built from your galaxy's own stars (core glow, arm light, dust lanes, distant stars and galaxies beyond), matching the galaxy shape you chose. Black with distant stars: black space with only faint distant stars and galaxies. Black: pure black. Game's swirl: the game's spiral swirl. Bold Galaxy uses From the stars, Dark Galaxy Black with distant stars. | From the stars<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/background-from-the-stars.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/background-from-the-stars.jpg" width="150" alt="Galaxy background: From the stars"></a><br>Black with distant stars<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/background-black-with-distant-stars.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/background-black-with-distant-stars.jpg" width="150" alt="Galaxy background: Black with distant stars"></a><br>Black<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/background-black.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/background-black.jpg" width="150" alt="Galaxy background: Black"></a><br>Game's swirl<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/background-games-swirl.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/background-games-swirl.jpg" width="150" alt="Galaxy background: Game's swirl"></a> |
+| Galaxy glow | 0 to 2 | 1 | How bright the galaxy's core and arm light are. Needs the background From the stars; picking it over Dark Galaxy's black brings Bold Galaxy's glow. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/galaxy-glow.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/galaxy-glow.jpg" width="220" alt="Galaxy glow"></a> |
+| Galaxy dust | 0 to 1.5 | 1 | How dark the dust lanes and the nebula dust clouds are. 0 is none. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/galaxy-dust.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/galaxy-dust.jpg" width="220" alt="Galaxy dust"></a> |
+| Glowing nebulae | 0 to 4 | 1 | How bright the colored glowing nebulae are. Dark Galaxy's are a quarter of Bold Galaxy's, so 4 there matches Bold. Needs the background From the stars. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/nebula-glow.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/nebula-glow.jpg" width="220" alt="Glowing nebulae"></a> |
+| Distant stars and galaxies | 0 to 3 | 1 | How bright the faint stars and distant galaxies beyond your galaxy are. 0 is black space. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/far-sky.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/far-sky.jpg" width="220" alt="Distant stars and galaxies"></a> |
+| Nebulae as dark dust | Preset's choice, On, Off | Preset's choice | Nebulae as dark dust clouds instead of brown haze (both presets use dust). Off: the game's colors. | On<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/nebula-dust-on.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/nebula-dust-on.jpg" width="150" alt="Nebulae as dark dust: On"></a><br>Off<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/nebula-dust-off.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/nebula-dust-off.jpg" width="150" alt="Nebulae as dark dust: Off"></a> |
+| Territory style | Preset's choice, Bold, Dark, Game's own | Preset's choice | Bold: a border line in each empire's color with a glow fading inward, a dark see-through fill, each empire's emblem in its own colors with its name in white, and stars drawn on top. Dark: as Bold, with dark fills of even brightness in each empire's color and brighter borders. Game's own: the game's territory. | Bold<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/territory-bold.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/territory-bold.jpg" width="150" alt="Territory style: Bold"></a><br>Dark<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/territory-dark.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/territory-dark.jpg" width="150" alt="Territory style: Dark"></a><br>Game's own<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/territory-games-own.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/territory-games-own.jpg" width="150" alt="Territory style: Game's own"></a> |
+| Territory fill opacity | 0.25 to 2.5 | 1 | How solid the inside of each territory is, zoomed out. It turns lighter as you zoom in. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/territory-fill.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/territory-fill.jpg" width="220" alt="Territory fill opacity"></a> |
+| Emblem and name opacity | 0 to 2 | 1 | How visible each empire's emblem and name are in its territory. 0 hides them. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/label-opacity.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/label-opacity.jpg" width="220" alt="Emblem and name opacity"></a> |
+| Pirate zone opacity | 0 to 3 | 1 | How strong the hatching over pirate zones is (Dark Galaxy's is about a third of Bold Galaxy's). 0 hides it. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/pirate-opacity.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/pirate-opacity.jpg" width="220" alt="Pirate zone opacity"></a> |
+| Use my custom look from before | On / Off | Off | Only for players who used "Use custom look" before 1.0.1: on, those choices are the base instead of the preset, and the settings above adjust them. |  |
 
 ### Stars
 
-| Setting | Options or range | Default | What it does |
-|---|---|---|---|
-| Galaxy map star look | On / Off | On | Draws stars as a bright near-white disc with a crisp edge and a thin rim in the star's color. Off: the game's soft star dots. |
-| Star size by type | On / Off | On | Makes giants clearly bigger, and dwarfs and neutron stars clearly smaller, so star types are easy to tell apart. |
-| Galaxy map star size | Small, Normal, Large | Normal | Size of every star on the map. Small is half of Normal, Large one and a half times. |
-| Star colors by type | On / Off | On | Truer star colors by type: deep red dwarfs, orange giants, warm yellow-white main sequence, bluish white dwarfs and blue giants. |
+| Setting | Options or range | Default | What it does | Picture |
+|---|---|---|---|---|
+| Galaxy map star look | On / Off | On | Draws stars as a bright near-white disc with a crisp edge and a thin rim in the star's color. Off: the game's soft star dots. |  |
+| Star size by type | On / Off | On | Makes giants clearly bigger, and dwarfs and neutron stars clearly smaller, so star types are easy to tell apart. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/star-size-by-type.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/star-size-by-type.jpg" width="220" alt="Star size by type"></a> |
+| Galaxy map star size | Small, Normal, Large | Normal | Size of every star on the map. Small is half of Normal, Large one and a half times. | Small<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/star-size-small.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/star-size-small.jpg" width="150" alt="Galaxy map star size: Small"></a><br>Normal<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/star-size-normal.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/star-size-normal.jpg" width="150" alt="Galaxy map star size: Normal"></a><br>Large<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/star-size-large.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/star-size-large.jpg" width="150" alt="Galaxy map star size: Large"></a> |
+| Star colors by type | On / Off | On | Truer star colors by type: deep red dwarfs, orange giants, warm yellow-white main sequence, bluish white dwarfs and blue giants. |  |
 
 ### Ship symbols and markers
 
 The first switch turns the whole group off and brings back the game's symbols and selection ring.
 
-| Setting | Options or range | Default | What it does |
-|---|---|---|---|
-| Use this mod's ship symbols (off: the game's own) | On / Off | On | Off restores the game's ship, station and fleet symbols and its selection ring, whatever the settings below say. On, symbols always have a small shadow and outline, are as bright as their empire's border, and stay solid when small. |
-| A symbol for every ship role | On / Off | On | Each kind of ship, station and fleet gets its own symbol: warships pointed, civilian ships rounded (freighters hollow), stations hexagons, fleets in corner brackets with their role's mark. Space creatures keep the game's symbol. Off: the game's few shared symbols. |
-| Ship symbols at a fixed size | On / Off | On | Ship and fleet symbols stay the same size on screen at every zoom (a little larger close in) and face the screen, instead of growing until they crowd the map. |
-| Upright ship symbols | On / Off | On | Keeps ship and fleet symbols upright at any map rotation (the game draws them upside down in its default view). See [Compatibility](#compatibility) for Troop Logistics and other mods that turn symbols. |
-| Ship symbols close in and selection reticle | On / Off | On | In the system and location views, ship symbols fade out once you can see the ships. The selected and hovered ship, planet or star get the square reticle in place of the game's ring, and your ships in trouble show status badges. Shift + comma shows reticles around every ship. Needs A symbol for every ship role. |
+| Setting | Options or range | Default | What it does | Picture |
+|---|---|---|---|---|
+| Use this mod's ship symbols (off: the game's own) | On / Off | On | Off restores the game's ship, station and fleet symbols and its selection ring, whatever the settings below say. On, symbols always have a small shadow and outline, are as bright as their empire's border, and stay solid when small. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/symbols-refreshed.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/symbols-refreshed.jpg" width="220" alt="Use this mod's ship symbols (off: the game's own)"></a> |
+| A symbol for every ship role | On / Off | On | Each kind of ship, station and fleet gets its own symbol: warships pointed, civilian ships rounded (freighters hollow), stations hexagons, fleets in corner brackets with their role's mark. Space creatures keep the game's symbol. Off: the game's few shared symbols. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/symbols-role.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/symbols-role.jpg" width="220" alt="A symbol for every ship role"></a> |
+| Ship symbols at a fixed size | On / Off | On | Ship and fleet symbols stay the same size on screen at every zoom (a little larger close in) and face the screen, instead of growing until they crowd the map. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/symbols-fixed-size.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/symbols-fixed-size.jpg" width="220" alt="Ship symbols at a fixed size"></a> |
+| Upright ship symbols | On / Off | On | Keeps ship and fleet symbols upright at any map rotation (the game draws them upside down in its default view). See [Compatibility](#compatibility) for Troop Logistics and other mods that turn symbols. |  |
+| Ship symbols close in and selection reticle | On / Off | On | In the system and location views, ship symbols fade out once you can see the ships. The selected and hovered ship, planet or star get the square reticle in place of the game's ring, and your ships in trouble show status badges. Shift + comma shows reticles around every ship. Needs A symbol for every ship role. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/ship-frames.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/ship-frames.jpg" width="220" alt="Ship symbols close in and selection reticle"></a> |
 
 ### Panels
 
 The first switch turns the whole group off and brings back every one of the game's own panels.
 
-| Setting | Options or range | Default | What it does |
-|---|---|---|---|
-| Use this mod's panels (off: the game's own) | On / Off | On | Calmer system badges on the galaxy map, planet panels in the system and location views, and this mod's hover panels. Off restores all the game's panels. |
-| Hover panels | On / Off | On | This mod's panel when you hover a ship, fleet, planet, star, space creature or debris, in the owner's colors with role symbols, status and the owner's flag. Off: the game's hover pop-ups. |
-| Planet panels | On / Off | On | Quiet planet panels in the system and location views: colonies show population, mood, bases and troops at rest, other planets just a faint name; everything, including resources, on hover. |
-| Alert icons | On / Off | On | Small alert discs (danger, enemy fleet, invasion or siege, boarding, plague, disaster) on system badges and planet panels, with a colored stripe on the panel's left edge. An alerted badge shows at full strength. |
-| Badge opacity | Subtle, Normal, Strong | Normal | How strongly badges and planet names show at rest. Normal: your systems 80%, other empires' 55%, uncolonized names faint. Subtle is quieter, Strong closer to the game. Hovered, selected and alerted badges are always at full strength. |
+| Setting | Options or range | Default | What it does | Picture |
+|---|---|---|---|---|
+| Use this mod's panels (off: the game's own) | On / Off | On | Calmer system badges on the galaxy map, planet panels in the system and location views, and this mod's hover panels. Off restores all the game's panels. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/panels-refreshed.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/panels-refreshed.jpg" width="220" alt="Use this mod's panels (off: the game's own)"></a> |
+| Hover panels | On / Off | On | This mod's panel when you hover a ship, fleet, planet, star, space creature or debris, in the owner's colors with role symbols, status and the owner's flag. Off: the game's hover pop-ups. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/panels-hover.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/panels-hover.jpg" width="220" alt="Hover panels"></a> |
+| Planet panels | On / Off | On | Quiet planet panels in the system and location views: colonies show population, mood, bases and troops at rest, other planets just a faint name; everything, including resources, on hover. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/panels-planets.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/panels-planets.jpg" width="220" alt="Planet panels"></a> |
+| Alert icons | On / Off | On | Small alert discs (danger, enemy fleet, invasion or siege, boarding, plague, disaster) on system badges and planet panels, with a colored stripe on the panel's left edge. An alerted badge shows at full strength. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/panels-alerts.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/panels-alerts.jpg" width="220" alt="Alert icons"></a> |
+| Badge opacity | Subtle, Normal, Strong | Normal | How strongly badges and planet names show at rest. Normal: your systems 80%, other empires' 55%, uncolonized names faint. Subtle is quieter, Strong closer to the game. Hovered, selected and alerted badges are always at full strength. | Subtle<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/badge-opacity-subtle.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/badge-opacity-subtle.jpg" width="150" alt="Badge opacity: Subtle"></a><br>Normal<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/badge-opacity-normal.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/badge-opacity-normal.jpg" width="150" alt="Badge opacity: Normal"></a><br>Strong<br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/badge-opacity-strong.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/badge-opacity-strong.jpg" width="150" alt="Badge opacity: Strong"></a> |
 
 ### Map overlays
 
 The first switch turns the whole group off and brings back the game's own overlays.
 
-| Setting | Options or range | Default | What it does |
-|---|---|---|---|
-| Use this mod's map overlays (off: the game's own) | On / Off | On | This mod's links to capital, colony rings and base diamonds, fuel range, area boundaries, map pings, overlay shadows and system names. Off restores the game's overlays. |
-| Links to capital as trunks and spurs | On / Off | On | A spaceport's link toward the capital as a solid line, a colony's link to its nearest spaceport as a dotted line, both thin and in the empire's color, with a small ring where a link passes through another empire's system. Off: the game's dashed lines. |
-| Colony rings and base diamonds | On / Off | On | A double thin ring for a colony (one faint ring for outposts only), a short arc for each other empire with a colony there, and a diamond around systems with a base (not mining stations). Off: the game's filled circles. |
-| Clearer fuel range | On / Off | On | The selected ship's or fleet's fuel range as amber dashes with a faint band inside (red-orange below a quarter tank) and a small label; a fleet's ring is set by its lowest-fuel ship. Leaves out the jump range circle, since fuel is what limits a trip. |
-| Clearer area boundaries | On / Off | On | Nebulae, storms and long-range scanner coverage drawn where they meet the map, in place of hazy bubbles and white spheres: each storm a disc in a deep shade of its color with its own outline, unexplored nebulae as gray pools. Shows with the game's Nebula Boundaries or Long Range Scanners overlay on. Hover a nebula's outline for its name. |
-| Clearer map pings | On / Off | On | Pings as fixed-size markers: a gold ring with ticks for places waiting to be looked at, a white ring with closing brackets for things pointed at in a list, slowly turning red-orange arcs for places a list shows (such as Dangerous Locations), and rings in a message's color for its location, with an arrow at the screen edge when off screen. |
-| Overlay shadows | On / Off | On | The same small drop shadow as the ship symbols on circles around systems, lines between systems, travel lines and arrows, the selection circle, fuel range and colony markers. |
-| Territory and ship view buttons | On / Off | On | Adds the buttons left of the game's zoom buttons (Territory, Ships close in, Private sector). Off hides them. |
-| Clearer system names | On / Off | On | Draws system names brighter, with a dark outline, so they stand out from the background. |
+| Setting | Options or range | Default | What it does | Picture |
+|---|---|---|---|---|
+| Use this mod's map overlays (off: the game's own) | On / Off | On | This mod's links to capital, colony rings and base diamonds, fuel range, area boundaries, map pings, overlay shadows and system names. Off restores the game's overlays. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/overlays-refreshed.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/overlays-refreshed.jpg" width="220" alt="Use this mod's map overlays (off: the game's own)"></a> |
+| Links to capital as trunks and spurs | On / Off | On | A spaceport's link toward the capital as a solid line, a colony's link to its nearest spaceport as a dotted line, both thin and in the empire's color, with a small ring where a link passes through another empire's system. Off: the game's dashed lines. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/capital-links.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/capital-links.jpg" width="220" alt="Links to capital as trunks and spurs"></a> |
+| Colony rings and base diamonds | On / Off | On | A double thin ring for a colony (one faint ring for outposts only), a short arc for each other empire with a colony there, and a diamond around systems with a base (not mining stations). Off: the game's filled circles. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/colony-rings.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/colony-rings.jpg" width="220" alt="Colony rings and base diamonds"></a> |
+| Clearer fuel range | On / Off | On | The selected ship's or fleet's fuel range as amber dashes with a faint band inside (red-orange below a quarter tank) and a small label; a fleet's ring is set by its lowest-fuel ship. Leaves out the jump range circle, since fuel is what limits a trip. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/fuel-range.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/fuel-range.jpg" width="220" alt="Clearer fuel range"></a> |
+| Clearer area boundaries | On / Off | On | Nebulae, storms and long-range scanner coverage drawn where they meet the map, in place of hazy bubbles and white spheres: each storm a disc in a deep shade of its color with its own outline, unexplored nebulae as gray pools. Shows with the game's Nebula Boundaries or Long Range Scanners overlay on. Hover a nebula's outline for its name. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/nebula-boundaries.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/nebula-boundaries.jpg" width="220" alt="Clearer area boundaries"></a> |
+| Clearer map pings | On / Off | On | Pings as fixed-size markers: a gold ring with ticks for places waiting to be looked at, a white ring with closing brackets for things pointed at in a list, slowly turning red-orange arcs for places a list shows (such as Dangerous Locations), and rings in a message's color for its location, with an arrow at the screen edge when off screen. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/map-pings.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/map-pings.jpg" width="220" alt="Clearer map pings"></a> |
+| Overlay shadows | On / Off | On | The same small drop shadow as the ship symbols on circles around systems, lines between systems, travel lines and arrows, the selection circle, fuel range and colony markers. |  |
+| Territory and ship view buttons | On / Off | On | Adds the buttons left of the game's zoom buttons (Territory, Ships close in, Private sector). Off hides them. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/overlay-buttons.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/overlay-buttons.jpg" width="220" alt="Territory and ship view buttons"></a> |
+| Clearer system names | On / Off | On | Draws system names brighter, with a dark outline, so they stand out from the background. |  |
 
 ### Build screens
 
-| Setting | Options or range | Default | What it does |
-|---|---|---|---|
-| Symbols on build buttons and hotkeys | On / Off | On | Shows role symbols as white marks on the selection bar's build buttons and in the top bar's ship hotkey slots, in place of small ship pictures. Needs A symbol for every ship role. |
+| Setting | Options or range | Default | What it does | Picture |
+|---|---|---|---|---|
+| Symbols on build buttons and hotkeys | On / Off | On | Shows role symbols as white marks on the selection bar's build buttons and in the top bar's ship hotkey slots, in place of small ship pictures. Needs A symbol for every ship role. | <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/build-buttons.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/galaxy-and-overlays/settings/build-buttons.jpg" width="220" alt="Symbols on build buttons and hotkeys"></a> |
 
 ## Compatibility
 

@@ -4,7 +4,7 @@
 
 ## At a glance
 
-- **Current version:** [0.9.4](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Orbital-Traffic-v0.9.4)
+- **Current version:** [0.9.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Orbital-Traffic-v0.9.5)
 - **Steam Workshop:** [Refreshed Orbital Traffic](https://steamcommunity.com/sharedfiles/filedetails/?id=3842774959)
 - **What it touches:** visual only. No real ships, nothing to select, nothing that changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -93,6 +93,9 @@ Open the **DW2 Mod Launcher**, select **Refreshed Orbital Traffic**, and open it
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**0.9.5 (2026-11-22)**
+- No changes in game. The Workshop page's pictures now come from this wiki page.
 
 **0.9.4 (2026-11-21)**
 - Fixed: loading a save while looking at a planet could start its traffic from the previous game's numbers.

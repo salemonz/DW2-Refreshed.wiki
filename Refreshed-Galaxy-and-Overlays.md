@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.4](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.4)
+- **Current version:** [1.0.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.5)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -240,7 +240,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.5 (not yet released)**
+**1.0.5 (2026-11-23)**
 
 - Calmer panels: every panel (system badges, planet panels, and the ship, fleet, planet and station hover panels) now has a nearly dark background with only a hint of the empire's color, firm enough that the territory underneath no longer shows through, at rest or on hover. Bright empires' panels were hard to read.
 - Colors keyed to each empire's own color: names, panel borders, base and mining marks, reticles and colony rings now use the empire's color as it is, no longer lifted toward white. Very dark empire colors are still lightened just enough to read on the black map.

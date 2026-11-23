@@ -36,12 +36,13 @@ Every comparison below is the same scene with the mod off (left) and on (right).
 - **Hits spread across the hull.** Each shot lands at its own point instead of at the ship's center.
 - **Armor burns.** Hits leave heated patches that cool from orange to red, so you can see armor damage happening.
 - **Missile craters** with a scorched middle and a glowing torn edge.
-- **Different weapons, different hits.** Energy bolts pop, kinetic slugs glance off shields in a white spark, and beams hold a bright contact point.
+- **Different weapons, different hits.** Energy bolts pop, kinetic slugs glance off shields with a quick glint and a small ripple and leave a glowing pinpoint in armor, and beams hold a bright contact point.
 
 ### Weapons
 
 - **Beams:** thin lances with a white-hot core instead of thick colored bars. Each family fires differently: pulsing lasers, racing rail streams, flickering lances. They start at the turret, with a small muzzle glow.
 - **Bolts:** 52 direct-fire weapons in six styles that climb with tech level, from plain kinetic needles and energy bolts up to darts, comets and exotic shapes.
+- **Kinetic slugs:** three weights by role. Point defense fires small chips, main guns a warm tracer, and heavy guns a longer, brighter round, so a main gun reads heavier than point defense. Muzzle flashes on guns and missiles are a quick flash with nothing lingering.
 - **Missiles:** a hot engine streak and a thin smoke trail along the path they actually fly, so you can watch a salvo leave the tubes and curl onto its target. They pop when shot down.
 
 ![A missile salvo with engine streaks and smoke trails](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/missile-salvo-engine-streaks.gif)
@@ -77,6 +78,30 @@ Every comparison below is the same scene with the mod off (left) and on (right).
 - **Station running lights:** Ackdarian, Haakonish and pirate stations, which had none, now have running lights in their race's colors and flash patterns. Derelict stations stay dark.
 
 ![Docking lanes at a station](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/docking-lanes-at-station.gif)
+
+### Planets
+
+**Planetary shields.** A faint shell of hexagon cells just outside a shielded planet's atmosphere, with a soft rim and cells fading slowly in and out at rest.
+
+- **Hits show what the shield did.** In Distant Worlds 2 a planetary shield never runs down: it takes a fixed amount off every bomb. A bomb it stops whole lights a small cluster of cells, with the grid fading out around it. A bomb too strong for it lights the shell more weakly and flies on to the ground. A bomb that wins the shield's penetration roll leaves only a flicker of cells as it passes.
+- **Collapse.** Damage that gets through wears down the planet's facilities, and a damaged shield generator gives no shield at all. When that happens the shell fails across the planet from the last hit, and it comes back when the generator is repaired.
+- **The game's own shell is hidden** while this one is drawn, so the two never show together.
+
+![Bombs striking a planetary shield](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/planetary-shield-hits.gif)
+
+![A planetary shield collapsing](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/planetary-shield-collapse.gif)
+
+**Bombardment.** Only bombardment weapons ever fire at planets. Bombs that reach the ground leave their mark where they land:
+
+- **A flash** that cools from white to orange, sized to the damage that got through.
+- **A slow shockwave,** a faint, broken ring of dust crawling out across the surface.
+- **A firestorm** that flickers, breaks up and dies down over about 15 seconds.
+- **A blackened scar** that fades out over about a minute.
+- **Turning with the planet,** and spread over the side facing the attackers instead of landing side by side.
+
+These sit on top of [Refreshed Planets and Stars](Refreshed-Planets-and-Stars)' long-term planet damage (its scorched ground, fires and haze), which is unchanged.
+
+![Bombardment impacts on a planet, sped up](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/bombardment-impacts.gif)
 
 ### Damage
 
@@ -120,7 +145,7 @@ Refreshed Visual Effects has no player settings. Enable it in the DW2 Mod Launch
 ## Compatibility
 
 - **[Refreshed Lighting](Refreshed-Lighting):** pairs well. Shields, beams and engines read clearly against its darker scene.
-- **[Refreshed Planets and Stars](Refreshed-Planets-and-Stars):** no overlap. Weapon fire and death explosions draw correctly over planet rings.
+- **[Refreshed Planets and Stars](Refreshed-Planets-and-Stars):** pairs well. Weapon fire and death explosions draw correctly over planet rings, and bombardment marks sit on top of its planet damage, which stays as it is.
 - **Other mods:** tested alongside a list of 23 mods with no conflicts. Troop Logistics works with it, and Settings Keeper is not needed.
 - **Weapons from other mods:** weapons that use the game's stock bolt art should pick up a matching style, but that hasn't been tested.
 - **Conflicts:** a mod that replaces the same shaders will conflict.

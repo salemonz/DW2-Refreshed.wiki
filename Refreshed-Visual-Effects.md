@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.22](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.22)
+- **Current version:** [1.0.23](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.23)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -160,6 +160,14 @@ Refreshed Visual Effects has no player settings. Enable it in the DW2 Mod Launch
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.23 (2026-11-23)**
+- Kinetic weapons: point defense, main guns and heavy guns now have their own tracers, so main guns read heavier than point defense and slugs are easier to see.
+- Slugs glance off shields the moment they reach them, with a small ripple on the shield; on armor they leave a glowing pinpoint instead of a flash.
+- Muzzle flashes for guns and missiles are now a quick flash with nothing lingering.
+- Fixed: slugs could look like they were flying slightly sideways.
+- Planetary shields: a faint shell of hexagon cells just outside a shielded planet's atmosphere. Bombs the shield stops light a small cluster of cells with a slow ripple; bombs too strong for it light it more weakly and hit the ground; when the shield generator is knocked out, the shell fails across the planet, and it comes back when repaired.
+- Bombardment that reaches the ground leaves its mark: a flash, a slow shockwave across the surface, a firestorm that dies down, and a blackened scar that fades over about a minute, all turning with the planet. Bombs in a volley now come down at different places on the side facing the attackers instead of side by side.
 
 **1.0.22 (2026-11-22)**
 - Mod page: images now load from the DW2 Refreshed wiki, and the page is shorter; full details are on the wiki.

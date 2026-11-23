@@ -95,12 +95,13 @@ Areas are drawn where they meet the map.
 - **A symbol for every ship role** (27 instead of the game's 9 shapes), sized by class. Warships are pointed. Civilian ships are pills with their job cut out (a pick for mining, a magnifying glass for explorers, an adult and a child for passengers); freighters, the most common, are hollow with one, two or three crates for small, medium and large. Stations are hexagons with their job's mark (a pick for mining, an umbrella for resorts, an eye for monitoring), and spaceports carry the ship arrow with a ring per size. Fleets show their role mark in crisp corner brackets. Station symbols are drawn half again as large as ship symbols.
 - **Status badges** beside your ships in trouble: boarded, ion-disabled, can't jump, retreating, low or no fuel.
 - **Builds:** ships and stations you're building get amber corners where the model will stand, their symbol in the middle while the model fills in, and a progress bar, close in; they fade as you zoom out and are gone before the system view (a build you hover over or select keeps them). Ships on their way to be scrapped or retired show a small scrap icon close in.
-- **Pirates** carry a skull and crossbones: after the name on their hover panels, on the badge of any system with a known pirate base, and on their symbols in the system view (fading with the symbols as you zoom in, so battles stay clean).
+- **Pirates** stand apart from every empire: their symbols are gray with a red edge (the skull's red), and pirate fleets have red brackets. They also carry a skull and crossbones: after the name on their hover panels, on the badge of any system with a known pirate base, and on their symbols in the system view (fading with the symbols as you zoom in, so battles stay clean).
 - **Derelicts** (abandoned ships and stations you can claim) show their outline as gray dashes from the system view in, and a dashed hexagon after their system's name on the galaxy map.
 - **Stations on the badges:** station symbols stay off the galaxy map. The system badge lists them, a pick marks where your mining stations work, and hovering it (or a planet panel in the system view) lists what they mine.
 - **Resources:** hover a badge to see what else the system holds, in a gray tray (led by an outline pick) under what you mine. On your own systems this shows at all times when the game's Location Badges are set to Detailed. A sparkle after a name marks a super-luxury, or a resource your empire is short of that you don't mine there yet.
 - **Calmer system badges:** faint at rest, never piled up (your systems and capitals win the space), full strength when something's wrong. Alert discs for danger, enemy fleets, invasions, boarding, plagues (a green virus) and disasters (an ochre volcano); a planet's hover panel names the plague or disaster and how long it has left. Ground strength shows for every empire's colonies as the game shows it: exact for yours and those in sight, the game's estimate otherwise.
 - **This mod's panels for every hover** (ships, fleets, bases, planets, stars, creatures, debris) and quieter planet panels in the system view. They follow the game's User interface size.
+- **Calm, readable colors:** every panel has a nearly dark background with a hint of its owner's color, and names, borders and ship symbols use each empire's own color, never oversaturated or washed toward white.
 - **Pings** as fixed-size markers: places waiting to be looked at, list items you point at, places a list highlights, and message locations, with an arrow at the screen edge when off screen.
 - **Build buttons and hotkeys** show role symbols instead of tiny hull pictures.
 
@@ -238,6 +239,13 @@ The first switch turns the whole group off and brings back the game's own overla
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.5 (not yet released)**
+
+- Calmer panels: every panel (system badges, planet panels, and the ship, fleet, planet and station hover panels) now has a nearly dark background with only a hint of the empire's color, firm enough that the territory underneath no longer shows through, at rest or on hover. Bright empires' panels were hard to read.
+- Colors keyed to each empire's own color: names, panel borders, base and mining marks, reticles and colony rings now use the empire's color as it is, no longer lifted toward white. Very dark empire colors are still lightened just enough to read on the black map.
+- Ship symbols are no longer oversaturated: they show the empire's own color, without the game's extra saturation and this mod's brightening.
+- Pirate ships stand out: their gray symbols now have a red edge (the same red as the pirate skull), and pirate fleets have red brackets.
 
 **1.0.4 (2026-11-22)**
 - The hotkey numbers in the top bar are readable again: ship and fleet symbols in the hotkey slots are drawn a little smaller, to the right of the number and centered on the bar, so they no longer sit under it.

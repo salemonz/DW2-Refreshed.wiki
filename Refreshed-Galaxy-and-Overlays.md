@@ -94,7 +94,7 @@ Areas are drawn where they meet the map.
 
 - **A symbol for every ship role** (27 instead of the game's 9 shapes), sized by class. Warships are pointed. Civilian ships are pills with their job cut out (a pick for mining, a magnifying glass for explorers, an adult and a child for passengers); freighters, the most common, are hollow with one, two or three crates for small, medium and large. Stations are hexagons with their job's mark (a pick for mining, an umbrella for resorts, an eye for monitoring), and spaceports carry the ship arrow with a ring per size. Fleets show their role mark in crisp corner brackets. Station symbols are drawn half again as large as ship symbols.
 - **Status badges** beside your ships in trouble: boarded, ion-disabled, can't jump, retreating, low or no fuel.
-- **Builds:** ships and stations you're building get amber corners where the model will stand, their symbol in the middle while the model fills in, and a progress bar, in the system and location views. Ships on their way to be scrapped or retired show a small scrap icon close in.
+- **Builds:** ships and stations you're building get amber corners where the model will stand, their symbol in the middle while the model fills in, and a progress bar, close in; they fade as you zoom out and are gone before the system view (a build you hover over or select keeps them). Ships on their way to be scrapped or retired show a small scrap icon close in.
 - **Pirates** carry a skull and crossbones: after the name on their hover panels, on the badge of any system with a known pirate base, and on their symbols in the system view (fading with the symbols as you zoom in, so battles stay clean).
 - **Derelicts** (abandoned ships and stations you can claim) show their outline as gray dashes from the system view in, and a dashed hexagon after their system's name on the galaxy map.
 - **Stations on the badges:** station symbols stay off the galaxy map. The system badge lists them, a pick marks where your mining stations work, and hovering it (or a planet panel in the system view) lists what they mine.
@@ -238,6 +238,11 @@ The first switch turns the whole group off and brings back the game's own overla
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.4 (not yet released)**
+- The hotkey numbers in the top bar are readable again: ship and fleet symbols in the hotkey slots are drawn a little smaller, to the right of the number and centered on the bar, so they no longer sit under it.
+- Fixed: the "being boarded" alert on system badges and the boarded badge beside ships showed whenever pirates or enemies had a raid or capture mission against a ship or base, often while they were still far away. They now show only while boarders are actually fighting the crew, and for a few seconds after. The badge alert is for your own ships and bases.
+- Construction marks (the amber brackets, symbol and progress bar around a build) fade out as you zoom out, and are gone before the system view, so many builds at once no longer cover the view. A hovered or selected build keeps its marks.
 
 **1.0.3 (2026-11-22)**
 - Fixed: the gray tray of resources "here, not mined" on system badges listed resources your colonies were already mining (a colony mines its own planet and asteroids in range). They now count as mined: they move to your mining row on the badge and are underlined on planet panels. The pick on line 2 still means your mining stations.

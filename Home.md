@@ -14,14 +14,14 @@ The **Refreshed** mods give *Distant Worlds 2* a new look and clearer informatio
 |---|---|---|---|
 | [Refreshed Lighting](Refreshed-Lighting) | Ships lit by their star: a bright side and a dark side, real shadows, filmic color. | [1.3.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Lighting-v1.3.3) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3836570075) |
 | [Refreshed Visual Effects](Refreshed-Visual-Effects) | Shields that shimmer and shatter, visible armor damage, ships that burn and break apart, trackable strike craft. | [1.0.22](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.22) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391) |
-| [Refreshed Shipset Colors](Refreshed-Shipset-Colors) | Four new colors for every shipset, chosen per empire, for you and the AI. | [1.2.4](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v1.2.4) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3833408745) |
+| [Refreshed Shipset Colors](Refreshed-Shipset-Colors) | Four new colors for every shipset, chosen per empire, for you and the AI. | [1.3.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v1.3.0) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3833408745) |
 
 ### Galaxy, systems and planets
 
 | Mod | What it does | Version | Steam |
 |---|---|---|---|
 | [Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays) | A better-looking galaxy, plus map overlays, ship symbols and panels that say more and stay out of the way. | [1.0.4](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.4) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109) |
-| [Refreshed Planets and Stars](Refreshed-Planets-and-Stars) | Planets, stars and skies redone up close: real-looking worlds, glowing lava, city lights, blazing stars. | [1.6.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.6.0) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190) |
+| [Refreshed Planets and Stars](Refreshed-Planets-and-Stars) | Planets, stars and skies redone up close: real-looking worlds, glowing lava, city lights, blazing stars. | [1.6.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.6.1) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190) |
 | [Refreshed Orbital Traffic](Refreshed-Orbital-Traffic) | Developed worlds come alive: civilian craft stream between traffic hubs in low orbit, to your spaceports and in and out of warp, styled for every race. | [0.9.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Orbital-Traffic-v0.9.5) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3842774959) |
 
 ### Empires and ground war

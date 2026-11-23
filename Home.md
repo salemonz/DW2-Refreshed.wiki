@@ -35,7 +35,7 @@ The **Refreshed** mods give *Distant Worlds 2* a new look and clearer informatio
 
 | Mod | What it does | Version | Steam |
 |---|---|---|---|
-| [Refreshed Resources](Refreshed-Resources) | New art for every resource, on colored backgrounds that tell you what each one does for your colonies. | [1.3.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Resources-v1.3.5) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3130622140) |
+| [Refreshed Resources](Refreshed-Resources) | New art for every resource, on colored backgrounds that tell you what each one does for your colonies. | [1.3.6](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Resources-v1.3.6) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3130622140) |
 
 ## Guides
 

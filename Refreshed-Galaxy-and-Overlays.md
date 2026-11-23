@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.3)
+- **Current version:** [1.0.4](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.4)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -239,7 +239,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.4 (not yet released)**
+**1.0.4 (2026-11-22)**
 - The hotkey numbers in the top bar are readable again: ship and fleet symbols in the hotkey slots are drawn a little smaller, to the right of the number and centered on the bar, so they no longer sit under it.
 - Fixed: the "being boarded" alert on system badges and the boarded badge beside ships showed whenever pirates or enemies had a raid or capture mission against a ship or base, often while they were still far away. They now show only while boarders are actually fighting the crew, and for a few seconds after. The badge alert is for your own ships and bases.
 - Construction marks (the amber brackets, symbol and progress bar around a build) fade out as you zoom out, and are gone before the system view, so many builds at once no longer cover the view. A hovered or selected build keeps its marks.

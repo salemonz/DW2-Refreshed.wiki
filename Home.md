@@ -13,29 +13,29 @@ The **Refreshed** mods give *Distant Worlds 2* a new look and clearer informatio
 | Mod | What it does | Version | Steam |
 |---|---|---|---|
 | [Refreshed Lighting](Refreshed-Lighting) | Ships lit by their star: a bright side and a dark side, real shadows, filmic color. | [1.3.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Lighting-v1.3.3) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3836570075) |
-| [Refreshed Visual Effects](Refreshed-Visual-Effects) | Shields that shimmer and shatter, visible armor damage, ships that burn and break apart, trackable strike craft. | [1.0.23](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.23) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391) |
-| [Refreshed Shipset Colors](Refreshed-Shipset-Colors) | Four new colors for every shipset, chosen per empire, for you and the AI. | [1.3.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v1.3.0) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3833408745) |
+| [Refreshed Visual Effects](Refreshed-Visual-Effects) | Shields that shimmer and shatter, visible armor damage, ships that burn and break apart, trackable strike craft. | [1.0.24](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.24) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391) |
+| [Refreshed Shipset Colors](Refreshed-Shipset-Colors) | Four new colors for every shipset, chosen per empire, for you and the AI. | [1.3.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v1.3.1) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3833408745) |
 
 ### Galaxy, systems and planets
 
 | Mod | What it does | Version | Steam |
 |---|---|---|---|
-| [Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays) | A better-looking galaxy, plus map overlays, ship symbols and panels that say more and stay out of the way. | [1.0.6](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.6) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109) |
+| [Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays) | A better-looking galaxy, plus map overlays, ship symbols and panels that say more and stay out of the way. | [1.0.7](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.7) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109) |
 | [Refreshed Planets and Stars](Refreshed-Planets-and-Stars) | Planets, stars and skies redone up close: real-looking worlds, glowing lava, city lights, blazing stars. | [1.8.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.8.1) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190) |
-| [Refreshed Orbital Traffic](Refreshed-Orbital-Traffic) | Developed worlds come alive: civilian craft stream between traffic hubs in low orbit, to your spaceports and away into space, styled for every race. | [0.9.6](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Orbital-Traffic-v0.9.6) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3842774959) |
+| [Refreshed Orbital Traffic](Refreshed-Orbital-Traffic) | Developed worlds come alive: civilian craft stream between traffic hubs in low orbit, to your spaceports and away into space, styled for every race. | [0.9.7](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Orbital-Traffic-v0.9.7) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3842774959) |
 
 ### Empires and ground war
 
 | Mod | What it does | Version | Steam |
 |---|---|---|---|
-| [Refreshed Flags](Refreshed-Flags) | Hundreds of new flags for every race, AI empires that fly them, a flag picker that shows them all, and flag changes mid-game. | [1.0.4](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Flags-v1.0.4) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3829956114) |
-| [Refreshed Ground Units](Refreshed-Ground-Units) | Every race fights with its own ground troops, in full color, on a ground combat screen you can read. | [1.1.6](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ground-Units-v1.1.6) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3828649663) |
+| [Refreshed Flags](Refreshed-Flags) | Hundreds of new flags for every race, AI empires that fly them, a flag picker that shows them all, and flag changes mid-game. | [1.0.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Flags-v1.0.5) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3829956114) |
+| [Refreshed Ground Units](Refreshed-Ground-Units) | Every race fights with its own ground troops, in full color, on a ground combat screen you can read. | [1.1.7](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ground-Units-v1.1.7) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3828649663) |
 
 ### Colonies
 
 | Mod | What it does | Version | Steam |
 |---|---|---|---|
-| [Refreshed Resources](Refreshed-Resources) | New art for every resource, on colored backgrounds that tell you what each one does for your colonies. | [1.3.6](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Resources-v1.3.6) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3130622140) |
+| [Refreshed Resources](Refreshed-Resources) | New art for every resource, on colored backgrounds that tell you what each one does for your colonies. | [1.3.7](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Resources-v1.3.7) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3130622140) |
 
 ## Guides
 

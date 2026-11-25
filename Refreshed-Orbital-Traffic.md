@@ -4,7 +4,7 @@
 
 ## At a glance
 
-- **Current version:** [0.9.6](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Orbital-Traffic-v0.9.6)
+- **Current version:** [0.9.7](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Orbital-Traffic-v0.9.7)
 - **Steam Workshop:** [Refreshed Orbital Traffic](https://steamcommunity.com/sharedfiles/filedetails/?id=3842774959)
 - **What it touches:** visual only. No real ships, nothing to select, nothing that changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -94,6 +94,9 @@ Open the **DW2 Mod Launcher**, select **Refreshed Orbital Traffic**, and open it
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**0.9.7 (2026-11-25)**
+- Mod page: a link to the full guide on this wiki is now at the top. Nothing in the game changes.
 
 **0.9.6 (2026-11-25)**
 - Much lighter on the graphics card: only the craft actually flying are drawn, and craft too small or out of view to show are skipped. The streams carry as much traffic as before.

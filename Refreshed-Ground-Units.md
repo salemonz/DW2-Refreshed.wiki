@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.1.6](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ground-Units-v1.1.6)
+- **Current version:** [1.1.7](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ground-Units-v1.1.7)
 - **Steam Workshop:** [Refreshed Ground Units v2](https://steamcommunity.com/sharedfiles/filedetails/?id=3828649663)
 - **What it touches:** troop art and the screens that show troops. It changes no game data: the images are set in code, not by replacing the troop files.
 - **Existing saves:** safe to add to a running game, including saves started with the old Refreshed Ground Units or without any mod. Safe to remove.
@@ -116,6 +116,9 @@ Troop Logistics has these features too. Each mod draws a feature only while its 
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.1.7** (2026-11-25)
+- Mod page: a link to the full guide on this wiki is now at the top. Nothing in the game changes.
 
 **1.1.6** (2026-11-22)
 - Mod page: pictures now load from the DW2 Refreshed wiki. No gameplay changes.

@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.23](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.23)
+- **Current version:** [1.0.24](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.24)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -160,6 +160,9 @@ Refreshed Visual Effects has no player settings. Enable it in the DW2 Mod Launch
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.24 (2026-11-25)**
+- Mod page: a link to the full guide on this wiki is now at the top. Nothing in the game changes.
 
 **1.0.23 (2026-11-23)**
 - Kinetic weapons: point defense, main guns and heavy guns now have their own tracers, so main guns read heavier than point defense and slugs are easier to see.

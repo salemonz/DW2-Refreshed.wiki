@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.3.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v1.3.0)
+- **Current version:** [1.3.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v1.3.1)
 - **Steam Workshop:** [Refreshed Shipset Colors](https://steamcommunity.com/sharedfiles/filedetails/?id=3833408745)
 - **What it touches:** ship looks only. It doesn't change any game data. The colors live in their own art bundle and everything else is done in code.
 - **Existing saves:** safe to add to a running game (ships stay Default until you pick a color in the Game Editor) and safe to remove (ships go back to Default).
@@ -119,6 +119,9 @@ Open the **DW2 Mod Launcher**, select **Refreshed Shipset Colors**, and open its
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.3.1 (2026-11-25)**
+- Mod page: a link to the full guide on this wiki is now at the top. Nothing in the game changes.
 
 **1.3.0 (2026-11-22)**
 - With Positronic Matrix installed, your ship colors are kept inside the saved game, so they stay with a save you copy, share or rename. Older saves keep their colors and move into the save the next time you save. Without it, colors are kept in a file beside the save, as before.

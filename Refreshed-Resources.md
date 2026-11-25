@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.3.6](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Resources-v1.3.6)
+- **Current version:** [1.3.7](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Resources-v1.3.7)
 - **Steam Workshop:** [Refreshed Resources](https://steamcommunity.com/sharedfiles/filedetails/?id=3130622140)
 - **Without Steam:** in DW2 Mod Launcher's **Browse Mod Catalog**, or from [Releases](https://github.com/salemonz/DW2-Refreshed/releases). See [Installing](Installing).
 - **What it touches:** visual only. It replaces the resource pictures: no data files, no code.
@@ -79,6 +79,9 @@ DW2 loads mod art only when the game starts. After turning the mod on in the gam
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.3.7** (2026-11-25)
+- Mod page: a link to the full guide on this wiki is now at the top. Nothing in the game changes.
 
 **1.3.6** (2026-11-22)
 - Mod page: images now load from this wiki. Same art as 1.3.0.

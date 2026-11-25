@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.8.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.8.0)
+- **Current version:** [1.8.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.8.1)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -212,6 +212,11 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.8.1 (2026-11-25)**
+- Ash plumes over lava at night are dark, torn billows lit red from below, with the lava showing through the gaps, instead of flat orange patches.
+- Lava churns far more slowly, as it should at a planet's scale: its pattern no longer sways back and forth while you watch, and the bright spots no longer pulse.
+- The mod page and the wiki have a picture of a lava world at night.
 
 **1.8.0 (2026-11-25)**
 - City lights are new: pinpricks about a pixel wide at any zoom that build into glowing cities, with hubs, winding roads and towns along them, faint outskirts and real dark gaps between.

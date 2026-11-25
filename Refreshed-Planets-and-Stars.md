@@ -215,7 +215,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 **1.8.1 (2026-11-25)**
 - Ash plumes over lava at night are dark, torn billows lit red from below, with the lava showing through the gaps, instead of flat orange patches.
-- Lava churns far more slowly, as it should at a planet's scale: its pattern no longer sways back and forth while you watch, and the bright spots no longer pulse.
+- Lava churns far more slowly, as it should at a planet's scale: its pattern no longer sways back and forth while you watch, and the bright spots barely pulse.
 - The mod page and the wiki have a picture of a lava world at night.
 
 **1.8.0 (2026-11-25)**

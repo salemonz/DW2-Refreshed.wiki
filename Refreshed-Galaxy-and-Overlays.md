@@ -74,7 +74,7 @@ Close in, ship symbols draw over the ship models, not under them.
 
 Areas are drawn where they meet the map.
 
-- **Nebula boundaries** (still turned on and off with the game's map overlay button) become exact outlines. Each explored storm is its own disc in a deep shade of its storm color with a crisp edge, so overlapping and nested storms show where their colors mix. Nebulae you haven't explored are faint gray pools with a dashed edge that build up where they overlap; explored plain nebulae are dotted. Hover an outline for its name. Dark Galaxy uses a quieter version. Instead of gray bubbles, you can see whether your fleet's route crosses an ion storm.
+- **Nebula boundaries** (still turned on and off with the game's map overlay button) become exact outlines. Each explored storm is its own disc in a deep shade of its storm color with a crisp edge, so overlapping and nested storms show where their colors mix. Nebulae you haven't explored are faint gray pools with a dashed edge that build up where they overlap; explored plain nebulae are dashed. Hover an outline for its name. Dark Galaxy uses a quieter version. Instead of gray bubbles, you can see whether your fleet's route crosses an ion storm.
 - **Long-range scanner coverage** works the same way: one merged outline instead of white spheres.
 - **Fuel range** is one clean dashed ring with a "Fuel 35/300" label, red when the tank is low.
 - **A selected fleet** gets the same ring, in place of the game's yellow and orange circles. It reaches as far as the fleet's lowest-fuel ship can go, and its label gives that ship's fuel ("Fuel 64% (lowest)").
@@ -82,6 +82,12 @@ Areas are drawn where they meet the map.
 ![Nebula Boundaries overlay: the game, Bold Galaxy, Dark Galaxy](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/nebulae3.jpg)
 
 ![Fuel range of a selected fleet](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/fuel.jpg)
+
+#### Lines that show where things go
+
+The game's wide travel, attack and flow arrows become **comet lines**: a thin line that brightens toward where it leads, with pulses running along it and a small head that always faces you, one per arrival. Lines start outside the ship and stop short of the target, so they never cover either. The colors keep the game's meanings. In battles the lines are faint and pass under the ships.
+
+![The game's arrows and this mod's comet lines, on the galaxy map and in a battle](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/arrows.jpg)
 
 #### Colony rings that tell you something
 
@@ -94,7 +100,7 @@ Areas are drawn where they meet the map.
 
 - **A symbol for every ship role** (27 instead of the game's 9 shapes), sized by class. Warships are pointed. Civilian ships are pills with their job cut out (a pick for mining, a magnifying glass for explorers, an adult and a child for passengers); freighters, the most common, are hollow with one, two or three crates for small, medium and large. Stations are hexagons with their job's mark (a pick for mining, an umbrella for resorts, an eye for monitoring), and spaceports carry the ship arrow with a ring per size. Fleets show their role mark in crisp corner brackets. Station symbols are drawn half again as large as ship symbols.
 - **Status badges** beside your ships in trouble: boarded, ion-disabled, can't jump, retreating, low or no fuel.
-- **Builds:** ships and stations you're building get amber corners where the model will stand, their symbol in the middle while the model fills in, and a progress bar, close in; they fade as you zoom out and are gone before the system view (a build you hover over or select keeps them). Ships on their way to be scrapped or retired show a small scrap icon close in.
+- **Builds:** ships and stations you're building get amber corners where the model will stand, their symbol in the middle while the model fills in, and a progress bar, close in; they stay until the planet is only about as large as its symbols (a build you hover over or select keeps them). Private ships and anything built inside a spaceport's yards get none. Ships on their way to be scrapped or retired show a small scrap icon close in.
 - **Pirates** stand apart from every empire: their symbols are gray with a red edge (the skull's red), and pirate fleets have red brackets. They also carry a skull and crossbones: after the name on their hover panels, on the badge of any system with a known pirate base, and on their symbols in the system view (fading with the symbols as you zoom in, so battles stay clean).
 - **Derelicts** (abandoned ships and stations you can claim) show their outline as gray dashes from the system view in, and a dashed hexagon after their system's name on the galaxy map.
 - **Stations on the badges:** station symbols stay off the galaxy map. The system badge lists them, a pick marks where your mining stations work, and hovering it (or a planet panel in the system view) lists what they mine.
@@ -102,8 +108,8 @@ Areas are drawn where they meet the map.
 - **Calmer system badges:** faint at rest, never piled up (your systems and capitals win the space), full strength when something's wrong. Alert discs for danger, enemy fleets, invasions, boarding, plagues (a green virus) and disasters (an ochre volcano); a planet's hover panel names the plague or disaster and how long it has left. Ground strength shows for every empire's colonies as the game shows it: exact for yours and those in sight, the game's estimate otherwise.
 - **This mod's panels for every hover** (ships, fleets, bases, planets, stars, creatures, debris) and quieter planet panels in the system view. They follow the game's User interface size.
 - **Calm, readable colors:** every panel has a nearly dark background with a hint of its owner's color, and names, borders and ship symbols use each empire's own color, never oversaturated or washed toward white.
-- **Pings** as fixed-size markers: places waiting to be looked at, list items you point at, places a list highlights, and message locations, with an arrow at the screen edge when off screen.
-- **Build buttons and hotkeys** show role symbols instead of tiny hull pictures.
+- **Pings** as fixed-size markers: places waiting to be looked at, list items you point at, places a list highlights, and message locations, with a labeled arrow pointing the way when off screen.
+- **Build buttons and hotkeys** show role symbols in your empire's color instead of tiny hull pictures.
 
 ![Ship symbols: one shape per role](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/symbols.png)
 
@@ -194,12 +200,13 @@ The first switch turns the whole group off and brings back the game's own overla
 
 | Setting | Options or range | Default | What it does |
 |---|---|---|---|
-| Use this mod's map overlays (off: the game's own) | On / Off | On | This mod's links to capital, colony rings and base diamonds, fuel range, area boundaries, map pings, overlay shadows and system names. Off restores the game's overlays.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlays-refreshed.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlays-refreshed.jpg" width="320" alt="Use this mod's map overlays (off: the game's own)"></a> |
+| Use this mod's map overlays (off: the game's own) | On / Off | On | This mod's links to capital, colony rings and base diamonds, fuel range, area boundaries, map pings, comet lines, overlay shadows and system names. Off restores the game's overlays.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlays-refreshed.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlays-refreshed.jpg" width="320" alt="Use this mod's map overlays (off: the game's own)"></a> |
 | Links to capital as trunks and spurs | On / Off | On | A spaceport's link toward the capital as a solid line, a colony's link to its nearest spaceport as a dotted line, both thin and in the empire's color, with a small ring where a link passes through another empire's system. Off: the game's dashed lines.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/capital-links.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/capital-links.jpg" width="320" alt="Links to capital as trunks and spurs"></a> |
 | Colony rings and base diamonds | On / Off | On | A double thin ring for a colony (one faint ring for outposts only), a short arc for each other empire with a colony there, and a diamond around systems with a base (not mining stations). Off: the game's filled circles.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/colony-rings.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/colony-rings.jpg" width="320" alt="Colony rings and base diamonds"></a> |
-| Clearer fuel range | On / Off | On | The selected ship's or fleet's fuel range as amber dashes with a faint band inside (red-orange below a quarter tank) and a small label; a fleet's ring is set by its lowest-fuel ship. Leaves out the jump range circle, since fuel is what limits a trip.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/fuel-range.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/fuel-range.jpg" width="320" alt="Clearer fuel range"></a> |
+| Clearer fuel range | On / Off | On | The selected ship's or fleet's fuel range as amber dashes with a faint band inside (red-orange below a quarter tank) and a small label; a fleet's ring is set by its lowest-fuel ship. Leaves out the jump range circle, since fuel is what limits a trip. Hidden while flying a ship (cockpit cameras).<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/fuel-range.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/fuel-range.jpg" width="320" alt="Clearer fuel range"></a> |
 | Clearer area boundaries | On / Off | On | Nebulae, storms and long-range scanner coverage drawn where they meet the map, in place of hazy bubbles and white spheres: each storm a disc in a deep shade of its color with its own outline, unexplored nebulae as gray pools. Shows with the game's Nebula Boundaries or Long Range Scanners overlay on. Hover a nebula's outline for its name.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/nebula-boundaries.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/nebula-boundaries.jpg" width="320" alt="Clearer area boundaries"></a> |
-| Clearer map pings | On / Off | On | Pings as fixed-size markers: a gold ring with ticks for places waiting to be looked at, a white ring with closing brackets for things pointed at in a list, slowly turning red-orange arcs for places a list shows (such as Dangerous Locations), and rings in a message's color for its location, with an arrow at the screen edge when off screen.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/map-pings.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/map-pings.jpg" width="320" alt="Clearer map pings"></a> |
+| Clearer map pings | On / Off | On | Pings as fixed-size markers: a gold ring with ticks for places waiting to be looked at, a white ring with closing brackets for things pointed at in a list, slowly turning red-orange arcs for places a list shows (such as Dangerous Locations), and rings in a message's color for its location, with a labeled arrow about a third of the screen in from the edge when off screen.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/map-pings.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/map-pings.jpg" width="320" alt="Clearer map pings"></a> |
+| Comet lines for travel and attacks | On / Off | On | Where ships go, what attacks what, and resource flows as thin lines with pulses running along them, in place of the game's wide arrows. In battles they pass under the ships.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/direction-lines.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/direction-lines.jpg" width="320" alt="Comet lines for travel and attacks"></a> |
 | Overlay shadows | On / Off | On | The same small drop shadow as the ship symbols on circles around systems, lines between systems, travel lines and arrows, the selection circle, fuel range and colony markers. |
 | Territory and ship view buttons | On / Off | On | Adds the buttons left of the game's zoom buttons (Territory, Ships close in, Private sector). Off hides them.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlay-buttons.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlay-buttons.jpg" width="320" alt="Territory and ship view buttons"></a> |
 | Clearer system names | On / Off | On | Draws system names brighter, with a dark outline, so they stand out from the background. |
@@ -208,7 +215,7 @@ The first switch turns the whole group off and brings back the game's own overla
 
 | Setting | Options or range | Default | What it does |
 |---|---|---|---|
-| Symbols on build buttons and hotkeys | On / Off | On | Shows role symbols as white marks on the selection bar's build buttons and in the top bar's ship hotkey slots, in place of small ship pictures. Needs A symbol for every ship role.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/build-buttons.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/build-buttons.jpg" width="320" alt="Symbols on build buttons and hotkeys"></a> |
+| Symbols on build buttons and hotkeys | On / Off | On | Shows role symbols in the empire's color (dark colors lightened enough to read, with a dark rim) on the selection bar's build buttons and in the top bar's ship hotkey slots, in place of small ship pictures. Needs A symbol for every ship role.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/build-buttons.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/build-buttons.jpg" width="320" alt="Symbols on build buttons and hotkeys"></a> |
 
 ## Compatibility
 
@@ -239,6 +246,19 @@ The first switch turns the whole group off and brings back the game's own overla
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.6 (not yet released)**
+
+- Construction marks stay visible much farther out, until the planet is only about as large as its symbols, and small builds no longer lose them long before large ones.
+- Construction marks no longer show for private ships, or for anything being built inside a spaceport's yards (a busy spaceport stacked its progress bars).
+- Fixed: the empty-fuel badge showed for ships still being built (most visibly over spaceports).
+- Territory borders are drawn in the empire's own color. They came out much brighter, with or without Refreshed Lighting.
+- Hotkey symbols in the top bar and the symbols on build buttons and build rows are in the empire's color, with a dark rim; very dark colors are lightened enough to read.
+- Exploration ship symbol: a larger magnifier with a smaller lens and a thicker handle, easier to tell apart when small.
+- Off-screen message arrows are larger, sit about a third of the screen in from the edges, and are drawn over the system badges. Their label never overlaps the arrow.
+- The fuel range circle is hidden while flying a ship (cockpit cameras).
+- Comet lines in place of the game's wide travel, attack and flow arrows: a thin line that brightens toward where it leads, with pulses running along it and a small head that always faces you. Lines start outside the ship and stop short of the target, so they no longer cover ships and stations. In battles they are fainter and pass under the ships. New setting: Comet lines for travel and attacks.
+- New setting pictures for the presets, borders, territory, badge opacity and build buttons, showing the new colors.
 
 **1.0.5 (2026-11-23)**
 

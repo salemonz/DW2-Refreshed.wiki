@@ -7,7 +7,7 @@
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
 - **Requires:** [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases) (1.0.41 or newer for the setting pictures and grayed-out settings). Tested with Distant Worlds 2 version 1.3.8.4.
-- **First launch:** after installing or updating, the game starts on its own shaders while the mod's compile in the background (20 to 80 seconds on a recent PC). A small "Compiling shaders" window shows the progress, and each part switches over as soon as it's ready. Later launches are normal.
+- **First launch:** after installing or updating, the game starts on its own shaders while the mod's compile in the background (usually under a minute on a recent PC). A small "Compiling shaders" window shows the progress, and each part switches over as soon as it's ready. Later launches are normal.
 
 **Used Refreshed Planets?** Its planet art is part of this mod since 1.5.0 (see [Planet art](#planet-art)). Disable the old mod: while both are enabled, the launcher's status line reminds you, and selected ships in orbit would show its ground scenes again.
 
@@ -28,7 +28,7 @@ The base game (left) and Refreshed (right), same planet, same view:
 - **Lava worlds.** Dark rough terrain with broad regions of cooling lava, wisps of hotter lava, lava lakes and yellow-white hot spots. Ash plumes rise over the lava and glow orange from the light of the surface lava.
 - **Clouds and weather.** Three cloud layers with a subtle drop shadow along one edge, and broad storms that build, spread anvils, mature and thin out. The weather pauses with the game. Ocean worlds see the most storms and deserts only the odd weak one. Clouds never repeat. Turn cover up or down, or off, in the settings.
 - **Thin atmospheres.** A bright rim on the day side, a soft line between day and night and a warm twilight band where sunlight crosses more air.
-- **City lights driven by population.** Lights grow from a capital region as a world fills up and shrink when it empties, in each people's own color and settlement pattern, along coasts and rivers, with dark regions left even on crowded worlds.
+- **City lights driven by population.** Pinpricks about a pixel wide at any zoom that build into glowing cities, with hubs, winding roads and towns along them, faint outskirts and dark regions left even on crowded worlds. Hubs light first as a world fills up, and lights go out when it empties. Every people has its own lamp colors and way of building (hive mounds, planned grids, webs, coastal strips, scattered villages or a few great cities), and every planet its own layout. Lights keep off lakes and lava.
 - **Auroras** around the poles on the night side, colored by each world's air, brighter around active stars. Brightness, size, height and how many worlds have them are all adjustable.
 - **Bombardment leaves scars.** Fires spread after each strike and die down within months; charred land stays until the planet is repaired.
 - **Gas giants and rings.** Many belts and zones with sheared edges, blue-green ice giants, brown dwarfs glowing through their clouds, and Saturn-, Jupiter- or Uranus-like rings shadowed by their planet.
@@ -42,6 +42,14 @@ The base game (left) and Refreshed (right), same planet, same view:
 **Ice and city lights.** A populated tundra world: snowfields, frozen lakes, and city lights along the coast at dusk.
 
 ![A tundra world with snowfields, frozen lakes and city lights](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/tundra-world-rivers-frozen.jpg)
+
+**City lights.** The base game's lights (left) and Refreshed, same planet, same night.
+
+![City lights in the base game and with the mod](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/city-lights-night.jpg)
+
+The same ground settled by nine different peoples:
+
+![City lights of nine peoples](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/city-lights-by-race.jpg)
 
 **Lava worlds.** Regions of cooling lava and hot lakes on dark rock, under drifting ash.
 
@@ -131,7 +139,7 @@ Every on/off switch falls back to the game's own look when you turn it off.
 | Setting | Options | Default | What it does |
 |---|---|---|---|
 | Realistic planet surfaces | On or off | On | Rocky worlds with mixed biomes, polar ice that varies by planet, ocean shallows and sun glint, rivers traced downhill, terrain relief, lava worlds, Io-like sulphur worlds, cratered airless worlds, and scars where planets were bombarded. |
-| City lights by population | On or off | On | Night-side city lights that grow from a capital region as population rises and shrink when it falls, in each people's own color and settlement pattern, following coasts and rivers and avoiding mountains, ice, deserts and lava. Needs realistic planet surfaces. |
+| City lights by population | On or off | On | Night-side city lights: pinpricks that build into glowing cities, growing from a capital region as population rises and shrinking when it falls. Each people has its own lamp colors and way of building, and every planet its own layout, following coasts and rivers and keeping off lakes, mountains, ice, deserts and lava. Needs realistic planet surfaces. |
 | Realistic planet atmospheres | On or off | On | A thin atmosphere that fades out like real air: a bright rim on the day side, a warm twilight band and nothing on the night side. |
 | Auroras | On or off | On | Glowing aurora curtains around the poles on the night side, colored by each world's air and brighter around active stars. Needs realistic atmospheres. |
 | Aurora reach | Polar, Normal, Wide | Normal | How far the aurora ovals reach from the poles. Normal is about 70 degrees latitude; Wide reaches well toward the equator. Needs auroras. |
@@ -191,7 +199,7 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 
 ## Troubleshooting
 
-- **The first launch looks like the base game for a while:** that's the shaders compiling in the background. Wait for the "Compiling shaders" window to finish (20 to 80 seconds on a recent PC). Later launches are normal.
+- **The first launch looks like the base game for a while:** that's the shaders compiling in the background. Wait for the "Compiling shaders" window to finish (usually under a minute on a recent PC). Later launches are normal.
 - **The galaxy map looks like the base game:** the galaxy map is now [Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays). Install that mod too.
 - **The sky is black or has no stars:** check **Sky nebulae** and **Background stars**, the game's own star field setting, and Control The Stars' settings if you use it.
 - **Frame rate drops up close to planets:** on an RTX 5070 Ti at 2560x1440 the mod costs next to nothing while planets are small on screen, about 1 to 3 ms per frame with a planet as tall as the screen, and up to about 10 ms at the closest zoom, when a continental or ocean world fills the whole screen. Turning off **Realistic planet clouds** or setting **Cloud cover** lower helps the most on ocean worlds.

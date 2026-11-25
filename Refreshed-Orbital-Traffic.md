@@ -1,10 +1,10 @@
-**Developed worlds come alive: small civilian craft stream between traffic hub stations in low orbit, down to the planet, out to your spaceports, and in and out of warp.**
+**Developed worlds come alive: small civilian craft stream between traffic hub stations in low orbit, down to the planet, out to your spaceports, and away into space and back.**
 
 ![Craft round an Ackdarian traffic hub over an ocean world](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/traffic/craft-round-ackdarian-traffic.gif)
 
 ## At a glance
 
-- **Current version:** [0.9.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Orbital-Traffic-v0.9.5)
+- **Current version:** [0.9.6](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Orbital-Traffic-v0.9.6)
 - **Steam Workshop:** [Refreshed Orbital Traffic](https://steamcommunity.com/sharedfiles/filedetails/?id=3842774959)
 - **What it touches:** visual only. No real ships, nothing to select, nothing that changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -13,13 +13,13 @@
 
 ## What it does
 
-Zoom in on a colony of a billion people or more and you'll see:
+Zoom in on a colony. Every one has civilian craft coming and going; at a billion people it gets the rest:
 
 - **Traffic hubs:** small twin-disc stations just above the atmosphere. Craft fly in and out of the gap between the two discs from any direction.
 - **Streams:** two-way lanes of small craft between every pair of hubs, on gentle arcs round the planet. Traffic is uneven, like real traffic: loose groups with gaps between, craft easing out of a hub, cruising, and slowing to dock.
 - **Down to the planet:** a light stream from each hub to the surface and back.
 - **Your spaceports:** a few streams run between the hubs and the colony's own spaceports, in and out along the edges of a docking bay, leaving the middle to the game's own ships.
-- **Comings and goings:** civilian craft drop out of warp a way out from the planet and fly in to dock at a hub or one of your spaceports; others leave them and warp away, with a short stretch and glow (no flash).
+- **Comings and goings:** at every colony and outpost, from the day it is founded, civilian craft come in from a way out and dock at a hub or one of the colony's spaceports, or land on the planet where there are no hubs. Others leave and head off into space.
 
 ![A Haakonish hub on the horizon, with craft streaming past](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/traffic/haakonish-hub-horizon-craft.jpg)
 
@@ -43,11 +43,11 @@ Traffic grows with the colony, in steps:
 
 | Population | Hubs | Craft arriving and leaving (Normal density) |
 |---|---|---|
-| Under 1 billion | none | none |
-| 1 billion | 3 | about 6 |
-| 2.5 billion | 4 | about 9 |
-| 5 billion | 5 | about 13 |
-| 8 billion | 6 | about 18 |
+| Under 1 billion, and outposts | none | about 17 |
+| 1 billion | 3 | about 17 |
+| 2.5 billion | 4 | about 30 |
+| 5 billion | 5 | about 45 |
+| 8 billion | 6 | about 60 |
 
 - **Streams thicken** as the colony grows, and each new hub spreads the craft over more streams.
 - **No flicker:** a hub is only taken away when the population falls well below its line.
@@ -66,7 +66,7 @@ Open the **DW2 Mod Launcher**, select **Refreshed Orbital Traffic**, and open it
 
 | Setting | Options | Default | What it does |
 |---|---|---|---|
-| Orbital traffic | On, Off | On | Shows civilian traffic and traffic hubs round colonies of a billion people or more, in the planet view. Off: nothing is drawn. |
+| Orbital traffic | On, Off | On | Shows civilian traffic round colonies and outposts in the planet view, with traffic hubs from a billion people. Off: nothing is drawn. |
 | Traffic density | Light, Normal, Busy | Normal | How many craft fly. Light has half as many as Normal; Busy about half again as many. Traffic also grows with the colony's population. |
 | Traffic hubs at most | 3, 4, 5, 6 | 6 | The most traffic hubs a colony gets. Every hub sends craft to every other hub, so more hubs means more streams. Craft arriving and leaving still follow the colony's population. |
 
@@ -74,7 +74,8 @@ Open the **DW2 Mod Launcher**, select **Refreshed Orbital Traffic**, and open it
 
 - **Kept subtle on purpose:** busy enough to read as life, never covering the planet. Craft are small next to the game's ships and show best zoomed in close. Craft too small to see fade out instead of flickering, and nothing is drawn once you zoom out to the system.
 - **First appearance:** the first time a colony comes into view after launching, the traffic takes a few seconds to appear while its shader compiles in the background.
-- **Performance:** one draw per colony on screen, a small fraction of a millisecond per frame.
+- **Performance:** a few draws per colony on screen, a small fraction of a millisecond per frame. Only the craft flying are drawn.
+- **No spoilers:** nothing is drawn round planets you haven't explored, and craft only use spaceports you can see.
 
 ## Compatibility
 
@@ -86,13 +87,22 @@ Open the **DW2 Mod Launcher**, select **Refreshed Orbital Traffic**, and open it
 
 ## Troubleshooting
 
-- **No traffic at all:** the colony needs a billion people or more, and you need to be zoomed in to the planet view. Check that **Orbital traffic** is on, and give it a few seconds after the first colony comes into view.
+- **No traffic at all:** you need to have explored the planet and be zoomed in to the planet view. Hubs and streams need a billion people; smaller colonies only have small craft coming and going, which show best zoomed in close. Check that **Orbital traffic** is on, and give it a few seconds after the first colony comes into view.
 - **Traffic stopped:** the colony is under attack or being invaded. Traffic picks up again a while after the fighting ends.
 - **Too busy or too quiet:** change **Traffic density**, or lower **Traffic hubs at most**.
 
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**0.9.6 (2026-11-25)**
+- Much lighter on the graphics card: only the craft actually flying are drawn, and craft too small or out of view to show are skipped. The streams carry as much traffic as before.
+- The first look at a colony of each race no longer waits for its traffic art to load.
+- About four times as many civilian craft come and go between space and the hubs and spaceports, at every colony size and density.
+- Every colony now has civilian craft coming and going from the day it is founded, outposts included, not only worlds of a billion people. Where there are no hubs they land on the planet, or use its spaceport.
+- Civilian craft coming and going far out now simply grow in and out of view, with no warp stretch or glow.
+- Fixed: traffic no longer shows round planets you haven't explored, or flies to spaceports you can't see.
+- Fixed: traffic stayed off if you had played with Refreshed Visual Effects and then switched it off.
 
 **0.9.5 (2026-11-22)**
 - No changes in game. The Workshop page's pictures now come from this wiki page.

@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.7.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.7.0)
+- **Current version:** [1.8.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.8.0)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -208,6 +208,17 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.8.0 (2026-11-25)**
+- City lights are new: pinpricks about a pixel wide at any zoom that build into glowing cities, with hubs, winding roads and towns along them, faint outskirts and real dark gaps between.
+- Every race has its own lamp colors and way of building: hive mounds, planned grids, webs, coastal strips, scattered villages or a few great cities. Every planet has its own layout.
+- No city lights on lava worlds' molten or cooling ground, or close beside it.
+- City lights no longer run across lakes.
+- Lava worlds: lava no longer ends in straight, clean-cut lines along the mountains. It laps unevenly up their flanks, and the edges of the lava regions wander. The mountains are unchanged.
+- Gas giants and brown dwarfs: the mod now works out each planet's colors and band layout itself instead of on the graphics card, where tiny rounding differences could change them. Planets may change colors on some graphics cards.
+- City lights cost less in close-ups of a planet's night side.
+- New pictures in the launcher's settings and on the mod page wherever city lights or lava show.
+- The mod's shaders compile in roughly half to two thirds of the time on the first launch.
 
 **1.7.0 (2026-11-24)**
 - Realism pass for planets seen up close. Clouds have finer detail, three layers and storm anvils that grow and fade, and the weather pauses with the game.

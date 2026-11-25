@@ -25,7 +25,7 @@ The base game (left) and Refreshed (right), same planet, same view:
 
 - **Real surfaces.** Biomes follow the climate: forests, deserts, tundra and ice caps where they belong, mountain ranges with snow-dusted crests, and rivers traced downhill once per planet so they join, never loop and reach seas and lakes. Hills and valleys catch the sunlight.
 - **Oceans and coasts.** Some coasts drop straight to deep blue, many have a thin light band, and some spread into wide turquoise banks with fine detail up close. Warm coasts are turquoise, temperate ones muted green-gray, cold seas have almost none. Island chains often sit on banks.
-- **Lava worlds.** Dark rough terrain with broad regions of cooling lava, wisps of hotter lava, lava lakes and yellow-white hot spots. Ash plumes rise over the lava and glow orange from the light of the surface lava.
+- **Lava worlds.** Dark rough terrain with broad regions of cooling lava, wisps of hotter lava, lava lakes and yellow-white hot spots. Ash plumes rise over the lava: at night they are dark, torn billows lit red from below, with the lava showing through the gaps.
 - **Clouds and weather.** Three cloud layers with a subtle drop shadow along one edge, and broad storms that build, spread anvils, mature and thin out. The weather pauses with the game. Ocean worlds see the most storms and deserts only the odd weak one. Clouds never repeat. Turn cover up or down, or off, in the settings.
 - **Thin atmospheres.** A bright rim on the day side, a soft line between day and night and a warm twilight band where sunlight crosses more air.
 - **City lights driven by population.** Pinpricks about a pixel wide at any zoom that build into glowing cities, with hubs, winding roads and towns along them, faint outskirts and dark regions left even on crowded worlds. Hubs light first as a world fills up, and lights go out when it empties. Every people has its own lamp colors and way of building (hive mounds, planned grids, webs, coastal strips, scattered villages or a few great cities), and every planet its own layout. Lights keep off lakes and lava.
@@ -54,6 +54,10 @@ The same ground settled by nine different peoples:
 **Lava worlds.** Regions of cooling lava and hot lakes on dark rock, under drifting ash.
 
 ![A lava world](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/lava-world.jpg)
+
+At night the lava lights the land around it, and ash plumes are dark billows lit red from below:
+
+![A lava world at night](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/lava-world-night.jpg)
 
 **Sulphur worlds** look like Io: sulphur plains, ringed calderas and white frost.
 

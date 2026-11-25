@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.6.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.6.1)
+- **Current version:** [1.7.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.7.0)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -201,7 +201,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.7.0 (not yet released)**
+**1.7.0 (2026-11-24)**
 - Realism pass for planets seen up close. Clouds have finer detail, three layers and storm anvils that grow and fade, and the weather pauses with the game.
 - Clouds have a subtle drop shadow close along one edge, for a slight sense of depth. Before, each shadow sat hidden under its own cloud.
 - The line between day and night is soft, with a warm band where sunlight crosses more air.

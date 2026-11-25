@@ -7,7 +7,7 @@
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
 - **Requires:** [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases) (1.0.41 or newer for the setting pictures and grayed-out settings). Tested with Distant Worlds 2 version 1.3.8.4.
-- **First launch:** after installing or updating, the game starts on its own shaders while the mod's compile in the background (about 20 seconds on a recent PC). A small "Compiling shaders" window shows the progress, and each part switches over as soon as it's ready. Later launches are normal.
+- **First launch:** after installing or updating, the game starts on its own shaders while the mod's compile in the background (20 to 80 seconds on a recent PC). A small "Compiling shaders" window shows the progress, and each part switches over as soon as it's ready. Later launches are normal.
 
 **Used Refreshed Planets?** Its planet art is part of this mod since 1.5.0 (see [Planet art](#planet-art)). Disable the old mod: while both are enabled, the launcher's status line reminds you, and selected ships in orbit would show its ground scenes again.
 
@@ -23,19 +23,25 @@ The base game (left) and Refreshed (right), same planet, same view:
 
 ![The same planet in the base game and with the mod](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/same-planet-base-game.jpg)
 
-- **Real surfaces.** Biomes follow the climate: forests, deserts, tundra and ice caps where they belong, mountain ranges, smooth deep oceans with lighter shallows, and rivers traced downhill once per planet so they join, never loop and reach seas and lakes. Hills and valleys catch the sunlight.
+- **Real surfaces.** Biomes follow the climate: forests, deserts, tundra and ice caps where they belong, mountain ranges with snow-dusted crests, and rivers traced downhill once per planet so they join, never loop and reach seas and lakes. Hills and valleys catch the sunlight.
+- **Oceans and coasts.** Some coasts drop straight to deep blue, many have a thin light band, and some spread into wide turquoise banks with fine detail up close. Warm coasts are turquoise, temperate ones muted green-gray, cold seas have almost none. Island chains often sit on banks.
 - **Lava worlds.** Dark rough terrain with broad regions of cooling lava, wisps of hotter lava, lava lakes and yellow-white hot spots. Ash plumes rise over the lava and glow orange from the light of the surface lava.
-- **Clouds and weather.** Three cloud layers with shadows, and broad storms that build, mature and thin out. Ocean worlds see the most storms and deserts only the odd weak one. Clouds never repeat. Turn cover up or down, or off, in the settings.
-- **Thinner atmospheres.** A bright rim on the day side and a warm twilight band, fading out like real air.
+- **Clouds and weather.** Three cloud layers with a subtle drop shadow along one edge, and broad storms that build, spread anvils, mature and thin out. The weather pauses with the game. Ocean worlds see the most storms and deserts only the odd weak one. Clouds never repeat. Turn cover up or down, or off, in the settings.
+- **Thin atmospheres.** A bright rim on the day side, a soft line between day and night and a warm twilight band where sunlight crosses more air.
 - **City lights driven by population.** Lights grow from a capital region as a world fills up and shrink when it empties, in each people's own color and settlement pattern, along coasts and rivers, with dark regions left even on crowded worlds.
 - **Auroras** around the poles on the night side, colored by each world's air, brighter around active stars. Brightness, size, height and how many worlds have them are all adjustable.
 - **Bombardment leaves scars.** Fires spread after each strike and die down within months; charred land stays until the planet is repaired.
 - **Gas giants and rings.** Many belts and zones with sheared edges, blue-green ice giants, brown dwarfs glowing through their clouds, and Saturn-, Jupiter- or Uranus-like rings shadowed by their planet.
-- **Other worlds:** Io-like sulphur worlds, cratered airless moons, and icy moons with long blue fractures and ridges like Saturn's moon Enceladus.
+- **Ice worlds** look like snowball planets: wind-blown snow, exposed rock on the ranges, small frozen lakes and blowing snow. Ice caps have crisp margins and drifting floes.
+- **Other worlds:** Io-like sulphur worlds, cratered moons with ray systems and dark and light patches, and icy moons with belts of parallel ridges and fractures like Saturn's moon Enceladus.
 
-**Rivers, ice and auroras.** A tundra world with rivers traced downhill, frozen lakes and an aurora over the night side.
+**Oceans.** Deep blue water, island chains on shallow banks and drifting weather.
 
-![A tundra world with rivers, frozen lakes and an aurora](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/tundra-world-rivers-frozen.jpg)
+![An ocean world](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/ocean-world.jpg)
+
+**Ice and city lights.** A populated tundra world: snowfields, frozen lakes, and city lights along the coast at dusk.
+
+![A tundra world with snowfields, frozen lakes and city lights](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/tundra-world-rivers-frozen.jpg)
 
 **Lava worlds.** Regions of cooling lava and hot lakes on dark rock, under drifting ash.
 
@@ -50,6 +56,18 @@ The base game (left) and Refreshed (right), same planet, same view:
 ![A brown dwarf with sheared belts](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/brown-dwarf-sheared-belts.jpg)
 
 ![An ice giant](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/ice-giant.jpg)
+
+**Rings.** Lit by the sun and shadowed by their planet, around giants and solid worlds alike.
+
+![A ringed gas giant](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/gas-giant-rings.jpg)
+
+![A ringed continental world](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/ringed-world.jpg)
+
+**Moons.** A cratered barren moon, and an icy moon with fractures and ridges in front of its ice giant.
+
+![A barren moon](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/barren-moon.jpg)
+
+![An icy moon](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/icy-moon.jpg)
 
 **Bombardment.** A planet under bombardment: fire fronts burning across the land, charred ground behind them.
 
@@ -173,15 +191,38 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 
 ## Troubleshooting
 
-- **The first launch looks like the base game for a while:** that's the shaders compiling in the background. Wait for the "Compiling shaders" window to finish (about 20 seconds on a recent PC). Later launches are normal.
+- **The first launch looks like the base game for a while:** that's the shaders compiling in the background. Wait for the "Compiling shaders" window to finish (20 to 80 seconds on a recent PC). Later launches are normal.
 - **The galaxy map looks like the base game:** the galaxy map is now [Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays). Install that mod too.
 - **The sky is black or has no stars:** check **Sky nebulae** and **Background stars**, the game's own star field setting, and Control The Stars' settings if you use it.
-- **Frame rate drops up close to planets:** close-ups cost about 0.5 to 1.5 ms per frame, ocean worlds the most. Turning off **Realistic planet clouds** or setting **Cloud cover** lower helps the most on ocean worlds.
+- **Frame rate drops up close to planets:** on an RTX 5070 Ti at 2560x1440 the mod costs next to nothing while planets are small on screen, about 1 to 3 ms per frame with a planet as tall as the screen, and up to about 10 ms at the closest zoom, when a continental or ocean world fills the whole screen. Turning off **Realistic planet clouds** or setting **Cloud cover** lower helps the most on ocean worlds.
 - **One part looks wrong:** turn that part's switch off to get the game's own look for it while you report the problem.
 
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.7.0 (not yet released)**
+- Realism pass for planets seen up close. Clouds have finer detail, three layers and storm anvils that grow and fade, and the weather pauses with the game.
+- Clouds have a subtle drop shadow close along one edge, for a slight sense of depth. Before, each shadow sat hidden under its own cloud.
+- The line between day and night is soft, with a warm band where sunlight crosses more air.
+- Rivers are drawn as smooth, continuous lines instead of dotted ones, and lake shores are no longer jagged.
+- Land colors are more natural: less saturated, darker greens, rusty deserts and khaki dry grass. Sulfur and lava worlds keep their bright colors.
+- Ice caps have smooth edges with drifting floes, cooler white ice and soft streaks. Land ice sheets end in a crisp margin.
+- Ice worlds look like snowball planets: wind-blown snow, exposed rock on the ranges, small frozen lakes and blowing snow.
+- Airless ice moons look like Enceladus: long belts of parallel ridges and a fine fabric of scratches, in neutral white, instead of looping cracks.
+- Coastal shallows vary: some coasts drop straight to deep blue, many have a thin light band, and some spread into wide turquoise banks with smooth, curving edges that gain fine detail up close. Warm coasts are turquoise, temperate ones muted green-gray, cold seas have almost none. Island chains on ocean worlds often sit on banks.
+- Lakes are smooth water: the land's relief and texture no longer show on them.
+- Islands on ocean worlds no longer have long straight edges. Their shapes change a little.
+- Lava worlds: the molten regions are marbled with thin bright threads that swirl through darker red lava, instead of flat swaths of color.
+- Barren moons look more like the Moon: craters at every size, darker and lighter patches, fine grit, ray systems round young craters, and grayer colors.
+- Snow on mountain crests lies in broken, soft-edged patches instead of flat white squiggles, and the smallest clouds are soft wisps instead of hard white flecks.
+- Fixed: a star's corona could end in a hard arc when you were close to the star and it sat off to one side of the screen. Coronas now keep their full width up close and fade out smoothly, and so do the beams of neutron stars.
+- Fixed: planet rings could look like two sets of rings drawn over one another, with a line across them that crept and jittered as the planet turned or the camera moved, and their brightness could change by itself. Rings are now lit evenly and steadily.
+- Thin ringlets no longer look dotted at a distance, and the bands of distant gas giants shimmer less, with smoother edges.
+- Fixed: smoke and haze on bombarded worlds pinched together at the poles and had a seam down one side.
+- Frame cost close up (a planet filling most of the screen at 2560x1440, RTX 5070 Ti) is close to 1.6.1: the same or up to 0.7 ms less on continental and ice worlds, 2 ms less on lava worlds, about 1 ms more on ocean worlds and ice moons.
+- The setting pictures in the launcher and the pictures on the mod page are new, taken with this version's look. The mod page now leads with the wiki guide, and gives measured frame costs.
+- Each planet's river map is traced again once, the first time you see it after updating. Until it's ready, its rivers and lakes are missing and its shallows look rougher.
 
 **1.6.1 (2026-11-22)**
 - Auroras now run on the game's own clock, the same one the clouds, lightning and gas giant bands use.

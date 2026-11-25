@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.5)
+- **Current version:** [1.0.6](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.6)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -247,7 +247,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.6 (not yet released)**
+**1.0.6 (2026-11-25)**
 
 - Construction marks stay visible much farther out, until the planet is only about as large as its symbols, and small builds no longer lose them long before large ones.
 - Construction marks no longer show for private ships, or for anything being built inside a spaceport's yards (a busy spaceport stacked its progress bars).

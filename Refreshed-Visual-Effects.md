@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.24](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.24)
+- **Current version:** [1.0.25](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.25)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -172,6 +172,11 @@ Refreshed Visual Effects has no player settings. Enable it in the DW2 Mod Launch
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.25 (2026-11-25)**
+- Crippled ships and stations now leak. Below half hull, one or two breaches vent pale jets of atmosphere that spread into fading gas. In the last few percent, two or three breaches catch fire: short pillars of slowly rolling flame, white-hot at the hull. The fire dies down after a battle, and the venting continues until the hull is repaired. Stations get more breaches, not bigger ones.
+- Fixed: big station explosions could flicker or not show when the camera was close, and their smoke cut off suddenly.
+- Engine plumes are now layers of see-through, streaked exhaust. They light up in stages as a ship gets under way, grow a tail at full thrust, and cool down for a few seconds after it stops. Each plume now takes the shape of its own nozzle on every race's ships and starts inside the engine, so it no longer pokes through the housing.
 
 **1.0.24 (2026-11-25)**
 - Mod page: a link to the full guide on this wiki is now at the top. Nothing in the game changes.

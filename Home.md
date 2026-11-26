@@ -13,7 +13,7 @@ The **Refreshed** mods give *Distant Worlds 2* a new look and clearer informatio
 | Mod | What it does | Version | Steam |
 |---|---|---|---|
 | [Refreshed Lighting](Refreshed-Lighting) | Ships lit by their star: a bright side and a dark side, real shadows, filmic color. | [1.3.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Lighting-v1.3.3) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3836570075) |
-| [Refreshed Visual Effects](Refreshed-Visual-Effects) | Shields that shimmer and shatter, visible armor damage, ships that burn and break apart, trackable strike craft. | [1.0.24](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.24) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391) |
+| [Refreshed Visual Effects](Refreshed-Visual-Effects) | Shields that shimmer and shatter, visible armor damage, ships that burn and break apart, trackable strike craft. | [1.0.25](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.25) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391) |
 | [Refreshed Shipset Colors](Refreshed-Shipset-Colors) | Four new colors for every shipset, chosen per empire, for you and the AI. | [1.3.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v1.3.1) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3833408745) |
 
 ### Galaxy, systems and planets

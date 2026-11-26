@@ -45,7 +45,7 @@ Also:
 
 The game draws most map information as filled, colored shapes on the map surface: discs around colonies, thick dashed lines, and ship symbols that grow as you zoom out. They swell, overlap and turn into blobs. This mod splits everything into two kinds:
 
-- **Markers say "this is here":** ships, fleets, rings and diamonds around systems, pings, the selection. They face the screen at a fixed size in pixels at any zoom or tilt, so they never balloon or smear.
+- **Markers say "this is here":** ships, fleets, rings and hexagons around systems, pings, the selection. They face the screen at a fixed size in pixels at any zoom or tilt, so they never balloon or smear.
 - **Areas say "this is the extent of something":** links between systems, fuel range, nebula and storm edges. They lie on the map at their true size, drawn as thin lines, so they stay sharp and never thicken as you zoom.
 
 Everything gets a small drop shadow so it reads over territory and nebulae.
@@ -76,8 +76,8 @@ Areas are drawn where they meet the map.
 
 - **Nebula boundaries** (still turned on and off with the game's map overlay button) become exact outlines. Each explored storm is its own disc in a deep shade of its storm color with a crisp edge, so overlapping and nested storms show where their colors mix. Nebulae you haven't explored are faint gray pools with a dashed edge that build up where they overlap; explored plain nebulae are dashed. Hover an outline for its name. Dark Galaxy uses a quieter version. Instead of gray bubbles, you can see whether your fleet's route crosses an ion storm.
 - **Long-range scanner coverage** works the same way: one merged outline instead of white spheres.
-- **Fuel range** is one clean dashed ring with a "Fuel 35/300" label, red when the tank is low.
-- **A selected fleet** gets the same ring, in place of the game's yellow and orange circles. It reaches as far as the fleet's lowest-fuel ship can go, and its label gives that ship's fuel ("Fuel 64% (lowest)").
+- **Fuel range** is one clean dashed ring with a "Fuel 35/300" label, red when the tank is low. **Jump range** is a faint violet ring, so it never reads as the fuel ring.
+- **A selected fleet** gets the same rings, in place of the game's yellow and orange circles. Its fuel ring reaches as far as the fleet's lowest-fuel ship can go, and its label gives that ship's fuel ("Fuel 64% (lowest)").
 
 ![Nebula Boundaries overlay: the game, Bold Galaxy, Dark Galaxy](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/nebulae3.jpg)
 
@@ -92,7 +92,7 @@ The game's wide travel, attack and flow arrows become **comet lines**: a thin li
 #### Colony rings that tell you something
 
 - **Double ring:** a colony. **Single faint ring:** outposts only.
-- **Diamond:** a base (spaceport, defense, research, monitoring or resort station; mining stations are left out), also where no one has settled.
+- **Hexagon:** an empire's spaceport (pirates' are left out), also where no one has settled. The system badge lists every station there, in its owner's color.
 - **Arc** in a second color: another empire shares the system.
 - **Links to capital** (the game's dashed lines): solid trunks from spaceports to the capital, dotted spurs from colonies, and small rings where a link passes through a system.
 
@@ -200,10 +200,10 @@ The first switch turns the whole group off and brings back the game's own overla
 
 | Setting | Options or range | Default | What it does |
 |---|---|---|---|
-| Use this mod's map overlays (off: the game's own) | On / Off | On | This mod's links to capital, colony rings and base diamonds, fuel range, area boundaries, map pings, comet lines, overlay shadows and system names. Off restores the game's overlays.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlays-refreshed.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlays-refreshed.jpg" width="320" alt="Use this mod's map overlays (off: the game's own)"></a> |
+| Use this mod's map overlays (off: the game's own) | On / Off | On | This mod's links to capital, colony rings and spaceport hexagons, fuel and jump range, area boundaries, map pings, comet lines, overlay shadows and system names. Off restores the game's overlays.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlays-refreshed.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlays-refreshed.jpg" width="320" alt="Use this mod's map overlays (off: the game's own)"></a> |
 | Links to capital as trunks and spurs | On / Off | On | A spaceport's link toward the capital as a solid line, a colony's link to its nearest spaceport as a dotted line, both thin and in the empire's color, with a small ring where a link passes through another empire's system. Off: the game's dashed lines.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/capital-links.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/capital-links.jpg" width="320" alt="Links to capital as trunks and spurs"></a> |
-| Colony rings and base diamonds | On / Off | On | A double thin ring for a colony (one faint ring for outposts only), a short arc for each other empire with a colony there, and a diamond around systems with a base (not mining stations). Off: the game's filled circles.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/colony-rings.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/colony-rings.jpg" width="320" alt="Colony rings and base diamonds"></a> |
-| Clearer fuel range | On / Off | On | The selected ship's or fleet's fuel range as amber dashes with a faint band inside (red-orange below a quarter tank) and a small label; a fleet's ring is set by its lowest-fuel ship. Leaves out the jump range circle, since fuel is what limits a trip. Hidden while flying a ship (cockpit cameras).<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/fuel-range.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/fuel-range.jpg" width="320" alt="Clearer fuel range"></a> |
+| Colony rings and spaceport hexagons | On / Off | On | A double thin ring for a colony (one faint ring for outposts only), a short arc for each other empire with a colony there, and a hexagon around systems with an empire's spaceport (other stations are listed on the system badge). Off: the game's filled circles.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/colony-rings.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/colony-rings.jpg" width="320" alt="Colony rings and spaceport hexagons"></a> |
+| Clearer fuel and jump range | On / Off | On | The selected ship's or fleet's fuel range as amber dashes with a faint band inside (red-orange below a quarter tank) and a small label; a fleet's ring is set by its lowest-fuel ship. The jump range is a faint violet dashed ring. Hidden while flying a ship (cockpit cameras).<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/fuel-range.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/fuel-range.jpg" width="320" alt="Clearer fuel and jump range"></a> |
 | Clearer area boundaries | On / Off | On | Nebulae, storms and long-range scanner coverage drawn where they meet the map, in place of hazy bubbles and white spheres: each storm a disc in a deep shade of its color with its own outline, unexplored nebulae as gray pools. Shows with the game's Nebula Boundaries or Long Range Scanners overlay on. Hover a nebula's outline for its name.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/nebula-boundaries.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/nebula-boundaries.jpg" width="320" alt="Clearer area boundaries"></a> |
 | Clearer map pings | On / Off | On | Pings as fixed-size markers: a gold ring with ticks for places waiting to be looked at, a white ring with closing brackets for things pointed at in a list, slowly turning red-orange arcs for places a list shows (such as Dangerous Locations), and rings in a message's color for its location, with a labeled arrow about a third of the screen in from the edge when off screen.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/map-pings.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/map-pings.jpg" width="320" alt="Clearer map pings"></a> |
 | Comet lines for travel and attacks | On / Off | On | Where ships go, what attacks what, and resource flows as thin lines with pulses running along them, in place of the game's wide arrows. In battles they pass under the ships.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/direction-lines.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/direction-lines.jpg" width="320" alt="Comet lines for travel and attacks"></a> |
@@ -246,6 +246,11 @@ The first switch turns the whole group off and brings back the game's own overla
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.8 (not yet released)**
+- The jump range circle is back for selected ships and fleets, faint and in violet so it can't be mistaken for the fuel range.
+- The fuel range circle is a little quieter.
+- The large diamond around stars is gone. A smaller hexagon, like the station symbols, now marks only systems with an empire's spaceport. The system badge still lists every base there.
 
 **1.0.7 (2026-11-25)**
 - Mod page: a link to the full guide on this wiki is now at the top. Nothing in the game changes.

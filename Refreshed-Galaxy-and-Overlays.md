@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.7](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.7)
+- **Current version:** [1.0.8](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.8)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -247,7 +247,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.8 (not yet released)**
+**1.0.8 (2026-11-26)**
 - The jump range circle is back for selected ships and fleets, faint and in violet so it can't be mistaken for the fuel range.
 - The fuel range circle is a little quieter.
 - The large diamond around stars is gone. A smaller hexagon, like the station symbols, now marks only systems with an empire's spaceport. The system badge still lists every base there.

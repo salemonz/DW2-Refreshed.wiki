@@ -251,6 +251,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 - The jump range circle is back for selected ships and fleets, faint and in violet so it can't be mistaken for the fuel range.
 - The fuel range circle is a little quieter.
 - The large diamond around stars is gone. A smaller hexagon, like the station symbols, now marks only systems with an empire's spaceport. The system badge still lists every base there.
+- The exploration ship symbol is redrawn so it stays clean when small: a larger clear lens and a thinner ring.
 
 **1.0.7 (2026-11-25)**
 - Mod page: a link to the full guide on this wiki is now at the top. Nothing in the game changes.

@@ -53,9 +53,12 @@ Every comparison below is the same scene with the mod off (left) and on (right).
 
 ### Ships
 
-**Engine plumes.** Short and bright, white-hot at the nozzle with each engine family's color, instead of long pale ribbons.
+**Engine plumes** (EVE Online inspired). Short, see-through layers of streaked exhaust, white-hot at the nozzle with each engine family's color, instead of long pale ribbons.
 
-![New engine plumes](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/new-engine-plumes.gif)
+- **Shaped to each engine.** A plume takes the shape of its own nozzle on every race's ships and starts inside the engine, so it doesn't poke through the housing.
+- **Thrust in stages.** An idling engine glows; the plume lights up in stages as the ship gets under way, grows a tail at full thrust, and cools down for a few seconds after it stops.
+
+![Engine plumes at full thrust, then cooling down](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/engine-plumes-layered.gif)
 
 **Warp** (Star Trek inspired). Ships stretch along their heading into a flash, then snap back on arrival, in the color of their drive.
 
@@ -108,6 +111,15 @@ These sit on top of [Refreshed Planets and Stars](Refreshed-Planets-and-Stars)' 
 The lava-core look is gone. Hulls scorch with blackened sections that keep their panel detail, burn through in patches, and carry thin red-orange edges that glow during battle and cool afterward.
 
 ![Hull damage on a ship](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/hull-damage-ship.gif)
+
+**Hull breaches.** A crippled ship leaks, as a sign it's close to dying.
+
+- **Venting.** Below half hull, one or two breaches vent pale jets of atmosphere that spread into fading gas.
+- **Fire.** In the last few percent of hull, two or three breaches catch fire: short pillars of rolling flame, white-hot at the hull.
+- **After the battle,** the fire dies down within seconds and the venting thins, but keeps leaking until the hull is repaired.
+- **Stations** get more breaches, not bigger ones.
+
+![A crippled cruiser venting and burning](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/hull-breaches-venting-burning.gif)
 
 ### Death
 

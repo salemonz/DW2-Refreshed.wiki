@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.9](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.9)
+- **Current version:** [1.0.10](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.10)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -251,7 +251,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.10 (not yet released)**
+**1.0.10 (2026-11-26)**
 - The Private sector button now opens the symbol window directly, and a second click closes it. Its short list of sets is gone: the same sets are at the top of the window.
 
 **1.0.9 (2026-11-26)**

@@ -251,6 +251,9 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
+**1.0.10 (not yet released)**
+- The Private sector button now opens the symbol window directly, and a second click closes it. Its short list of sets is gone: the same sets are at the top of the window.
+
 **1.0.9 (2026-11-26)**
 - New: a window for choosing, role by role, which ship and station symbols show in full, faded or not at all. Open it from the Private sector button's list ("Choose symbols..."), which also offers four sets: Everything, Private sector faded (the default, as before), Private sector hidden and Military focus. Your earlier Private sector choice carries over.
 - While you hover a message, the circles at the place it refers to keep rippling for as long as the mouse stays on it (they stopped after a second and a half).

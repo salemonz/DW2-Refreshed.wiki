@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.8](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.8)
+- **Current version:** [1.0.9](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.9)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -251,7 +251,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.9 (not yet released)**
+**1.0.9 (2026-11-26)**
 - New: a window for choosing, role by role, which ship and station symbols show in full, faded or not at all. Open it from the Private sector button's list ("Choose symbols..."), which also offers four sets: Everything, Private sector faded (the default, as before), Private sector hidden and Military focus. Your earlier Private sector choice carries over.
 - While you hover a message, the circles at the place it refers to keep rippling for as long as the mouse stays on it (they stopped after a second and a half).
 - Fixed: a selected ship in hyperjump showed two symbols in the system view. The selection frame now adds its own symbol only where the map draws none.

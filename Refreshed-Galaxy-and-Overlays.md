@@ -64,9 +64,13 @@ Three buttons sit to the left of the game's zoom buttons (bottom right). Your ch
 
 - **Territory:** Full, Borders only (no fill, so the galaxy shows through) or Off.
 - **Ships close in:** Normal, Tactical (reticles on every ship, also **Shift + comma**) or Clean (nothing over the ships, for watching battles).
-- **Private sector:** Full, Faded (the default) or Removed. It covers freighter, passenger and mining ship symbols, and mining and resort stations, to cut late-game clutter. A private ship you hover or select always shows.
+- **Symbols:** pick a set, or "Choose symbols..." to set each ship and station role to Full, Faded or Hidden. The sets: Everything; Private sector faded (the default: freighter, passenger and mining ship symbols, and mining and resort stations, at about a fifth of their strength); Private sector hidden; and Military focus (warships, fleets, spaceports and defensive bases in full, the rest faded). A ship you hover or select always shows, and hidden ships can still be clicked.
 
 ![The three buttons and their choices](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/buttons.png)
+
+The symbol window has a row for every ship and station role, in two columns. Each group's heading row sets the whole group at once (it shows no choice while the group is mixed), the sets run along the top ("Custom" shows when your choices match none of them), and "Reset to default" brings back Private sector faded. Choices apply in every view and to every empire, and are kept between games. Fighters and bombers have no symbols, and space creatures keep the game's own.
+
+![The symbol window](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/symbol-window.jpg)
 
 Close in, ship symbols draw over the ship models, not under them.
 
@@ -208,7 +212,7 @@ The first switch turns the whole group off and brings back the game's own overla
 | Clearer map pings | On / Off | On | Pings as fixed-size markers: a gold ring with ticks for places waiting to be looked at, a white ring with closing brackets for things pointed at in a list, slowly turning red-orange arcs for places a list shows (such as Dangerous Locations), and rings in a message's color for its location, with a labeled arrow about a third of the screen in from the edge when off screen.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/map-pings.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/map-pings.jpg" width="320" alt="Clearer map pings"></a> |
 | Comet lines for travel and attacks | On / Off | On | Where ships go, what attacks what, and resource flows as thin lines with pulses running along them, in place of the game's wide arrows. In battles they pass under the ships.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/direction-lines.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/direction-lines.jpg" width="320" alt="Comet lines for travel and attacks"></a> |
 | Overlay shadows | On / Off | On | The same small drop shadow as the ship symbols on circles around systems, lines between systems, travel lines and arrows, the selection circle, fuel range and colony markers. |
-| Territory and ship view buttons | On / Off | On | Adds the buttons left of the game's zoom buttons (Territory, Ships close in, Private sector). Off hides them.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlay-buttons.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlay-buttons.jpg" width="320" alt="Territory and ship view buttons"></a> |
+| Territory and ship view buttons | On / Off | On | Adds the buttons left of the game's zoom buttons (Territory, Ships close in, Symbols). Off hides them.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlay-buttons.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlay-buttons.jpg" width="320" alt="Territory and ship view buttons"></a> |
 | Clearer system names | On / Off | On | Draws system names brighter, with a dark outline, so they stand out from the background. |
 
 ### Build screens
@@ -246,6 +250,11 @@ The first switch turns the whole group off and brings back the game's own overla
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.9 (not yet released)**
+- New: a window for choosing, role by role, which ship and station symbols show in full, faded or not at all. Open it from the Private sector button's list ("Choose symbols..."), which also offers four sets: Everything, Private sector faded (the default, as before), Private sector hidden and Military focus. Your earlier Private sector choice carries over.
+- While you hover a message, the circles at the place it refers to keep rippling for as long as the mouse stays on it (they stopped after a second and a half).
+- Fixed: a selected ship in hyperjump showed two symbols in the system view. The selection frame now adds its own symbol only where the map draws none.
 
 **1.0.8 (2026-11-26)**
 - The jump range circle is back for selected ships and fleets, faint and in violet so it can't be mistaken for the fuel range.

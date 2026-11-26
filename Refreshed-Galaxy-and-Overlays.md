@@ -64,7 +64,7 @@ Three buttons sit to the left of the game's zoom buttons (bottom right). Your ch
 
 - **Territory:** Full, Borders only (no fill, so the galaxy shows through) or Off.
 - **Ships close in:** Normal, Tactical (reticles on every ship, also **Shift + comma**) or Clean (nothing over the ships, for watching battles).
-- **Symbols:** pick a set, or "Choose symbols..." to set each ship and station role to Full, Faded or Hidden. The sets: Everything; Private sector faded (the default: freighter, passenger and mining ship symbols, and mining and resort stations, at about a fifth of their strength); Private sector hidden; and Military focus (warships, fleets, spaceports and defensive bases in full, the rest faded). A ship you hover or select always shows, and hidden ships can still be clicked.
+- **Symbols:** opens the symbol window (click again to close it), where you set each ship and station role to Full, Faded or Hidden, or pick a set. The sets: Everything; Private sector faded (the default: freighter, passenger and mining ship symbols, and mining and resort stations, at about a fifth of their strength); Private sector hidden; and Military focus (warships, fleets, spaceports and defensive bases in full, the rest faded). A ship you hover or select always shows, and hidden ships can still be clicked.
 
 ![The three buttons and their choices](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/buttons.png)
 

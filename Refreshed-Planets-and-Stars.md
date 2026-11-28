@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.8.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.8.1)
+- **Current version:** [1.8.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.8.2)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -116,7 +116,7 @@ Each set has its own switch. Selected ships and stations keep the game's view fr
 
 ### Main menu
 
-A framed planet vista (a crescent world with city lights, an ice, volcanic or desert world, or an icy moon) drifting slowly under a yellow star, instead of a random planet with a station in the camera's face.
+A different world each launch under a yellow star: any kind of planet but gas giants, never a moon as the main planet, some lit by a random people's cities at a random population. It's framed from a proper distance and slowly circled, so in time the view comes round to the night side and its lights, instead of a random planet with a station in the camera's face.
 
 ![A main menu vista](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/planets/main-menu-vista.jpg)
 
@@ -168,7 +168,7 @@ Every on/off switch falls back to the game's own look when you turn it off.
 
 | Setting | Options | Default | What it does |
 |---|---|---|---|
-| Main menu vistas | On or off | On | The main menu shows a framed planet vista from a proper distance, instead of a random planet and station right in front of the camera. |
+| Main menu vistas | On or off | On | The main menu shows a different world each launch, framed from a proper distance and slowly circled, instead of a random planet and station right in front of the camera. |
 
 ### Fine-tuning
 
@@ -212,6 +212,11 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.8.2 (2026-11-28)**
+- The main menu's planet has moving weather again: its clouds, storms and auroras had stood still since the weather started pausing with the game.
+- The main menu shows any kind of planet, ocean worlds included, picked at random (no gas giants and no moons as the main planet), lit by a random people at a random population or left wild.
+- The main menu's camera now circles the planet slowly and steadily, so in time it comes round to the night side and its city lights.
 
 **1.8.1 (2026-11-25)**
 - Ash plumes over lava at night are dark, torn billows lit red from below, with the lava showing through the gaps, instead of flat orange patches.

@@ -1,23 +1,43 @@
-**Four new colors for every shipset, chosen per empire: pick your ship color when you start a new game, and AI empires fly their own colors too.**
+**Ships wear their empire's color: every race's ships show their empire's color on the parts the race paints, and 56 hand-made colors are there when you want something else.**
 
 ## At a glance
 
 - **Current version:** [1.3.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v1.3.1)
 - **Steam Workshop:** [Refreshed Shipset Colors](https://steamcommunity.com/sharedfiles/filedetails/?id=3833408745)
-- **What it touches:** ship looks only. It doesn't change any game data. The colors live in their own art bundle and everything else is done in code.
-- **Existing saves:** safe to add to a running game (ships stay Default until you pick a color in the Game Editor) and safe to remove (ships go back to Default).
-- **Requires:** the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases), and about 1.9 GB of disk space.
+- **What it touches:** ship looks only. It doesn't change any game data. The art lives in its own bundle and everything else is done in code.
+- **Existing saves:** safe to add to a running game and safe to remove (ships go back to the original look). Saves from 1.x: see [Compatibility](#compatibility).
+- **Requires:** the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases), and about 2 GB of disk space.
 - **Tested with:** Distant Worlds 2 version 1.3.8.4.
 
 ## What it does
 
-### 56 new ship colors
+### Ships follow their empire's color (new in 2.0)
 
-Every shipset gets four new colors, and the game's original look stays as Default, so each race has five to choose from. These are recolors of the game's own ship textures: same models, same detail, new paint.
+Every empire's ships show its empire color: yours match your flag and borders, and every AI empire flies its own colors. It works on all 14 shipsets, with the game's own models and textures: the color is painted in as the game draws each ship.
 
-- **Warships, civilian ships, stations and bases** are all recolored, including turrets, engines and cargo pods.
-- **Ships being built** show your color too.
-- **The game's 2D ship images match**, so selection panels and design lists show the color you picked.
+- **Each race keeps its own style.** The color goes where the race's ships are painted, from thin trim to the whole hull (see the table below).
+- **Whole-hull races stay deep.** On races painted all over, the empire color is kept as deep and muted as the original paint, so a bright red becomes a deep red and yellow a brass gold.
+- **Lights and glows stay** as they are.
+- **Live:** change an empire's color in the Game Editor (Primary Color) and its ships follow on the next frame.
+- **Menus match:** ship pictures in selection panels, design lists and the Ship Color flyout are tinted too.
+- **Black or gray empire colors** use the empire's secondary color, so ships don't vanish into dark armor.
+
+| Race | What takes the empire color |
+|---|---|
+| Ackdarian | The gray bands across the white hull. The battleship has none and keeps its look. |
+| Atuuk | Warships: the whole slate hull. Civilian ships and stations: the brown plates. |
+| Boskara | Each ship's main camouflage tone (green on most warships, purple on stations, civilian ships and the frigate). |
+| Dhayut | The blue trim on every ship and station. |
+| Gizurean | The gold panels. |
+| Haakonish | The green hull. |
+| Hive (Crazed Hive Insectoids) | The tan-brown hull. The purple-gray patches and green pods stay. |
+| Human | The blue panels and stripes. |
+| Ikkuro | The whole green hull. |
+| Mortalen | The red trim on warships. Civilian ships, stations and turrets have none and keep their look. |
+| Quameno (and Securan) | The dark navy trim and fins. The white hull and glowing domes stay. |
+| Teekan | The dark brown recessed panels between the tan plating. |
+| Wekkarus | The slate-blue hull. |
+| Zenox | The teal and cyan hull panels. |
 
 ![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships.jpg)
 
@@ -31,33 +51,11 @@ Every shipset gets four new colors, and the game's original look stays as Defaul
 
 ![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships-6.jpg)
 
-### Pick your ship color at new game setup
+### Or pick a named color
 
-The Your Empire and Government page and the Refugee Fleet page get a **Ship Color** button in the flag's row. It opens a flyout with a labeled sample ship in each color, sized to fit your screen.
+Every shipset also has four hand-made colors, 56 in all. These are full recolors of the game's own ship textures: warships, civilian ships, stations and bases, turrets, engines and cargo pods. **Original** keeps the game's own look. Ships being built show a named color too.
 
-**Looking for the Empire Color button?** It moved to [Refreshed Flags v2](Refreshed-Flags-v2), next to the flag it belongs with. Use that mod to keep choosing your empire color separately from your flag.
-
-![The Ship Color button on the new game page](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-button-new.jpg)
-
-![The Ship Color flyout](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-flyout.png)
-
-![The Ship Color flyout](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-flyout-2.png)
-
-### AI empires get colors too
-
-In a new game, each AI empire of a race with colors picks one at random, with Default among the choices, so two empires of the same race can look different. You can switch this off in the mod's settings. Pirates keep their own ships.
-
-### Change colors mid-game
-
-The Game Editor's empire page gets a **Ship Color** row under Primary Color. Pick a color and that empire's ships change right away, with no reload.
-
-![The Ship Color row in the Game Editor](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-row-game.png)
-
-![Ships recolored from the Game Editor](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ships-recolored-game-editor.png)
-
-### Which races have colors
-
-| Race | Colors (besides Default) |
+| Race | Named colors |
 |---|---|
 | Ackdarian | Gold, Jade, Obsidian, Oxblood |
 | Atuuk | Aubergine, Brass, Forest, Oxblood |
@@ -74,14 +72,38 @@ The Game Editor's empire page gets a **Ship Color** row under Primary Color. Pic
 | Wekkarus | Bone, Clay, Graphite, Olive |
 | Zenox | Acid, Crimson, Magenta, Orange |
 
+### Ship Color at new game setup
+
+The Your Empire and Government page and the Refugee Fleet page get a **Ship Color** button in the flag's row. It opens a flyout with a labeled sample ship for each choice, in rows of three that always stay inside the game window: **Empire Color** (the default), **Original**, then the race's named colors.
+
+**Looking for the Empire Color button?** It's in [Refreshed Flags v2](Refreshed-Flags-v2), next to the flag. Ship Color follows the color you pick there, and the Empire Color sample in the flyout shows it.
+
+![The Ship Color button on the new game page](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-button-new.jpg)
+
+![The Ship Color flyout](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-flyout.png)
+
+![The Ship Color flyout](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-flyout-2.png)
+
+### AI empires
+
+AI empires fly their own empire colors. To have them pick named colors instead, turn on **AI empires pick named ship colors** (see [Settings](#settings)): in a new game, each AI empire of a race with named colors then picks one at random, or keeps its empire color. Pirates keep their own ships.
+
+### Change colors mid-game
+
+The Game Editor's empire page gets a **Ship Color** row with the same choices. Pick one and that empire's ships change right away, with no reload.
+
+![The Ship Color row in the Game Editor](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-row-game.png)
+
+![Ships recolored from the Game Editor](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ships-recolored-game-editor.png)
+
 ### Good to know
 
-- **Glows mostly stay vanilla.** Windows, lights and engine glows keep their original colors, apart from Quameno's domes and Zenox's light strips.
-- **Quameno domes change color.** Each Quameno color recolors the glass domes as well as the hull. Small orange running lights stay vanilla.
-- **Small glass parts:** Atuuk and Ackdarian have small glass or shield parts that stay vanilla.
-- **Zenox colors change the whole ship:** the hull and its camo stripes, the panels and the glowing light strips.
-- **Some colors are subtle by nature.** Ackdarian Gold, Jade and Oxblood change thin trim, and Mortalen Navy changes small marks.
-- **Colored ships use 2K textures.** That keeps the download to 1.9 GB. Default ships keep the game's own textures, so a few large ships are very slightly sharper in Default at the closest zoom.
+- **Ships being built** keep the original colors on empire color and take the color when they're finished. Named colors show while they're being built.
+- **Some menu pictures stay original:** Teekan and Ackdarian ship pictures keep their original look on empire color.
+- **Glows mostly stay vanilla.** Windows, lights and engine glows keep their original colors. Named colors also recolor Quameno's domes and Zenox's light strips; small glass or shield parts on Atuuk and Ackdarian ships stay vanilla.
+- **Some named colors are subtle by nature.** Ackdarian Gold, Jade and Oxblood change thin trim, and Mortalen Navy changes small marks.
+- **Named colors use 2K textures.** That keeps the download near 2 GB. Original and empire-color ships keep the game's own textures, so a few large ships are very slightly sharper in those at the closest zoom.
+- **Big battles:** colored ships cost the same to draw as uncolored ones.
 
 ## Settings
 
@@ -91,13 +113,13 @@ Open the **DW2 Mod Launcher**, select **Refreshed Shipset Colors**, and open its
 
 | Setting | Options | Default | What it does |
 |---|---|---|---|
-| AI empires use ship colors | On / Off | On | In a new game, AI empires of a race with color variants pick one at random. Off: AI empires keep the Default look. Games already started keep their colors. |
+| AI empires pick named ship colors | On / Off | Off | Off: every empire's ships show its own empire color. On: in a new game, AI empires of a race with named colors pick one at random (or keep their empire color). Games already started keep their colors. |
 
 ## Compatibility
 
 **Refreshed mods**
 
-- [Refreshed Flags v2](Refreshed-Flags-v2): works alongside and is the natural partner. It now has the Empire Color button, next to the flag, and Ship Color follows it. Without Flags v2, the empire color follows the flag, as in the base game.
+- [Refreshed Flags v2](Refreshed-Flags-v2): the natural partner. It has the Empire Color button, next to the flag, and ships follow the color you pick there. Without Flags v2, the empire color follows the flag, as in the base game.
 
 **Other mods**
 
@@ -106,14 +128,17 @@ Open the **DW2 Mod Launcher**, select **Refreshed Shipset Colors**, and open its
 
 **Saves**
 
-- Colors are saved next to your save file, as `<save name>.shipcolors.json`. If you copy a save to someone else, copy this file too. Without it the save loads fine, with Default colors.
+- **Saves from 1.x:** empires that had no named color now follow their empire color, so their ships change look when you load the save. To keep the old look, pick **Original** for that empire in the Game Editor. Empires with a named color keep it.
+- With [Positronic Matrix](https://steamcommunity.com/sharedfiles/filedetails/?id=3833406787) installed (optional), colors are kept inside the saved game, so they travel with a save you copy, share or rename.
+- Without it, colors are saved next to your save file, as `<save name>.shipcolors.json`. If you copy a save to someone else, copy this file too. Without it the save loads fine, with every empire on its empire color.
 
 ## Troubleshooting
 
-- **A save shows Default colors after copying or moving it.** Copy the matching `.shipcolors.json` file into the same folder as the save.
-- **AI empires all fly Default.** AI colors are picked only when a new game starts, and only if "AI empires use ship colors" is on. Games already started keep their colors; use the Game Editor to change them.
-- **No Empire Color button on the new game page.** It moved to [Refreshed Flags v2](Refreshed-Flags-v2).
-- **A race or ship has no colors.** Only the races in the table above have colors, and ships from other mods keep their own look.
+- **My 1.x save's ships changed color.** Empires with no named color now follow their empire color. Pick Original for them in the Game Editor to get the old look back.
+- **A save lost its named colors after copying or moving it.** Without Positronic Matrix, copy the matching `.shipcolors.json` file into the same folder as the save.
+- **An empire's ships are nearly black or gray.** Very dark and gray empire colors use the empire's secondary color; if that's dark too, pick a brighter empire color or a named color.
+- **No Empire Color button on the new game page.** It's in [Refreshed Flags v2](Refreshed-Flags-v2).
+- **A race or ship has no colors.** Only the game's own shipsets have colors, a few ships have no painted parts (see the table above), and ships from other mods keep their own look.
 - **Lights or glass didn't change color.** That's expected for most glows and small glass parts (see "Good to know").
 
 For general steps, see [Troubleshooting](Troubleshooting).

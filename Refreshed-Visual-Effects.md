@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.25](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.25)
+- **Current version:** [1.0.26](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.26)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -172,6 +172,9 @@ Refreshed Visual Effects has no player settings. Enable it in the DW2 Mod Launch
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.26 (2026-11-28)**
+- Fixed: pulsing lasers and other effects kept moving while the game was paused. Beams, bolts, hull burns, warp flashes, death explosions and planetary shield effects now hold still on a pause and pick up where they left off.
 
 **1.0.25 (2026-11-25)**
 - Crippled ships and stations now leak. Below half hull, one or two breaches vent pale jets of atmosphere that spread into fading gas. In the last few percent, two or three breaches catch fire: short pillars of slowly rolling flame, white-hot at the hull. The fire dies down after a battle, and the venting continues until the hull is repaired. Stations get more breaches, not bigger ones.

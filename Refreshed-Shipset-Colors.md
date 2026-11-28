@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.3.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v1.3.1)
+- **Current version:** [2.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v2.0.0)
 - **Steam Workshop:** [Refreshed Shipset Colors](https://steamcommunity.com/sharedfiles/filedetails/?id=3833408745)
 - **What it touches:** ship looks only. It doesn't change any game data. The art lives in its own bundle and everything else is done in code.
 - **Existing saves:** safe to add to a running game and safe to remove (ships go back to the original look). Saves from 1.x: see [Compatibility](#compatibility).
@@ -142,6 +142,15 @@ Open the **DW2 Mod Launcher**, select **Refreshed Shipset Colors**, and open its
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**2.0.0 (2026-11-28)**
+- New default: every empire's ships show its empire color on the parts its race paints, AI empires included. Change an empire's color in the Game Editor and its ships follow at once; ship pictures in menus follow too.
+- The Ship Color list starts with Empire Color and Original (the game's own look), then the named colors, which work as before.
+- "AI empires pick named ship colors" is now off by default, so AI empires show their own empire color.
+- All 14 shipsets: see the table under "Ships follow their empire's color" for what changes on each race.
+- Faster battles with colored ships: colored ships now cost the same to draw as uncolored ones.
+- The Ship Color list shows its ships in rows of three and always stays inside the game window.
+- Saves from 1.x: empires with no named color now follow their empire color. Pick Original to keep the old look.
 
 **1.3.1 (2026-11-25)**
 - Mod page: a link to the full guide on this wiki is now at the top. Nothing in the game changes.

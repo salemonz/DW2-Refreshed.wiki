@@ -39,17 +39,9 @@ Every empire's ships show its empire color: yours match your flag and borders, a
 | Wekkarus | The slate-blue hull. |
 | Zenox | The teal and cyan hull panels. |
 
-![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships.jpg)
+![Every shipset in its own empire's color](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/empire-colors-every-race.jpg)
 
-![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships-2.jpg)
-
-![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships-3.jpg)
-
-![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships-4.jpg)
-
-![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships-5.jpg)
-
-![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships-6.jpg)
+![One Human cruiser in Original and four empire colors](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/empire-colors-one-ship.jpg)
 
 ### Or pick a named color
 
@@ -72,17 +64,25 @@ Every shipset also has four hand-made colors, 56 in all. These are full recolors
 | Wekkarus | Bone, Clay, Graphite, Olive |
 | Zenox | Acid, Crimson, Magenta, Orange |
 
+![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships.jpg)
+
+![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships-2.jpg)
+
+![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships-3.jpg)
+
+![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships-4.jpg)
+
+![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships-5.jpg)
+
+![Recolored ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/recolored-ships-6.jpg)
+
 ### Ship Color at new game setup
 
 The Your Empire and Government page and the Refugee Fleet page get a **Ship Color** button in the flag's row. It opens a flyout with a labeled sample ship for each choice, in rows of three that always stay inside the game window: **Empire Color** (the default), **Original**, then the race's named colors.
 
 **Looking for the Empire Color button?** It's in [Refreshed Flags v2](Refreshed-Flags-v2), next to the flag. Ship Color follows the color you pick there, and the Empire Color sample in the flyout shows it.
 
-![The Ship Color button on the new game page](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-button-new.jpg)
-
-![The Ship Color flyout](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-flyout.png)
-
-![The Ship Color flyout](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-flyout-2.png)
+![The Ship Color flyout on the new game page, in two rows](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-flyout-new-game.jpg)
 
 ### AI empires
 
@@ -92,9 +92,7 @@ AI empires fly their own empire colors. To have them pick named colors instead, 
 
 The Game Editor's empire page gets a **Ship Color** row with the same choices. Pick one and that empire's ships change right away, with no reload.
 
-![The Ship Color row in the Game Editor](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-row-game.png)
-
-![Ships recolored from the Game Editor](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ships-recolored-game-editor.png)
+![The Ship Color row and flyout in the Game Editor](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-flyout-editor.jpg)
 
 ### Good to know
 

@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.10](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.10)
+- **Current version:** [1.0.11](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.11)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -252,7 +252,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.11 (not yet released)**
+**1.0.11 (2026-11-29)**
 - Territory around nebulae stays in one piece. The game's map cut a hole in an empire's territory at every nebula, even one surrounded by its own colonies (only the drawing: nebulae never reduced what an empire owns). Now a nebula within an empire's reach no longer cuts it, while nebulae out in open space still bound territory. New setting "Territory continues through nebulae" (on) in Galaxy map look.
 
 **1.0.10 (2026-11-26)**

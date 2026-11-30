@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.0.1)
+- **Current version:** [1.0.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.0.2)
 - **Steam Workshop:** [Refreshed Ship Textures: Human](https://steamcommunity.com/sharedfiles/filedetails/?id=3848728443)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -80,6 +80,9 @@ Ambient occlusion is baked from each model: recesses, joints and the gaps betwee
 - Mods that replace Human ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history
+
+**1.0.2 (2026-11-30)**
+- Workshop page: more before-and-after pictures. No changes to the textures.
 
 **1.0.1 (2026-11-30)**
 - Upload fix: the Workshop preview image is set. No changes to the textures.

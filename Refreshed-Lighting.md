@@ -137,7 +137,7 @@ No frame-rate cost measured. With 120 ships on screen it ran faster than with th
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** pairs well. Shields, beams and engines read clearly against the darker scene.
 - **[Refreshed Planets and Stars](Refreshed-Planets-and-Stars):** pairs well. Planets and Stars looks right on the game's own lighting and best with this mod; its skies were tuned under this mod's tone map.
 - **[Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays):** works together. Galaxy and Overlays draws the galaxy map's art; this mod sets the map's tone map.
-- **DW2-XL:** works with it, including its added star types. Refreshed Lighting loads after DW2-XL so XL's star entries don't undo the red dwarf light fix. The launcher handles this order for you.
+- **DW2-XL:** optional, not required. Works with it, including its added star types. Refreshed Lighting loads after DW2-XL so XL's star entries don't undo the red dwarf light fix. The launcher handles this order for you.
 - **Conflicts:** a mod that also changes the scene lights or the tone map will conflict. ReShade and similar tools add their own grading on top; turn them off first if something looks wrong.
 
 ## Troubleshooting

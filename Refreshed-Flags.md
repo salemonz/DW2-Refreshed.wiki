@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Flags-v1.0.5)
+- **Current version:** [1.0.6](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Flags-v1.0.6)
 - **Steam Workshop:** [Refreshed Flags v2](https://steamcommunity.com/sharedfiles/filedetails/?id=3829956114)
 - **What it touches:** flag art and the flag picker. It changes no game data: the flags live in their own folder, and the picker and editor changes are made in code.
 - **Existing saves:** safe to add to a running game. AI flags change only for empires created afterwards.
@@ -96,6 +96,9 @@ Open the DW2 Mod Launcher, select Refreshed Flags v2 in the mod list and open it
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.6** (2026-11-30)
+- Signed release: DW2 Mod Launcher can now confirm this update comes from the mod's author. Nothing in the game changes.
 
 **1.0.5** (2026-11-25)
 - Mod page: a link to the full guide on this wiki is now at the top. Nothing in the game changes.

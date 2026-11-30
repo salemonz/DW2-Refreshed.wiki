@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.8.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.8.3)
+- **Current version:** [1.8.4](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.8.4)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -212,6 +212,9 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.8.4 (2026-11-30)**
+- Signed release: DW2 Mod Launcher can now confirm this update comes from the mod's author. Nothing in the game changes.
 
 **1.8.3 (2026-11-28)**
 - The launcher's picture for the main menu setting shows one of the new menu worlds.

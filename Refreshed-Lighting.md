@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.3.4](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Lighting-v1.3.4)
+- **Current version:** [1.3.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Lighting-v1.3.5)
 - **Steam Workshop:** [Refreshed Lighting](https://steamcommunity.com/sharedfiles/filedetails/?id=3836570075)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -151,6 +151,9 @@ No frame-rate cost measured. With 120 ships on screen it ran faster than with th
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.3.5 (2026-11-30)**
+- Mod page: DW2-XL is now listed as optional. Refreshed Lighting never needed it; it only loads after XL when both are on. Nothing in the game changes.
 
 **1.3.4 (2026-11-30)**
 - Signed release: DW2 Mod Launcher can now confirm this update comes from the mod's author. Nothing in the game changes.

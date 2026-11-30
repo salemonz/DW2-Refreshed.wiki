@@ -11,6 +11,7 @@
 - [Lighting](Refreshed-Lighting)
 - [Visual Effects](Refreshed-Visual-Effects)
 - [Shipset Colors](Refreshed-Shipset-Colors)
+- [Ship Textures: Human](Refreshed-Ship-Textures-Human)
 
 **Galaxy and planets**
 - [Galaxy and Overlays](Refreshed-Galaxy-and-Overlays)

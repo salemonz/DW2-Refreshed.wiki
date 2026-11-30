@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.26](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.26)
+- **Current version:** [1.0.27](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.27)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -68,7 +68,19 @@ Every comparison below is the same scene with the mod off (left) and on (right).
 
 ![Strike craft with engine trails](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/strike-craft-engine-trails.gif)
 
-**Running lights** (EVE Online inspired). Soft strobes in place of solid dots, with flashing patterns by race. They fade away at distance.
+**Running lights** (EVE Online inspired). Soft glows in place of solid dots, each race with its own lighting language. They fade away at distance.
+
+- **Human ships carry navigation lights, as at sea.** Green to starboard and red to port, white on the tower and at the stern, all steady, while the yellow hull markers strobe. Like a real ship's, the sidelights show only from ahead and their own side, the stern light only from behind, and the tower lights only from ahead and the sides. Refuelers carry a red light for their dangerous cargo, and red warning lights on station spires blink slowly, once every four seconds.
+- **Every race has its own rhythm:**
+  - **Shakturi:** one heartbeat for the whole race. Every Shakturi ship and station in view swells twice and rests, all together.
+  - **Ikkuro:** a sonar ping, a ring of light spreading out from the middle of the ship every few seconds.
+  - **Quameno:** a slow wave of light drifting from bow to stern.
+  - **Zenox:** one light at a time stepping down the hull, then a pause.
+  - **Boskara:** running dark, with only the odd slow glow, like eyes in the dark.
+  - **Teekan:** uneven timing, with a light or two that sputters like bad wiring.
+  - **Dhayut:** a cluster of eye lights at the bow that opens every few seconds.
+  - Other races keep simple strobe patterns for now: steady pulses, pairs stepping along the hull, or chases.
+- **True colors.** Many ships in the base game show the empire color on lights meant to have their race's own, or have an empire-colored copy drawn over them that washes them out. Each light now shows the color its ship design gives it.
 
 ![Running lights strobing on a ship](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/running-lights-strobing-ship.gif)
 
@@ -172,6 +184,12 @@ Refreshed Visual Effects has no player settings. Enable it in the DW2 Mod Launch
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.27 (2026-11-30)**
+- Human ships now show steady navigation lights: green to starboard, red to port, white on the tower and at the stern, while the yellow markers keep their strobe. Like a real ship's, the sidelights show only from ahead and their own side, the stern light only from behind, and the tower lights only from ahead and the sides. Red warning lights on station spires blink slowly, refuelers carry a red light, and freighters, explorers and refuelers that showed only the empire color get their proper colors.
+- Running lights by race: Shakturi ships share one slow heartbeat, Ikkuro lights ping outward like sonar, Quameno lights glow in a slow wave, Zenox lights step one at a time down the hull, Boskara ships run nearly dark, Teekan ships have a light or two that sputters, and Dhayut ships open a cluster of eye lights at the bow.
+- Fixed: on many ships of every race, running lights showed the empire color instead of the race's own, or had an empire-colored copy drawn on top that washed them out.
+- Fixed: beams fired by fast-moving ships (most visibly Shadows Rising escorts) could start in empty space beside the ship instead of at its turret, or come loose from it as they faded.
 
 **1.0.26 (2026-11-28)**
 - Fixed: pulsing lasers and other effects kept moving while the game was paused. Beams, bolts, hull burns, warp flashes, death explosions and planetary shield effects now hold still on a pause and pick up where they left off.

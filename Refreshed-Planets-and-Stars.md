@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.8.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.8.5)
+- **Current version:** [1.9.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.9.0)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -28,7 +28,7 @@ The base game (left) and Refreshed (right), same planet, same view:
 - **Lava worlds.** Dark rough terrain with broad regions of cooling lava, wisps of hotter lava, lava lakes and yellow-white hot spots. Ash plumes rise over the lava: at night they are dark, torn billows lit red from below, with the lava showing through the gaps.
 - **Clouds and weather.** Three cloud layers with a subtle drop shadow along one edge, and broad storms that build, spread anvils, mature and thin out. The weather pauses with the game. Ocean worlds see the most storms and deserts only the odd weak one. Clouds never repeat. Turn cover up or down, or off, in the settings.
 - **Thin atmospheres.** A bright rim on the day side, a soft line between day and night and a warm twilight band where sunlight crosses more air.
-- **City lights driven by population.** Pinpricks about a pixel wide at any zoom that build into glowing cities, with hubs, winding roads and towns along them, faint outskirts and dark regions left even on crowded worlds. Cities start in the climate their people prefer (cold-loving peoples in the cooler high latitudes, heat-loving ones near the equator) and spread out from there; hubs light first as a world fills up, and lights go out when it empties. Every people has its own lamp colors and way of building (hive mounds, planned grids, webs, coastal strips, scattered villages or a few great cities), and every planet its own layout. Lights keep off lakes and lava.
+- **City lights driven by population.** Pinpricks about a pixel wide at any zoom that build into glowing cities, with hubs, winding roads and towns along them, faint outskirts and dark regions left even on crowded worlds. Cities start in the climate their people prefer (cold-loving peoples in the cooler high latitudes, heat-loving ones near the equator) and spread out from there; hubs light first as a world fills up, and lights go out when it empties. Every people has its own lamp colors and way of building (hive mounds, planned grids, webs, coastal strips, scattered villages or a few great cities), and every planet its own layout. Every people living on a world lights its own cities at its own population, so mixed worlds show several kinds of cities side by side; water peoples live at their own depths (Wekkarus out on the deep sea floor, Ackdarians on the shelves and coasts, Quameno along coasts and rivers). Lights keep off lakes and lava.
 - **Auroras** around the poles on the night side, colored by each world's air, brighter around active stars. Brightness, size, height and how many worlds have them are all adjustable.
 - **Bombardment leaves scars.** Fires spread after each strike and die down within months; charred land stays until the planet is repaired.
 - **Gas giants and rings.** Many belts and zones with sheared edges, blue-green ice giants, brown dwarfs glowing through their clouds, and Saturn-, Jupiter- or Uranus-like rings shadowed by their planet.
@@ -144,6 +144,7 @@ Every on/off switch falls back to the game's own look when you turn it off.
 |---|---|---|---|
 | Realistic planet surfaces | On or off | On | Rocky worlds with mixed biomes, polar ice that varies by planet, ocean shallows and sun glint, rivers traced downhill, terrain relief, lava worlds, Io-like sulphur worlds, cratered airless worlds, and scars where planets were bombarded. |
 | City lights by population | On or off | On | Night-side city lights: pinpricks that build into glowing cities, starting in the climate the people prefer and growing outward as population rises, shrinking when it falls. Each people has its own lamp colors and way of building, and every planet its own layout, following coasts and rivers and keeping off lakes, mountains, ice, deserts and lava. Needs realistic planet surfaces. |
+| Mixed populations | On or off | On | Every people living on a world lights its own cities, at its own population and in its own colors, way of building and preferred climate: a minority of a few million shows a few lights, a large one its own cities beside the majority's. Water peoples live at their own depths: Wekkarus out on the deep sea floor, Ackdarians on the shelves and coasts, Quameno along coasts and rivers. Off: the owning empire's people lights the whole world. Needs city lights by population. |
 | Realistic planet atmospheres | On or off | On | A thin atmosphere that fades out like real air: a bright rim on the day side, a warm twilight band and nothing on the night side. |
 | Auroras | On or off | On | Glowing aurora curtains around the poles on the night side, colored by each world's air and brighter around active stars. Needs realistic atmospheres. |
 | Aurora reach | Polar, Normal, Wide | Normal | How far the aurora ovals reach from the poles. Normal is about 70 degrees latitude; Wide reaches well toward the equator. Needs auroras. |
@@ -212,6 +213,12 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.9.0 (2026-12-01)**
+- City lights: every people living on a world now lights its own cities, at its own population and in its own colors, way of building and preferred climate (before, the owning empire's people lit the whole world). Mixed worlds show several kinds of cities side by side, and a minority of a few million shows only a few lights, as a colony that size would. New setting "Mixed populations", on by default.
+- With mixed populations on, the largest people on a world sets its main look, not the owning empire's people, so the lights of many worlds change.
+- Water peoples live at their own depths: Wekkarus settle the deep sea floor and the shallow shelves with only harbor towns ashore, Ackdarians keep to the shelves and coasts, and Quameno to coasts, rivers and lakes. Under water each people's lights keep its own colors.
+- Wekkarus lights are deep cobalt (they were teal, too close to the Quameno's aqua).
 
 **1.8.5 (2026-12-01)**
 - City lights: each people's population centers now start in the climate it prefers (cold-loving peoples such as the Zenox toward the cooler high latitudes, heat-loving peoples toward the equator, others in mild lands) and spread out from there. Every settled planet's lights move once.

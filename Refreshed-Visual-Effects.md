@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.27](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.27)
+- **Current version:** [1.0.28](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.28)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -185,6 +185,10 @@ Refreshed Visual Effects has no player settings. Enable it in the DW2 Mod Launch
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.28 (2026-12-01)**
+- Zenox engine plumes are triangles that start from the exhaust ports painted by Refreshed Ship Textures: Zenox, sized to each port's glowing core.
+- Zenox running lights follow their own calm theme: steady lights with a slow ripple, wingtip lights, breathing warning lights, station side markers and work lights, and docking lanes with a gliding pulse.
 
 **1.0.27 (2026-11-30)**
 - Human ships now show steady navigation lights: green to starboard, red to port, white on the tower and at the stern, while the yellow markers keep their strobe. Like a real ship's, the sidelights show only from ahead and their own side, the stern light only from behind, and the tower lights only from ahead and the sides. Red warning lights on station spires blink slowly, refuelers carry a red light, and freighters, explorers and refuelers that showed only the empire color get their proper colors.

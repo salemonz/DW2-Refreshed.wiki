@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.8.4](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.8.4)
+- **Current version:** [1.8.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.8.5)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -28,7 +28,7 @@ The base game (left) and Refreshed (right), same planet, same view:
 - **Lava worlds.** Dark rough terrain with broad regions of cooling lava, wisps of hotter lava, lava lakes and yellow-white hot spots. Ash plumes rise over the lava: at night they are dark, torn billows lit red from below, with the lava showing through the gaps.
 - **Clouds and weather.** Three cloud layers with a subtle drop shadow along one edge, and broad storms that build, spread anvils, mature and thin out. The weather pauses with the game. Ocean worlds see the most storms and deserts only the odd weak one. Clouds never repeat. Turn cover up or down, or off, in the settings.
 - **Thin atmospheres.** A bright rim on the day side, a soft line between day and night and a warm twilight band where sunlight crosses more air.
-- **City lights driven by population.** Pinpricks about a pixel wide at any zoom that build into glowing cities, with hubs, winding roads and towns along them, faint outskirts and dark regions left even on crowded worlds. Hubs light first as a world fills up, and lights go out when it empties. Every people has its own lamp colors and way of building (hive mounds, planned grids, webs, coastal strips, scattered villages or a few great cities), and every planet its own layout. Lights keep off lakes and lava.
+- **City lights driven by population.** Pinpricks about a pixel wide at any zoom that build into glowing cities, with hubs, winding roads and towns along them, faint outskirts and dark regions left even on crowded worlds. Cities start in the climate their people prefer (cold-loving peoples in the cooler high latitudes, heat-loving ones near the equator) and spread out from there; hubs light first as a world fills up, and lights go out when it empties. Every people has its own lamp colors and way of building (hive mounds, planned grids, webs, coastal strips, scattered villages or a few great cities), and every planet its own layout. Lights keep off lakes and lava.
 - **Auroras** around the poles on the night side, colored by each world's air, brighter around active stars. Brightness, size, height and how many worlds have them are all adjustable.
 - **Bombardment leaves scars.** Fires spread after each strike and die down within months; charred land stays until the planet is repaired.
 - **Gas giants and rings.** Many belts and zones with sheared edges, blue-green ice giants, brown dwarfs glowing through their clouds, and Saturn-, Jupiter- or Uranus-like rings shadowed by their planet.
@@ -143,7 +143,7 @@ Every on/off switch falls back to the game's own look when you turn it off.
 | Setting | Options | Default | What it does |
 |---|---|---|---|
 | Realistic planet surfaces | On or off | On | Rocky worlds with mixed biomes, polar ice that varies by planet, ocean shallows and sun glint, rivers traced downhill, terrain relief, lava worlds, Io-like sulphur worlds, cratered airless worlds, and scars where planets were bombarded. |
-| City lights by population | On or off | On | Night-side city lights: pinpricks that build into glowing cities, growing from a capital region as population rises and shrinking when it falls. Each people has its own lamp colors and way of building, and every planet its own layout, following coasts and rivers and keeping off lakes, mountains, ice, deserts and lava. Needs realistic planet surfaces. |
+| City lights by population | On or off | On | Night-side city lights: pinpricks that build into glowing cities, starting in the climate the people prefer and growing outward as population rises, shrinking when it falls. Each people has its own lamp colors and way of building, and every planet its own layout, following coasts and rivers and keeping off lakes, mountains, ice, deserts and lava. Needs realistic planet surfaces. |
 | Realistic planet atmospheres | On or off | On | A thin atmosphere that fades out like real air: a bright rim on the day side, a warm twilight band and nothing on the night side. |
 | Auroras | On or off | On | Glowing aurora curtains around the poles on the night side, colored by each world's air and brighter around active stars. Needs realistic atmospheres. |
 | Aurora reach | Polar, Normal, Wide | Normal | How far the aurora ovals reach from the poles. Normal is about 70 degrees latitude; Wide reaches well toward the equator. Needs auroras. |
@@ -212,6 +212,9 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.8.5 (2026-12-01)**
+- City lights: each people's population centers now start in the climate it prefers (cold-loving peoples such as the Zenox toward the cooler high latitudes, heat-loving peoples toward the equator, others in mild lands) and spread out from there. Every settled planet's lights move once.
 
 **1.8.4 (2026-11-30)**
 - Signed release: DW2 Mod Launcher can now confirm this update comes from the mod's author. Nothing in the game changes.

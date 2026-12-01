@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.0)
+- **Current version:** [1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.1)
 - **Steam Workshop:** [Refreshed Ship Textures: Zenox](https://steamcommunity.com/sharedfiles/filedetails/?id=3849264431)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -59,6 +59,7 @@ The Zenox light their ships from within, not with lamps on the hull:
 - **Crystal** glows faintly along its facets.
 - **Docks** get cool white work light instead of saturated cyan; the mining station works under amber.
 - **Engines** keep their glow.
+- **Navigation lights** (with [Refreshed Visual Effects](Refreshed-Visual-Effects)): wingtip sidelights and station side markers sit on small painted fittings at the hull's widest points.
 
 ![Ships and a station from the shadow side, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-zenox/shadow-side.jpg)
 
@@ -72,6 +73,9 @@ The Zenox light their ships from within, not with lamps on the hull:
 - **Known:** the long-haul freighter's three engine-root blocks render plain white. That's a flaw in the base game's model (no material on those parts), not this mod.
 
 ## Version history
+
+**1.0.1 (2026-12-01)**
+- Small light fittings painted where Refreshed Visual Effects draws lights with nothing else to sit on: the wingtip sidelights of the cruiser, destroyer, frigate, escort and passenger liner, and the side markers of all five stations.
 
 **1.0.0 (2026-12-01)**
 - First release: every Zenox ship and station retextured.

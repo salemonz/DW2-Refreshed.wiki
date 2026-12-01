@@ -56,6 +56,7 @@ Every comparison below is the same scene with the mod off (left) and on (right).
 **Engine plumes** (EVE Online inspired). Short, see-through layers of streaked exhaust, white-hot at the nozzle with each engine family's color, instead of long pale ribbons.
 
 - **Shaped to each engine.** A plume takes the shape of its own nozzle on every race's ships and starts inside the engine, so it doesn't poke through the housing.
+- **Zenox ports.** Every Zenox plume is a triangle that starts from the glowing core of its exhaust port, matching the ports painted by [Refreshed Ship Textures: Zenox](Refreshed-Ship-Textures-Zenox).
 - **Thrust in stages.** An idling engine glows; the plume lights up in stages as the ship gets under way, grows a tail at full thrust, and cools down for a few seconds after it stops.
 
 ![Engine plumes at full thrust, then cooling down](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/engine-plumes-layered.gif)
@@ -75,7 +76,7 @@ Every comparison below is the same scene with the mod off (left) and on (right).
   - **Shakturi:** one heartbeat for the whole race. Every Shakturi ship and station in view swells twice and rests, all together.
   - **Ikkuro:** a sonar ping, a ring of light spreading out from the middle of the ship every few seconds.
   - **Quameno:** a slow wave of light drifting from bow to stern.
-  - **Zenox:** one light at a time stepping down the hull, then a pause.
+  - **Zenox:** calm light from within, never flashing. Steady pale aqua-white lights with a faint, slow ripple from bow to stern; rose and pale green wingtip lights on the outer engine spikes or side fins; rose warning lights on fin and spire tips that slowly breathe in and out. Stations add steady side markers and cool white work lights by their docking bays (amber on mining stations), and their docking lanes are pale aqua with a cool white pulse gliding along them. Made to match [Refreshed Ship Textures: Zenox](Refreshed-Ship-Textures-Zenox), whose painted light fittings these lights sit on.
   - **Boskara:** running dark, with only the odd slow glow, like eyes in the dark.
   - **Teekan:** uneven timing, with a light or two that sputters like bad wiring.
   - **Dhayut:** a cluster of eye lights at the bow that opens every few seconds.

@@ -2,8 +2,8 @@
 
 ## At a glance
 
-- **Current version:** 1.0.0
-- **Steam Workshop:** Refreshed Ship Textures: Zenox
+- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.0)
+- **Steam Workshop:** [Refreshed Ship Textures: Zenox](https://steamcommunity.com/sharedfiles/filedetails/?id=3849264431)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
 - **Where you see it:** every Zenox ship, fighter, drone and station, in the system view and up close.
@@ -73,5 +73,5 @@ The Zenox light their ships from within, not with lamps on the hull:
 
 ## Version history
 
-**1.0.0**
+**1.0.0 (2026-12-01)**
 - First release: every Zenox ship and station retextured.

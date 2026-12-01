@@ -12,6 +12,7 @@
 - [Visual Effects](Refreshed-Visual-Effects)
 - [Shipset Colors](Refreshed-Shipset-Colors)
 - [Ship Textures: Human](Refreshed-Ship-Textures-Human)
+- [Ship Textures: Zenox](Refreshed-Ship-Textures-Zenox)
 
 **Galaxy and planets**
 - [Galaxy and Overlays](Refreshed-Galaxy-and-Overlays)

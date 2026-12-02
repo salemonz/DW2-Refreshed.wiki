@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.28](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.28)
+- **Current version:** [1.0.29](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.29)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -79,7 +79,7 @@ Every comparison below is the same scene with the mod off (left) and on (right).
   - **Zenox:** calm light from within, never flashing. Steady pale aqua-white lights with a faint, slow ripple from bow to stern; rose and pale green wingtip lights on the outer engine spikes or side fins; rose warning lights on fin and spire tips that slowly breathe in and out. Stations add steady side markers and cool white work lights by their docking bays (amber on mining stations), and their docking lanes are pale aqua with a cool white pulse gliding along them. Made to match [Refreshed Ship Textures: Zenox](Refreshed-Ship-Textures-Zenox), whose painted light fittings these lights sit on.
   - **Boskara:** running dark, with only the odd slow glow, like eyes in the dark.
   - **Teekan:** uneven timing, with a light or two that sputters like bad wiring.
-  - **Dhayut:** a cluster of eye lights at the bow that opens every few seconds.
+  - **Dhayut:** amber lights placed where they read from above: on the tips of each ship's arms, prongs and legs, along the top of its spine, and at the stern. On warships the tip lights flash in two alternating sets, like a spider walking; civilian ships flash theirs together on a steady beat so they can be seen. The spine lights flicker nervously now and then, and the widest tips slowly breathe red. Stations glow dim with a slow brightening that travels across them, with red warning lights on their highest and outermost points. Docking lanes are dim red-amber: an arriving ship is reeled in by amber pulses that speed up as it closes in, a departing ship gets a slow sweep outward, and a red pair blinks at the mouth of a bay in use. Made to match [Refreshed Ship Textures: Dhayut](Refreshed-Ship-Textures-Dhayut).
   - Other races keep simple strobe patterns for now: steady pulses, pairs stepping along the hull, or chases.
 - **True colors.** Many ships in the base game show the empire color on lights meant to have their race's own, or have an empire-colored copy drawn over them that washes them out. Each light now shows the color its ship design gives it.
 
@@ -185,6 +185,9 @@ Refreshed Visual Effects has no player settings. Enable it in the DW2 Mod Launch
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.29 (2026-12-02)**
+- Dhayut running lights follow their own theme in amber-orange: lights on the tips of each ship's arms, prongs and legs that flash like a spider walking on warships and on a steady beat on civilian ships, a nervously flickering spine row, red breathing tips, a stern marker, a slow traveling glow on stations, and red-amber docking lanes that reel arriving ships in.
 
 **1.0.28 (2026-12-01)**
 - Zenox engine plumes are triangles that start from the exhaust ports painted by Refreshed Ship Textures: Zenox, sized to each port's glowing core.

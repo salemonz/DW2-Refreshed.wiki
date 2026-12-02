@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.12](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.12)
+- **Current version:** [1.0.13](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.13)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -88,6 +88,8 @@ Areas are drawn where they meet the map.
 
 ![Fuel range of a selected fleet](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/fuel.jpg)
 
+![Colony range: a 300M limit around your colonies, targets in range and out of it](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/colony-range.jpg)
+
 #### Lines that show where things go
 
 The game's wide travel, attack and flow arrows become **comet lines**: a thin line that brightens toward where it leads, with pulses running along it and a small head that always faces you, one per arrival. Lines start outside the ship and stop short of the target, so they never cover either. The colors keep the game's meanings. In battles the lines are faint and pass under the ships.
@@ -120,6 +122,8 @@ The game's wide travel, attack and flow arrows become **comet lines**: a thin li
 ![Ship symbols: one shape per role](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/symbols.png)
 
 ![Reading a system badge, alerts, glyphs and map marks](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/badges.png)
+
+![Fuel stores on badges: stocked, low, empty](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/fuel-stores.jpg)
 
 ![Hover panels: system badge, ship, fleet, planet, station](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/panels.jpg)
 
@@ -199,7 +203,7 @@ The first switch turns the whole group off and brings back every one of the game
 | Hover panels | On / Off | On | This mod's panel when you hover a ship, fleet, planet, star, space creature or debris, in the owner's colors with role symbols, status and the owner's flag. Off: the game's hover pop-ups.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/panels-hover.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/panels-hover.jpg" width="320" alt="Hover panels"></a> |
 | Planet panels | On / Off | On | Quiet planet panels in the system and location views: colonies show population, mood, bases and troops at rest, other planets just a faint name; everything, including resources, on hover.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/panels-planets.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/panels-planets.jpg" width="320" alt="Planet panels"></a> |
 | Alert icons | On / Off | On | Small alert discs (danger, enemy fleet, invasion or siege, boarding, plague, disaster) on system badges and planet panels, with a colored stripe on the panel's left edge. An alerted badge shows at full strength.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/panels-alerts.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/panels-alerts.jpg" width="320" alt="Alert icons"></a> |
-| Your fuel stores | On / Off | On | How much fuel (Caslon) your colonies, spaceports and stations hold. On galaxy badges the fuel drop turns amber below 2,000 and hollow red when a refueling point of yours has none; hovering a badge shows the amount and where it is; planet panels in the system view show it beside the planet. Your own stores only. |
+| Your fuel stores | On / Off | On | How much fuel (Caslon) your colonies, spaceports and stations hold. On galaxy badges the fuel drop turns amber below 2,000 and hollow red when a refueling point of yours has none; hovering a badge shows the amount and where it is; planet panels in the system view show it beside the planet. Your own stores only.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/fuel-stores.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/fuel-stores.jpg" width="320" alt="Your fuel stores"></a> |
 | Badge opacity | Subtle, Normal, Strong | Normal | How strongly badges and planet names show at rest. Normal: your systems 80%, other empires' 55%, uncolonized names faint. Subtle is quieter, Strong closer to the game. Hovered, selected and alerted badges are always at full strength.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/badge-opacity-subtle.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/badge-opacity-subtle.jpg" width="200" alt="Badge opacity: Subtle"></a> <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/badge-opacity-normal.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/badge-opacity-normal.jpg" width="200" alt="Badge opacity: Normal"></a> <a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/badge-opacity-strong.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/badge-opacity-strong.jpg" width="200" alt="Badge opacity: Strong"></a><br>Subtle · Normal · Strong |
 
 ### Map overlays
@@ -256,7 +260,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.13 (not yet released)**
+**1.0.13 (2026-12-02)**
 - New: the colony range outline. While the Colonies panel is open or a colony ship is selected, the galaxy map shows how far your empire may found colonies and outposts: a lime outline around every colony and outpost (the game measures from the nearest one, in a straight line), labeled with the game's range limit. Your colonization targets are marked: a lime ring where one is in range, gray and struck through where none is. New setting "Colony range outline" (on) in Map overlays.
 - New: your fuel stores. Galaxy badges color the fuel drop by how much fuel (Caslon) your colonies, spaceports and stations hold there: amber when under 2,000, hollow red when a refueling point of yours has none. Hovering a badge (or the game's Detailed badge mode, for your systems) adds a fuel row with the amount and where it is (colonies, stations). In the system view, planet panels show the amount: after the troops on your colony, after the mining row where your station holds it. Your own stores only. New setting "Your fuel stores" (on) in Panels.
 

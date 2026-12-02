@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [2.0.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v2.0.2)
+- **Current version:** [2.1.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v2.1.0)
 - **Steam Workshop:** [Refreshed Shipset Colors](https://steamcommunity.com/sharedfiles/filedetails/?id=3833408745)
 - **What it touches:** ship looks only. It doesn't change any game data. The art lives in its own bundle and everything else is done in code.
 - **Existing saves:** safe to add to a running game and safe to remove (ships go back to the original look). Saves from 1.x: see [Compatibility](#compatibility).
@@ -146,6 +146,10 @@ Open the **DW2 Mod Launcher**, select **Refreshed Shipset Colors**, and open its
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**2.1.0 (2026-12-01)**
+- With a Refreshed Ship Textures pack installed for a race, that race offers only Empire Color and Original. The named colors are repaints of the game's original textures and would cover the new ones. An empire that already had a named color shows its empire color instead, and gets the named color back if the pack is removed.
+- Behind the scenes: ready for ship texture mods that give some ships (such as civilian ships) a look of their own. Empire colors, Original and named colors work on top of it.
 
 **2.0.2 (2026-11-30)**
 - Mod page: Positronic Matrix is no longer listed as a required item. It stays optional: with it, ship colors are kept inside the save. Nothing in the game changes.

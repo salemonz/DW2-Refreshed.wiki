@@ -47,6 +47,8 @@ Every empire's ships show its empire color: yours match your flag and borders, a
 
 Every shipset also has four hand-made colors, 56 in all. These are full recolors of the game's own ship textures: warships, civilian ships, stations and bases, turrets, engines and cargo pods. **Original** keeps the game's own look. Ships being built show a named color too.
 
+> **Using a Refreshed Ship Textures pack?** Named colors are repaints of the game's original textures, so they aren't offered for a race whose pack is installed. That race gets Empire Color and Original only. See [Compatibility](#compatibility).
+
 | Race | Named colors |
 |---|---|
 | Ackdarian | Gold, Jade, Obsidian, Oxblood |
@@ -118,6 +120,7 @@ Open the **DW2 Mod Launcher**, select **Refreshed Shipset Colors**, and open its
 **Refreshed mods**
 
 - [Refreshed Flags v2](Refreshed-Flags-v2): the natural partner. It has the Empire Color button, next to the flag, and ships follow the color you pick there. Without Flags v2, the empire color follows the flag, as in the base game.
+- **Refreshed Ship Textures packs** ([Human](Refreshed-Ship-Textures-Human), [Zenox](Refreshed-Ship-Textures-Zenox)): **named colors aren't available for a race whose pack is installed.** This mod's named colors are repaints of the game's original textures, so on top of a pack they would cover its new art with the old. For that race, Ship Color offers **Empire Color** and **Original** only, and both follow the pack's new textures. An empire that already had a named color shows its empire color while the pack is installed, and gets its named color back if the pack is removed. Races without a pack keep all their named colors.
 
 **Other mods**
 
@@ -137,6 +140,7 @@ Open the **DW2 Mod Launcher**, select **Refreshed Shipset Colors**, and open its
 - **An empire's ships are nearly black or gray.** Very dark and gray empire colors use the empire's secondary color; if that's dark too, pick a brighter empire color or a named color.
 - **No Empire Color button on the new game page.** It's in [Refreshed Flags v2](Refreshed-Flags-v2).
 - **A race or ship has no colors.** Only the game's own shipsets have colors, a few ships have no painted parts (see the table above), and ships from other mods keep their own look.
+- **A race's named colors are gone from the Ship Color list.** A Refreshed Ship Textures pack for that race is installed: named colors only fit the game's original textures (see [Compatibility](#compatibility)). Disable the pack to get them back.
 - **Lights or glass didn't change color.** That's expected for most glows and small glass parts (see "Good to know").
 
 For general steps, see [Troubleshooting](Troubleshooting).

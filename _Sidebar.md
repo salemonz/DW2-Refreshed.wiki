@@ -13,6 +13,7 @@
 - [Shipset Colors](Refreshed-Shipset-Colors)
 - [Ship Textures: Human](Refreshed-Ship-Textures-Human)
 - [Ship Textures: Zenox](Refreshed-Ship-Textures-Zenox)
+- [Ship Textures: Dhayut](Refreshed-Ship-Textures-Dhayut)
 
 **Galaxy and planets**
 - [Galaxy and Overlays](Refreshed-Galaxy-and-Overlays)

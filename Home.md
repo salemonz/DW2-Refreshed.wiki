@@ -17,6 +17,7 @@ The **Refreshed** mods give *Distant Worlds 2* a new look and clearer informatio
 | [Refreshed Shipset Colors](Refreshed-Shipset-Colors) | Ships wear their empire's color on every shipset, with 56 named colors as overrides. | [2.1.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v2.1.0) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3833408745) |
 | [Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human) | Every Human ship and station retextured: armored warships, working civilian liveries, and lights placed like a real ship's. | [1.0.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.0.3) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3848728443) |
 | [Refreshed Ship Textures: Zenox](Refreshed-Ship-Textures-Zenox) | Every Zenox ship and station retextured: ivory hulls, crystal panels, stained-glass windows, light from within. | [1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.1) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849264431) |
+| [Refreshed Ship Textures: Dhayut](Refreshed-Ship-Textures-Dhayut) | Every Dhayut ship and station retextured: desert camouflage over a dark frame, small orange lights. | [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Dhayut-v1.0.0) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849471427) |
 
 ### Galaxy, systems and planets
 

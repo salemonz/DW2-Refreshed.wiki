@@ -7,7 +7,7 @@
 - **What it touches:** ship looks only. It doesn't change any game data. The art lives in its own bundle and everything else is done in code.
 - **Existing saves:** safe to add to a running game and safe to remove (ships go back to the original look). Saves from 1.x: see [Compatibility](#compatibility).
 - **Requires:** the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases), and about 2 GB of disk space.
-- **Tested with:** Distant Worlds 2 version 1.3.8.4.
+- **Tested with:** Distant Worlds 2 version 1.3.8.8.
 
 ## What it does
 
@@ -96,6 +96,18 @@ The Game Editor's empire page gets a **Ship Color** row with the same choices. P
 
 ![The Ship Color row and flyout in the Game Editor](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-color-flyout-editor.jpg)
 
+### Empire emblems on hull crests (new in 2.2)
+
+Some [Refreshed Ship Textures](#compatibility) packs paint a crest on the hull: the white shield on the deck of Mortalen warships. With this mod, each empire's ships show **their own flag's emblem** there instead, cut out of the flag in its own colors with a dark outline so it reads on the armor.
+
+- **Follows the flag:** change an empire's flag and its ships show the new emblem a moment later.
+- **Empire Color and Original:** the emblem shows in both. Ships being built show the painted crest.
+- **Mortalen:** the destroyer, battleship, frigate, escort and troop transports carry it. The cruiser and carrier keep the painted shield: their crest is drawn once and mirrored on both sides of the ship, so an emblem would come out folded in half.
+- **Flags with no clear emblem** (a plain field) keep the painted crest.
+- **Off switch:** the setting **Empire emblems on hull crests** (see [Settings](#settings)).
+
+![The empire's flag, the painted crest, and the flag's emblem on a Mortalen destroyer](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/hull-emblem.jpg)
+
 ### Good to know
 
 - **Ships being built** keep the original colors on empire color and take the color when they're finished. Named colors show while they're being built.
@@ -114,13 +126,14 @@ Open the **DW2 Mod Launcher**, select **Refreshed Shipset Colors**, and open its
 | Setting | Options | Default | What it does |
 |---|---|---|---|
 | AI empires pick named ship colors | On / Off | Off | Off: every empire's ships show its own empire color. On: in a new game, AI empires of a race with named colors pick one at random (or keep their empire color). Games already started keep their colors. |
+| Empire emblems on hull crests | On / Off | On | On: where a Refreshed Ship Textures pack paints a crest on the hull (Mortalen warships), each empire's ships show its own flag emblem there. Off: the painted crest. |
 
 ## Compatibility
 
 **Refreshed mods**
 
 - [Refreshed Flags v2](Refreshed-Flags-v2): the natural partner. It has the Empire Color button, next to the flag, and ships follow the color you pick there. Without Flags v2, the empire color follows the flag, as in the base game.
-- **Refreshed Ship Textures packs** ([Human](Refreshed-Ship-Textures-Human), [Zenox](Refreshed-Ship-Textures-Zenox)): **named colors aren't available for a race whose pack is installed.** This mod's named colors are repaints of the game's original textures, so on top of a pack they would cover its new art with the old. For that race, Ship Color offers **Empire Color** and **Original** only, and both follow the pack's new textures. An empire that already had a named color shows its empire color while the pack is installed, and gets its named color back if the pack is removed. Races without a pack keep all their named colors.
+- **Refreshed Ship Textures packs** ([Human](Refreshed-Ship-Textures-Human), [Zenox](Refreshed-Ship-Textures-Zenox), [Dhayut](Refreshed-Ship-Textures-Dhayut), [Mortalen](Refreshed-Ship-Textures-Mortalen)): **named colors aren't available for a race whose pack is installed.** This mod's named colors are repaints of the game's original textures, so on top of a pack they would cover its new art with the old. For that race, Ship Color offers **Empire Color** and **Original** only, and both follow the pack's new textures. An empire that already had a named color shows its empire color while the pack is installed, and gets its named color back if the pack is removed. Races without a pack keep all their named colors. Where a pack paints a crest on the hull (Mortalen), this mod puts each empire's emblem on it (see [Empire emblems on hull crests](#empire-emblems-on-hull-crests-new-in-22)).
 
 **Other mods**
 
@@ -141,6 +154,7 @@ Open the **DW2 Mod Launcher**, select **Refreshed Shipset Colors**, and open its
 - **No Empire Color button on the new game page.** It's in [Refreshed Flags v2](Refreshed-Flags-v2).
 - **A race or ship has no colors.** Only the game's own shipsets have colors, a few ships have no painted parts (see the table above), and ships from other mods keep their own look.
 - **A race's named colors are gone from the Ship Color list.** A Refreshed Ship Textures pack for that race is installed: named colors only fit the game's original textures (see [Compatibility](#compatibility)). Disable the pack to get them back.
+- **A Mortalen ship shows the painted shield, not my emblem.** The cruiser and carrier always do (their crest is mirrored). On other ships: check the setting **Empire emblems on hull crests**, and that the flag has an emblem on a plain field; a flag that is all pattern has none to cut out.
 - **Lights or glass didn't change color.** That's expected for most glows and small glass parts (see "Good to know").
 
 For general steps, see [Troubleshooting](Troubleshooting).

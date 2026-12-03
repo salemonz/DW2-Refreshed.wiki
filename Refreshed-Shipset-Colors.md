@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [2.1.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v2.1.0)
+- **Current version:** [2.2.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v2.2.0)
 - **Steam Workshop:** [Refreshed Shipset Colors](https://steamcommunity.com/sharedfiles/filedetails/?id=3833408745)
 - **What it touches:** ship looks only. It doesn't change any game data. The art lives in its own bundle and everything else is done in code.
 - **Existing saves:** safe to add to a running game and safe to remove (ships go back to the original look). Saves from 1.x: see [Compatibility](#compatibility).
@@ -160,6 +160,9 @@ Open the **DW2 Mod Launcher**, select **Refreshed Shipset Colors**, and open its
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**2.2.0 (2026-12-03)**
+- New: empire emblems on hull crests. Where a Refreshed Ship Textures pack paints a crest on the hull (Mortalen warships: the white shield on the deck), each empire's ships show its own flag emblem there instead, and change with the flag. Shown on Empire Color and Original. The Mortalen cruiser and carrier keep the painted shield, because their crest is mirrored on both sides of the ship. New setting "Empire emblems on hull crests", on by default; off shows the painted crest.
 
 **2.1.0 (2026-12-01)**
 - With a Refreshed Ship Textures pack installed for a race, that race offers only Empire Color and Original. The named colors are repaints of the game's original textures and would cover the new ones. An empire that already had a named color shows its empire color instead, and gets the named color back if the pack is removed.

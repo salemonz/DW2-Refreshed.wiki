@@ -1,0 +1,79 @@
+**Every Mortalen ship and station retextured: dark armor, red heraldry, and banners of the tribes.**
+
+## At a glance
+
+- **Current version:** 1.0.0
+- **Steam Workshop:** Refreshed Ship Textures: Mortalen
+- **What it touches:** visual only. Nothing changes gameplay.
+- **Saves:** safe to add to or remove from a game in progress.
+- **Where you see it:** every Mortalen ship, fighter, drone and station, in the system view and up close.
+- **Requires:** nothing beyond the game. Tested with Distant Worlds 2 version 1.3.8.4. No Steam? Install it from the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases)'s Browse Mod Catalog.
+
+Yes, GenAI is used in my workflow.
+
+## What it does
+
+The base game's Mortalen ships are pale gray boxes in near-mirror chrome, with the same fine greeble everywhere; only the warships' red-and-white stripe blocks set them apart. This mod keeps the Mortalen hull designs and rebuilds their surfaces for a people of honor, loyalty and victory who look to their past: dark ceremonial armor, heraldry, and banners of their tribes.
+
+![A Mortalen gunship in the base game and with this mod](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-mortalen/compare.jpg)
+
+## Warships
+
+Gunship, frigate, destroyer, cruiser, battleship, carrier and the troop transports:
+
+- **Dark armor.** Plated charcoal armor instead of pale chrome, with copper bays, hatches, vents and small status lights to break up the big faces.
+- **Red heraldry.** The base game's red blocks become white-edged red stripes: they sweep along the hull from the stern and slant out toward the bow, two chevrons mark the bow, and a crest shield sits on the deck.
+- **A hall of banners.** Along the spine of every warship hangs a row of banners in crimson and iron, each carrying a tribe emblem lifted from the Mortalen flags. Every warship class has its own set of emblems. Troop transports carry soldiers, not honors, so they have no banners.
+- **A processional runner** with bronze chevrons and amber guide lights runs along the top of the spine.
+- **Lit like a monument.** Small lamps at the foot of the banners light each one from below, and lamps light the crest and the spine, so the honors still show on the shadow side.
+
+![Warships, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-mortalen/warships.jpg)
+
+## Civilian ships
+
+Civilian ships share the warships' dark armor but carry no war heraldry. Each role has its own guild: a color band across its big walls with bronze trim, and a bronze guild seal lit by a small lamp.
+
+- Freighters: tarnished brass
+- Refueler: verdigris, with the fuel spheres' facets inlaid in the guild color
+- Mining ship: smoked oxblood
+- Liner: gilt
+- Constructor: raw copper
+- Explorer: anodized indigo
+- Conqueror (colony ship): ash violet
+
+![Civilian ships, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-mortalen/civilians.jpg)
+
+## Stations
+
+- **Spaceports** (space port, star base, star citadel) become slate-gray fortresses, set apart from the charcoal fleet. The base game's black heraldic bars become red-and-white stripes, with its pale glyphs kept between them, and copper bays, vents and hatches break up the walls.
+- **The medium and large spaceports** have a showpiece on their central pyramid: a framed plate with a tribe emblem, uplit at night like a monument.
+- **The mining and research stations** wear guild bands (oxblood and indigo) on the same slate.
+
+![Stations, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-mortalen/stations.jpg)
+
+## Turrets, engines, fighters
+
+- **Turrets and launchers** (shared by every Mortalen ship) are mid-gray armor with a bronze rim instead of pale chrome.
+- **Shield generators** carry a crimson band.
+- **Fighters and drones** wear the warships' armor and red stripes.
+
+## Lights
+
+- **No blooming blocks.** Large lit panels are toned down so nothing blooms to white in sun.
+- **Display lighting:** the banners, crests and guild seals are lit by small lamps, so the ships read on their shadow side as well.
+- **Engines** keep their glow.
+
+![Ships from the shadow side, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-mortalen/shadow-side.jpg)
+
+## Compatibility
+
+- **[Refreshed Shipset Colors](Refreshed-Shipset-Colors):** the red stripes on warships and stations and the civilian guild colors take each empire's color; the white edges, the banners and the lights stay. The paint maps ship with this mod; Shipset Colors finds them on its own. Pick "Original" there to keep the red.
+- **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
+- **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines and weapon effects; no overlap.
+- **[Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human)**, **[Zenox](Refreshed-Ship-Textures-Zenox)** and **[Dhayut](Refreshed-Ship-Textures-Dhayut):** each race is its own mod; use any mix.
+- Mods that replace Mortalen ship textures or models conflict with this one: the one loaded last wins.
+
+## Version history
+
+**1.0.0**
+- First release: every Mortalen ship and station retextured.

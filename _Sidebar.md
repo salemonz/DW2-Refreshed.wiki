@@ -14,6 +14,7 @@
 - [Ship Textures: Human](Refreshed-Ship-Textures-Human)
 - [Ship Textures: Zenox](Refreshed-Ship-Textures-Zenox)
 - [Ship Textures: Dhayut](Refreshed-Ship-Textures-Dhayut)
+- [Ship Textures: Mortalen](Refreshed-Ship-Textures-Mortalen)
 
 **Galaxy and planets**
 - [Galaxy and Overlays](Refreshed-Galaxy-and-Overlays)

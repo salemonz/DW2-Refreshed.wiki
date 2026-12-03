@@ -55,7 +55,7 @@ All five stations (small, medium and large spaceport, mining station, research s
 - **[Refreshed Shipset Colors](Refreshed-Shipset-Colors):** the camouflage blotches take each empire's color; the tan, the dark frame and the lights stay. The paint maps ship with this mod; Shipset Colors finds them on its own. Pick "Original" there to keep the tan look.
 - **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines and weapon effects; no overlap.
-- **[Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human)** and **[Zenox](Refreshed-Ship-Textures-Zenox):** each race is its own mod; use any mix.
+- **[Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human)**, **[Zenox](Refreshed-Ship-Textures-Zenox)** and **[Mortalen](Refreshed-Ship-Textures-Mortalen):** each race is its own mod; use any mix.
 - Mods that replace Dhayut ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history

@@ -2,8 +2,8 @@
 
 ## At a glance
 
-- **Current version:** 1.0.0
-- **Steam Workshop:** Refreshed Ship Textures: Mortalen
+- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Mortalen-v1.0.0)
+- **Steam Workshop:** [Refreshed Ship Textures: Mortalen](https://steamcommunity.com/sharedfiles/filedetails/?id=3849963484)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
 - **Where you see it:** every Mortalen ship, fighter, drone and station, in the system view and up close.
@@ -75,5 +75,5 @@ Civilian ships share the warships' dark armor but carry no war heraldry. Each ro
 
 ## Version history
 
-**1.0.0**
+**1.0.0 (2026-12-02)**
 - First release: every Mortalen ship and station retextured.

@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.29](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.29)
+- **Current version:** [1.0.30](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.30)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -80,6 +80,7 @@ Every comparison below is the same scene with the mod off (left) and on (right).
   - **Boskara:** running dark, with only the odd slow glow, like eyes in the dark.
   - **Teekan:** uneven timing, with a light or two that sputters like bad wiring.
   - **Dhayut:** amber lights placed where they read from above: on the tips of each ship's arms, prongs and legs, along the top of its spine, and at the stern. On warships the tip lights flash in two alternating sets, like a spider walking; civilian ships flash theirs together on a steady beat so they can be seen. The spine lights flicker nervously now and then, and the widest tips slowly breathe red. Stations glow dim with a slow brightening that travels across them, with red warning lights on their highest and outermost points. Docking lanes are dim red-amber: an arriving ship is reeled in by amber pulses that speed up as it closes in, a departing ship gets a slow sweep outward, and a red pair blinks at the mouth of a bay in use. Made to match [Refreshed Ship Textures: Dhayut](Refreshed-Ship-Textures-Dhayut).
+  - **Mortalen:** lantern gold and heraldic red, like a monument lit at night. Warships carry steady gold lanterns in pairs, and every few seconds a slow brightening marches from stern to bow one pair at a time, like a procession, holding a moment at the bow, where a red beacon slowly breathes; a red warning light breathes on the mast. Troop transports keep their lanterns steady, with no march. Civilian ships sail by the rules with proper navigation lights: a white masthead and stern light, red and green sidelights, and slowly blinking red warnings, with a red masthead on refuelers. Stations are lit with gold lanterns and a slow brightening that walks once round them every twelve seconds like a sentry, with red warning lights breathing on their highest and outermost points. Docking lanes are marked by dim crimson bars, with paired gold lights stepping in toward the bay at a measured pace and a steady gold pair at the mouth of a bay in use. Made to match [Refreshed Ship Textures: Mortalen](Refreshed-Ship-Textures-Mortalen).
   - Other races keep simple strobe patterns for now: steady pulses, pairs stepping along the hull, or chases.
 - **True colors.** Many ships in the base game show the empire color on lights meant to have their race's own, or have an empire-colored copy drawn over them that washes them out. Each light now shows the color its ship design gives it.
 
@@ -185,6 +186,9 @@ Refreshed Visual Effects has no player settings. Enable it in the DW2 Mod Launch
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.30 (2026-12-03)**
+- Mortalen running lights follow their own theme in lantern gold and heraldic red: a stern-to-bow procession of gold lantern pairs with a breathing red bow beacon on warships, steady lanterns on troop transports, proper navigation lights on civilian ships, a sentry's slow round of light on stations, and crimson docking lanes with gold lights marching in toward the bay.
 
 **1.0.29 (2026-12-02)**
 - Dhayut running lights follow their own theme in amber-orange: lights on the tips of each ship's arms, prongs and legs that flash like a spider walking on warships and on a steady beat on civilian ships, a nervously flickering spine row, red breathing tips, a stern marker, a slow traveling glow on stations, and red-amber docking lanes that reel arriving ships in.

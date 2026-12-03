@@ -246,6 +246,26 @@ The first switch turns the whole group off and brings back the game's own overla
 - **Load order:** the mod tells the launcher to load it after Refreshed Planets and Stars and Troop Logistics. You don't need to arrange anything by hand.
 - **Performance:** no measurable frame rate cost in testing (RTX 5070 Ti, 1440p). Its badges cost no more than the game's own.
 
+**For mod authors: map pings**
+
+From 1.0.14, other code mods can ping a place on the map in this mod's ping styles, through the launcher's live channel `dw2r.map.ping`, contract 1, delegate `Func<IDictionary<string, object>, long>`. It is offered only while this mod's map pings are on, so get it when you first need it and keep your own pings as the fallback when it's missing.
+
+| Key | Type | Default | Meaning |
+| --- | --- | --- | --- |
+| `owner` | string | required | Your mod's name. |
+| `op` | string | `ping` | `ping`, `clear` (with `id`) or `clearAll` (your pings). |
+| `targetKind`, `targetId` | string, int | none | `system`, `orb`, `ship`, `fleet`, `creature` or `item`, and the game's id. |
+| `galaxyX`, `galaxyY` | double | none | A point in galaxy coordinates, when no object is given. |
+| `style` | string | `alert` | `waiting`, `pointing`, `alert` or `listed`. |
+| `color` | int (ARGB) | the style's | 0xRRGGBB with no alpha reads as opaque. |
+| `label` | string | none | Text on the edge arrow when the place is off screen. |
+| `edgeArrow` | bool | true | Show that arrow. |
+| `seconds` | double | 10 | Real seconds (running while paused); 0 until cleared; the last 4 s fade. |
+| `views` | string | `all` | `all`, `galaxy` or `system` (system and location views). |
+| `key` | string | none | A ping with the same owner and key replaces the earlier one. |
+
+A ping returns its id (above 0). Otherwise: 0 nothing done, -1 this mod's pings are off for the session, -2 target not found, -3 unknown style, -4 bad argument, -5 more than 64 of your pings at once. The call can come from any thread. Pings follow moving objects, end when the object is gone, are cleared when another game loads, and have no effect on the game. Your mod decides who should see a ping: this mod draws what it's given.
+
 ## Troubleshooting
 
 - **A small window appears at startup.** On the first launch after installing or updating, the shaders compile for a few seconds. This is normal.
@@ -259,6 +279,10 @@ The first switch turns the whole group off and brings back the game's own overla
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.14 (not yet released)**
+- For mod authors: other code mods can now ping a place on the map in this mod's ping styles, through the launcher's live channel "dw2r.map.ping" (a star system, planet, ship, fleet, creature, space item or a point in space; arrow with a label at the screen edge when off screen). Nothing changes for players unless another mod uses it. See "For mod authors: map pings" above.
+- The "Your fuel stores" setting now has a picture in the launcher.
 
 **1.0.13 (2026-12-02)**
 - New: the colony range outline. While the Colonies panel is open or a colony ship is selected, the galaxy map shows how far your empire may found colonies and outposts: a lime outline around every colony and outpost (the game measures from the nearest one, in a straight line), labeled with the game's range limit. Your colonization targets are marked: a lime ring where one is in range, gray and struck through where none is. New setting "Colony range outline" (on) in Map overlays.

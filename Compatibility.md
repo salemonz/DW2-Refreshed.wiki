@@ -9,7 +9,8 @@ Each Refreshed mod works on its own, and they're made to work together. You neve
 | [Lighting](Refreshed-Lighting) + [Visual Effects](Refreshed-Visual-Effects) | Made as a pair. Shields, beams and engines read clearly against Lighting's darker scene. |
 | [Lighting](Refreshed-Lighting) + [Planets and Stars](Refreshed-Planets-and-Stars) | Planets and Stars looks right without Lighting and best with it. |
 | [Planets and Stars](Refreshed-Planets-and-Stars) + [Galaxy and Overlays](Refreshed-Galaxy-and-Overlays) | Planets and Stars covers planets, stars up close and skies; Galaxy and Overlays covers the galaxy map. Together they share one shader compile at startup. |
-| [Flags](Refreshed-Flags) + [Shipset Colors](Refreshed-Shipset-Colors) | Partners. Flags has the Empire Color button and Shipset Colors the Ship Color button next to it. Update both together. |
+| [Flags](Refreshed-Flags) + [Shipset Color Framework](Refreshed-Shipset-Color-Framework) | Partners. Flags has the Empire Color button and the framework the Ship Color button next to it. Update both together. |
+| [Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes) + [Ship Textures](Refreshed-Ship-Textures-Human) packs | The named colors repaint the game's original textures, so they're grayed out ("Vanilla textures only") on a race whose Ship Textures pack is installed. That race keeps Empire Color and Original. |
 | [Orbital Traffic](Refreshed-Orbital-Traffic) + [Planets and Stars](Refreshed-Planets-and-Stars) or [Lighting](Refreshed-Lighting) | Pairs well: the traffic sits just above Planets and Stars' atmospheres and is lit by the same star light. Works alone too. |
 
 

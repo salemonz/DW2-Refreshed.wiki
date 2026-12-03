@@ -10,7 +10,8 @@
 **Ships and battles**
 - [Lighting](Refreshed-Lighting)
 - [Visual Effects](Refreshed-Visual-Effects)
-- [Shipset Colors](Refreshed-Shipset-Colors)
+- [Shipset Color Framework](Refreshed-Shipset-Color-Framework)
+- [Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes)
 - [Ship Textures: Human](Refreshed-Ship-Textures-Human)
 - [Ship Textures: Zenox](Refreshed-Ship-Textures-Zenox)
 - [Ship Textures: Dhayut](Refreshed-Ship-Textures-Dhayut)

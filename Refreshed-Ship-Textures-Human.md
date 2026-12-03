@@ -73,7 +73,8 @@ Ambient occlusion is baked from each model: recesses, joints and the gaps betwee
 
 ## Compatibility
 
-- **[Refreshed Shipset Colors](Refreshed-Shipset-Colors):** the accent stripes and trim take each empire's color. The paint maps ship with this mod; Shipset Colors finds them on its own.
+- **[Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework):** the accent stripes and trim take each empire's color. The paint maps ship with this mod; the framework finds them on its own.
+- **[Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes):** its Human colors repaint the old textures, so they're grayed out while this mod is installed.
 - **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines and weapon effects; no overlap.
 - **Other races** are unchanged here. Each race ships as its own mod: [Refreshed Ship Textures: Zenox](Refreshed-Ship-Textures-Zenox), [Dhayut](Refreshed-Ship-Textures-Dhayut) and [Mortalen](Refreshed-Ship-Textures-Mortalen) so far.

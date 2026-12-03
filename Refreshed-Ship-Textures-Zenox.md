@@ -65,7 +65,8 @@ The Zenox light their ships from within, not with lamps on the hull:
 
 ## Compatibility
 
-- **[Refreshed Shipset Colors](Refreshed-Shipset-Colors):** the crystal and enamel take each empire's color. The paint maps ship with this mod; Shipset Colors finds them on its own.
+- **[Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework):** the crystal and enamel take each empire's color. The paint maps ship with this mod; the framework finds them on its own.
+- **[Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes):** its Zenox colors repaint the old textures, so they're grayed out while this mod is installed.
 - **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines and weapon effects; no overlap.
 - **[Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human)**, **[Dhayut](Refreshed-Ship-Textures-Dhayut)** and **[Mortalen](Refreshed-Ship-Textures-Mortalen):** each race is its own mod; use any mix.

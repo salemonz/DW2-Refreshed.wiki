@@ -21,7 +21,7 @@ Each mod's page lists all of its settings with their defaults:
 
 - [Refreshed Lighting](Refreshed-Lighting#settings)
 - [Refreshed Visual Effects](Refreshed-Visual-Effects#settings)
-- [Refreshed Shipset Colors](Refreshed-Shipset-Colors#settings)
+- [Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework#settings)
 - [Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays#settings)
 - [Refreshed Planets and Stars](Refreshed-Planets-and-Stars#settings)
 - [Refreshed Flags](Refreshed-Flags#settings)

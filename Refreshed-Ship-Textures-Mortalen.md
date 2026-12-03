@@ -67,7 +67,8 @@ Civilian ships share the warships' dark armor but carry no war heraldry. Each ro
 
 ## Compatibility
 
-- **[Refreshed Shipset Colors](Refreshed-Shipset-Colors):** the red stripes on warships and stations and the civilian guild colors take each empire's color; the white edges, the banners and the lights stay. The paint maps ship with this mod; Shipset Colors finds them on its own. Pick "Original" there to keep the red.
+- **[Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework):** the red stripes on warships and stations and the civilian guild colors take each empire's color; the white edges, the banners and the lights stay. The paint maps ship with this mod; the framework finds them on its own. Pick "Original" there to keep the red.
+- **[Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes):** its Mortalen colors repaint the old textures, so they're grayed out while this mod is installed.
 - **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines and weapon effects; no overlap.
 - **[Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human)**, **[Zenox](Refreshed-Ship-Textures-Zenox)** and **[Dhayut](Refreshed-Ship-Textures-Dhayut):** each race is its own mod; use any mix.

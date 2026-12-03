@@ -54,7 +54,7 @@ The game's flag picker is a small, unlabeled grid that runs off the screen once 
 
 ### Choose your empire color
 
-The Your Empire and Government page and the Refugee Fleet page get an **Empire Color** button right of the flag. Use it to pick your empire's primary color separately from your flag. Changed your mind? The **Flag** entry at the top of the list goes back to your flag's color. (This used to be part of [Refreshed Shipset Colors](Refreshed-Shipset-Colors).)
+The Your Empire and Government page and the Refugee Fleet page get an **Empire Color** button right of the flag. Use it to pick your empire's primary color separately from your flag. Changed your mind? The **Flag** entry at the top of the list goes back to your flag's color. (This used to be part of Refreshed Shipset Colors, now [Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework).)
 
 ### Change any empire's flag mid-game
 
@@ -79,7 +79,7 @@ Open the DW2 Mod Launcher, select Refreshed Flags v2 in the mod list and open it
 ## Compatibility
 
 - **Changes no game data**, so it doesn't clash with data mods.
-- **[Refreshed Shipset Colors](Refreshed-Shipset-Colors):** works alongside it. Its Ship Color button follows this mod's Empire Color button. Update both together: an older Shipset Colors (1.1.0 or earlier) still has its own Empire Color button, and then this mod leaves empire color to it.
+- **[Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework):** works alongside it. Its Ship Color button follows this mod's Empire Color button. Update both together: an older Shipset Colors (1.1.0 or earlier) still has its own Empire Color button, and then this mod leaves empire color to it.
 - **Old Refreshed Flags mods** (the old all-in-one mod and the per-race ones): unsubscribe from them. This version names its flags differently, so in a save made with the old mods, an empire that uses one of their flags shows no flag. Open the Game Editor (game menu), pick that empire and click its flag to give it a new one.
 - **Other flag mods:** flags they add for the playable races show up in the picker too, under the right race.
 - **Settings Keeper:** works with it. If Settings Keeper remembers a flag from the old mods, it falls back to the default once. Pick a new flag and it remembers that one.
@@ -90,7 +90,7 @@ Open the DW2 Mod Launcher, select Refreshed Flags v2 in the mod list and open it
 
 - **An empire shows no flag.** Its save uses a flag from the old Refreshed Flags mods, or from this mod after you removed it. Open the Game Editor from the game menu, pick the empire, click its Flag button and choose a new flag.
 - **AI empires still fly only the standard flags.** Check that "AI empires use all flags" is on. It only affects empires created after you turn it on, so existing AI empires keep their flags. Start a new game to see it.
-- **Two Empire Color buttons, or none where you expect one.** Update Refreshed Shipset Colors to the current version along with this mod.
+- **Two Empire Color buttons, or none where you expect one.** Update Refreshed Shipset Color Framework (formerly Refreshed Shipset Colors) to the current version along with this mod.
 - **The mod doesn't seem to load.** It needs the DW2 Mod Launcher. Start the game through the launcher with the mod enabled; the game's own Modifications menu can't run it.
 
 For general steps, see [Troubleshooting](Troubleshooting).

@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.13](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.13)
+- **Current version:** [1.0.14](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.14)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -280,7 +280,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.14 (not yet released)**
+**1.0.14 (2026-12-03)**
 - For mod authors: other code mods can now ping a place on the map in this mod's ping styles, through the launcher's live channel "dw2r.map.ping" (a star system, planet, ship, fleet, creature, space item or a point in space; arrow with a label at the screen edge when off screen). Nothing changes for players unless another mod uses it. See "For mod authors: map pings" above.
 - The "Your fuel stores" setting now has a picture in the launcher.
 

@@ -2,12 +2,12 @@
 
 ## At a glance
 
-- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Mortalen-v1.0.0)
+- **Current version:** [1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Mortalen-v1.0.1)
 - **Steam Workshop:** [Refreshed Ship Textures: Mortalen](https://steamcommunity.com/sharedfiles/filedetails/?id=3849963484)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
 - **Where you see it:** every Mortalen ship, fighter, drone and station, in the system view and up close.
-- **Requires:** nothing beyond the game. Tested with Distant Worlds 2 version 1.3.8.4. No Steam? Install it from the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases)'s Browse Mod Catalog.
+- **Requires:** nothing beyond the game. Tested with Distant Worlds 2 version 1.3.8.8. No Steam? Install it from the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases)'s Browse Mod Catalog.
 
 Yes, GenAI is used in my workflow.
 
@@ -67,7 +67,7 @@ Civilian ships share the warships' dark armor but carry no war heraldry. Each ro
 
 ## Compatibility
 
-- **[Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework):** the red stripes on warships and stations and the civilian guild colors take each empire's color; the white edges, the banners and the lights stay. The paint maps ship with this mod; the framework finds them on its own. Pick "Original" there to keep the red.
+- **[Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework):** the red stripes on warships and stations and the civilian guild colors take each empire's color; the white edges, the banners and the lights stay. The paint maps ship with this mod; the framework finds them on its own. Pick "Original" there to keep the red. The framework also puts each empire's own flag emblem on the warship crests. The carrier shows it on the two crests on the flanks of its aft spine. The cruiser keeps its painted shield, because its deck crest is drawn mirrored on both sides of the ship.
 - **[Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes):** its Mortalen colors repaint the old textures, so they're grayed out while this mod is installed.
 - **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines and weapon effects; no overlap.
@@ -75,6 +75,9 @@ Civilian ships share the warships' dark armor but carry no war heraldry. Each ro
 - Mods that replace Mortalen ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history
+
+**[1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Mortalen-v1.0.1) (2026-12-03)**
+- Carrier: a heraldic crest on each flank of the aft spine. With Refreshed Shipset Color Framework they show your empire's emblem the right way round on both sides (the deck crest is mirrored, so it keeps its painted shield).
 
 **1.0.0 (2026-12-02)**
 - First release: every Mortalen ship and station retextured.

@@ -20,6 +20,7 @@ The **Refreshed** mods give *Distant Worlds 2* a new look and clearer informatio
 | [Refreshed Ship Textures: Zenox](Refreshed-Ship-Textures-Zenox) | Every Zenox ship and station retextured: ivory hulls, crystal panels, stained-glass windows, light from within. | [1.0.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.2) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849264431) |
 | [Refreshed Ship Textures: Dhayut](Refreshed-Ship-Textures-Dhayut) | Every Dhayut ship and station retextured: desert camouflage over a dark frame, small orange lights. | [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Dhayut-v1.0.0) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849471427) |
 | [Refreshed Ship Textures: Mortalen](Refreshed-Ship-Textures-Mortalen) | Every Mortalen ship and station retextured: dark armor, red heraldry, and banners of the tribes. | [1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Mortalen-v1.0.1) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849963484) |
+| [Refreshed Ship Textures: Ackdarian](Refreshed-Ship-Textures-Ackdarian) | Every Ackdarian ship and station retextured: pearl and kelp, etched lines that glow like sea foam. | [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Ackdarian-v1.0.0) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850730160) |
 
 ### Galaxy, systems and planets
 

@@ -2,8 +2,8 @@
 
 ## At a glance
 
-- **Current version:** 1.0.0
-- **Steam Workshop:** Refreshed Ship Textures: Ackdarian
+- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Ackdarian-v1.0.0)
+- **Steam Workshop:** [Refreshed Ship Textures: Ackdarian](https://steamcommunity.com/sharedfiles/filedetails/?id=3850730160)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
 - **Where you see it:** every Ackdarian ship, fighter, drone and station, in the system view and up close.
@@ -75,5 +75,5 @@ Civilian ships keep the pearl plating and the etched lines, but each role has it
 
 ## Version history
 
-**1.0.0**
+**[1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Ackdarian-v1.0.0) (2026-12-04)**
 - First release: every Ackdarian ship and station retextured.

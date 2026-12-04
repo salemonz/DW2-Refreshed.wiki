@@ -115,7 +115,7 @@ Open the **DW2 Mod Launcher**, select **Refreshed Shipset Color Framework**, and
 
 - [Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes): adds four named colors per race for the original textures. It needs this mod.
 - [Refreshed Flags v2](Refreshed-Flags): the natural partner. It has the Empire Color button, next to the flag, and ships follow the color you pick there. Without Flags v2, the empire color follows the flag, as in the base game.
-- **Refreshed Ship Textures packs** ([Human](Refreshed-Ship-Textures-Human), [Zenox](Refreshed-Ship-Textures-Zenox), [Dhayut](Refreshed-Ship-Textures-Dhayut), [Mortalen](Refreshed-Ship-Textures-Mortalen)): each pack ships the maps this mod uses, so its new textures take the empire color, and Mortalen's hull crests take the empire's emblem. Named colors for that race show grayed out (see [Named colors](#named-colors)). An empire that had a named color shows its empire color while the pack is installed, and gets its named color back if the pack is removed.
+- **Refreshed Ship Textures packs** ([Human](Refreshed-Ship-Textures-Human), [Zenox](Refreshed-Ship-Textures-Zenox), [Dhayut](Refreshed-Ship-Textures-Dhayut), [Mortalen](Refreshed-Ship-Textures-Mortalen), [Ackdarian](Refreshed-Ship-Textures-Ackdarian)): each pack ships the maps this mod uses, so its new textures take the empire color, and Mortalen's hull crests take the empire's emblem. Named colors for that race show grayed out (see [Named colors](#named-colors)). An empire that had a named color shows its empire color while the pack is installed, and gets its named color back if the pack is removed.
 
 **Other mods**
 

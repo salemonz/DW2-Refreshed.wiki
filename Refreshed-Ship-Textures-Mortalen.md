@@ -71,7 +71,7 @@ Civilian ships share the warships' dark armor but carry no war heraldry. Each ro
 - **[Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes):** its Mortalen colors repaint the old textures, so they're grayed out while this mod is installed.
 - **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines and weapon effects; no overlap.
-- **[Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human)**, **[Zenox](Refreshed-Ship-Textures-Zenox)** and **[Dhayut](Refreshed-Ship-Textures-Dhayut):** each race is its own mod; use any mix.
+- **[Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human)**, **[Zenox](Refreshed-Ship-Textures-Zenox)**, **[Dhayut](Refreshed-Ship-Textures-Dhayut)** and **[Ackdarian](Refreshed-Ship-Textures-Ackdarian):** each race is its own mod; use any mix.
 - Mods that replace Mortalen ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history

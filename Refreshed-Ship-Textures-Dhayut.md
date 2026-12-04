@@ -2,12 +2,12 @@
 
 ## At a glance
 
-- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Dhayut-v1.0.0)
+- **Current version:** [1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Dhayut-v1.0.1)
 - **Steam Workshop:** [Refreshed Ship Textures: Dhayut](https://steamcommunity.com/sharedfiles/filedetails/?id=3849471427)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
 - **Where you see it:** every Dhayut ship, fighter, drone and station, in the system view and up close.
-- **Requires:** nothing beyond the game. Tested with Distant Worlds 2 version 1.3.8.4. No Steam? Install it from the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases)'s Browse Mod Catalog.
+- **Requires:** nothing beyond the game. Tested with Distant Worlds 2 version 1.3.8.8. No Steam? Install it from the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases)'s Browse Mod Catalog.
 
 Yes, GenAI is used in my workflow.
 
@@ -31,7 +31,7 @@ Gunship, frigate, destroyer, cruiser, battleship, carrier and both troop transpo
 
 ## Civilian ships
 
-Dhayut civilian ships are built from the same parts as their warships and share their textures, so they wear the same look: freighters, liner, refueler, explorer, mining ship, constructor and the Subjugator.
+Dhayut civilian ships are built from the same parts as their warships and share their textures: freighters, liner, refueler, explorer, mining ship, constructor and the Subjugator. With [Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework) installed they wear their own paler version of the camouflage; without it they share the warships' look.
 
 ![Civilian ships, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-dhayut/civilians.jpg)
 
@@ -61,5 +61,8 @@ All five stations (small, medium and large spaceport, mining station, research s
 
 ## Version history
 
-**1.0.0**
+**1.0.1 (2026-12-04)**
+- Ship Painter support: every Dhayut texture, the civilian versions included, now carries paint masks (main, secondary, accent and trim lights), ready for the upcoming Ship Painter in Refreshed Shipset Color Framework. Nothing changes in the game until that feature arrives.
+
+**1.0.0 (2026-12-02)**
 - First release: every Dhayut ship and station retextured.

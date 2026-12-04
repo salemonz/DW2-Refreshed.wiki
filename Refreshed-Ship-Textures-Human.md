@@ -2,12 +2,12 @@
 
 ## At a glance
 
-- **Current version:** [1.0.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.0.3)
+- **Current version:** [1.0.4](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.0.4)
 - **Steam Workshop:** [Refreshed Ship Textures: Human](https://steamcommunity.com/sharedfiles/filedetails/?id=3848728443)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
 - **Where you see it:** every Human ship, fighter, drone and station, in the system view and up close.
-- **Requires:** nothing beyond the game. Tested with Distant Worlds 2 version 1.3.8.4. No Steam? Install it from the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases)'s Browse Mod Catalog.
+- **Requires:** nothing beyond the game. Tested with Distant Worlds 2 version 1.3.8.8. No Steam? Install it from the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases)'s Browse Mod Catalog.
 
 Yes, GenAI is used in my workflow.
 
@@ -81,6 +81,9 @@ Ambient occlusion is baked from each model: recesses, joints and the gaps betwee
 - Mods that replace Human ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history
+
+**1.0.4 (2026-12-04)**
+- Ship Painter support: every Human texture now carries paint masks (main, secondary and accent), ready for the upcoming Ship Painter in Refreshed Shipset Color Framework. Nothing changes in the game until that feature arrives.
 
 **1.0.3 (2026-11-30)**
 - Signed release: DW2 Mod Launcher can now confirm this update comes from the mod's author. Nothing in the game changes.

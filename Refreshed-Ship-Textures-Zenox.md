@@ -2,12 +2,12 @@
 
 ## At a glance
 
-- **Current version:** [1.0.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.2)
+- **Current version:** [1.0.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.3)
 - **Steam Workshop:** [Refreshed Ship Textures: Zenox](https://steamcommunity.com/sharedfiles/filedetails/?id=3849264431)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
 - **Where you see it:** every Zenox ship, fighter, drone and station, in the system view and up close.
-- **Requires:** nothing beyond the game. Tested with Distant Worlds 2 version 1.3.8.4. No Steam? Install it from the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases)'s Browse Mod Catalog.
+- **Requires:** nothing beyond the game. Tested with Distant Worlds 2 version 1.3.8.8. No Steam? Install it from the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases)'s Browse Mod Catalog.
 
 Yes, GenAI is used in my workflow.
 
@@ -74,6 +74,9 @@ The Zenox light their ships from within, not with lamps on the hull:
 - **Known:** the long-haul freighter's three engine-root blocks render plain white. That's a flaw in the base game's model (no material on those parts), not this mod.
 
 ## Version history
+
+**1.0.3 (2026-12-04)**
+- Ship Painter support: every Zenox texture now carries paint masks (main, secondary, accent and trim lights), ready for the upcoming Ship Painter in Refreshed Shipset Color Framework. Nothing changes in the game until that feature arrives.
 
 **1.0.2 (2026-12-03)**
 - Fixed large panels rendering flat black on the dark side of ships and stations (crystal and enamel panels, window insets, the mining station's bronze plating). The base game's maps mark those panels as fully shadowed, which the new textures had kept; they now take the dim light that reaches the rest of the hull.

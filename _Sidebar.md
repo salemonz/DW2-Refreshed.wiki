@@ -34,3 +34,4 @@
 - [Releases](https://github.com/salemonz/DW2-Refreshed/releases)
 - [Report a problem](https://github.com/salemonz/DW2-Refreshed/issues)
 - [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher)
+- [Support me on Ko-fi](https://ko-fi.com/L6Z62BTGFY)

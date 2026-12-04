@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.30](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.30)
+- **Current version:** [1.0.31](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.31)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -186,6 +186,9 @@ Refreshed Visual Effects has no player settings. Enable it in the DW2 Mod Launch
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.31 (2026-12-03)**
+- Fixed: the game's wreckage pieces no longer appear around a dying ship as soon as its explosions begin, where they looked like stray boxes stuck to an intact hull. They now fly out of the final blast.
 
 **1.0.30 (2026-12-03)**
 - Mortalen running lights follow their own theme in lantern gold and heraldic red: a stern-to-bow procession of gold lantern pairs with a breathing red bow beacon on warships, steady lanterns on troop transports, proper navigation lights on civilian ships, a sentry's slow round of light on stations, and crimson docking lanes with gold lights marching in toward the bay.

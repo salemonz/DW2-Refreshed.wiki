@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.3)
+- **Current version:** [1.0.4](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.4)
 - **Steam Workshop:** [Refreshed Ship Textures: Zenox](https://steamcommunity.com/sharedfiles/filedetails/?id=3849264431)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -74,6 +74,10 @@ The Zenox light their ships from within, not with lamps on the hull:
 - **Known:** the long-haul freighter's three engine-root blocks render plain white. That's a flaw in the base game's model (no material on those parts), not this mod.
 
 ## Version history
+
+**1.0.4 (2026-12-05)**
+- Ready for the Ship Painter in Refreshed Shipset Color Framework 3.1: paint your Zenox ships in your own main, secondary, accent and trim light colors. The paint masks are updated to the format it reads, so the colors show at every zoom.
+- Ship Painter: civilian hulls and stations now take the main color on their ivory panels, camo stripes and the plating round windows; the escort's side plates and the turrets' crystal panels are covered too.
 
 **1.0.3 (2026-12-04)**
 - Ship Painter support: every Zenox texture now carries paint masks (main, secondary, accent and trim lights), ready for the upcoming Ship Painter in Refreshed Shipset Color Framework. Nothing changes in the game until that feature arrives.

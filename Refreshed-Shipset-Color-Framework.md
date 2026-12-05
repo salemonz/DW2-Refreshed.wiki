@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [3.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v3.0.0)
+- **Current version:** [3.1.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v3.1.0)
 - **Steam Workshop:** [Refreshed Shipset Color Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3833408745)
 - **New name:** this mod was **Refreshed Shipset Colors** until 3.0.0. Its named colors moved to [Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes); install it to keep them.
 - **What it touches:** ship looks only. It doesn't change any game data.
@@ -164,6 +164,15 @@ Open the **DW2 Mod Launcher**, select **Refreshed Shipset Color Framework**, and
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**3.1.0 (2026-12-05)**
+- New: the Ship Painter. Paint your empire's ships in up to four colors: Main, Secondary, Accent and Trim Lights (the decorative lights), each with a strength slider. Pick from 24 swatches or follow your Empire Color 1 or 2. Works on races with a Refreshed Ship Textures pack (Human, Zenox, Dhayut, Mortalen, Ackdarian; update the pack to its latest version). Open it with the Ship Painter button on the Designs window, or beside Ship Color in the Game Editor for any empire.
+- Ship Painter: preview the colors on any hull before applying them, then apply them to all ships or only to Warships, Civilian, Stations or Fighters, so each group can wear its own color set. A panel lists the color set each group wears; click one to edit it.
+- Ship Painter: 12 ready-made color sets (Navy & Gold, Imperial Red, Stealth, Arctic, Desert, Woodland, Royal Purple, Steel & Teal, Hazard, Ivory & Crimson, Deep Space, Frontier), plus Empire Color, Two empire colors and Re-texture Baseline (the pack's own look). Save your own under a name; they're kept in Documents\DW2 Refreshed\Ship Schemes and work in every game. Colors you apply are kept in the save.
+- Ship Painter: change your flag right there, in normal play too. With Refreshed Flags v2 you get its full flag picker; without it, your race's flags.
+- Ship Painter: leaving with colors not yet applied asks first.
+- The Game Editor's Ship Color list now also offers the color sets, each with a picture of the race's cruiser wearing it (or a color card for your own sets).
+- New setting "AI empires pick Ship Painter color sets" (on by default): in a new game, about half the AI empires of races the painter can paint fly a random color set; the rest keep their empire color. Pirates keep their own ships.
 
 **3.0.0 (2026-12-03)**
 - Renamed to Refreshed Shipset Color Framework. The named colors (Crimson, Gunmetal and the others, four per race) moved to their own mod, Refreshed Vanilla Texture Color Schemes. Subscribe to it to keep them. This mod is now about 84 MB instead of 2 GB.

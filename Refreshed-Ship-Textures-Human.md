@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.4](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.0.4)
+- **Current version:** [1.0.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.0.5)
 - **Steam Workshop:** [Refreshed Ship Textures: Human](https://steamcommunity.com/sharedfiles/filedetails/?id=3848728443)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -81,6 +81,10 @@ Ambient occlusion is baked from each model: recesses, joints and the gaps betwee
 - Mods that replace Human ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history
+
+**1.0.5 (2026-12-05)**
+- Ready for the Ship Painter in Refreshed Shipset Color Framework 3.1: paint your Human ships in your own main, secondary and accent colors. The paint masks are updated to the format it reads, so the colors show at every zoom, and weathered plating keeps its grime and wear under any paint.
+- Ship Painter: the deck stripes and other accent areas a few hulls missed (cruiser, construction ship, mining ship, liner) now take the painter's accent color.
 
 **1.0.4 (2026-12-04)**
 - Ship Painter support: every Human texture now carries paint masks (main, secondary and accent), ready for the upcoming Ship Painter in Refreshed Shipset Color Framework. Nothing changes in the game until that feature arrives.

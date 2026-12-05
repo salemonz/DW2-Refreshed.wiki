@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [3.1.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v3.1.0)
+- **Current version:** [3.1.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v3.1.1)
 - **Steam Workshop:** [Refreshed Shipset Color Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3833408745)
 - **New name:** this mod was **Refreshed Shipset Colors** until 3.0.0. Its named colors moved to [Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes); install it to keep them.
 - **What it touches:** ship looks only. It doesn't change any game data.
@@ -164,6 +164,9 @@ Open the **DW2 Mod Launcher**, select **Refreshed Shipset Color Framework**, and
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**3.1.1 (2026-12-05)**
+- Ship Painter: Empire Color now paints the same parts of the ship as the plain empire color mode, so Ackdarian ships wear the empire color on their hull, not only on their gold trim. Races with a Refreshed Ship Textures pack now draw their empire color through the painter, so it looks the same in the painter's preview and in space.
 
 **3.1.0 (2026-12-05)**
 - New: the Ship Painter. Paint your empire's ships in up to four colors: Main, Secondary, Accent and Trim Lights (the decorative lights), each with a strength slider. Pick from 24 swatches or follow your Empire Color 1 or 2. Works on races with a Refreshed Ship Textures pack (Human, Zenox, Dhayut, Mortalen, Ackdarian; update the pack to its latest version). Open it with the Ship Painter button on the Designs window, or beside Ship Color in the Game Editor for any empire.

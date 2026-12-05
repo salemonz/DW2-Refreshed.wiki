@@ -66,7 +66,7 @@ Civilian ships keep the pearl plating and the etched lines, but each role has it
 
 ## Compatibility
 
-- **[Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework):** the kelp on warships, stations, fighters and drones, and each civilian role's paint, take each empire's color; the pearl, the gold and the lights stay. The paint maps ship with this mod; the framework finds them on its own. Pick "Original" there to keep the kelp green. This mod also ships the four-channel masks for the framework's upcoming Ship Painter (main, secondary, accent, trim lights).
+- **[Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework):** the kelp on warships, stations, fighters and drones, and each civilian role's paint, take each empire's color; the pearl, the gold and the lights stay. The paint maps ship with this mod; the framework finds them on its own. Pick "Original" there to keep the kelp green. This mod also ships the four-channel masks for the framework's upcoming Ship Painter (main, secondary, accent, trim lights). Its [Ship Painter](Refreshed-Shipset-Color-Framework#ship-painter) (3.1 or later) paints these ships in colors you choose: main, secondary, accent and trim lights, for all ships or per group (Warships, Civilian, Stations, Fighters). It needs this pack's version 1.0.1 or later.
 - **[Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes):** its Ackdarian colors repaint the old textures, so they're grayed out while this mod is installed.
 - **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines, weapon effects and docking lanes; no overlap.

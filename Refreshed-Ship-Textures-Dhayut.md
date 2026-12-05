@@ -52,7 +52,7 @@ All five stations (small, medium and large spaceport, mining station, research s
 
 ## Compatibility
 
-- **[Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework):** the camouflage blotches take each empire's color; the tan, the dark frame and the lights stay. The paint maps ship with this mod; the framework finds them on its own. Pick "Original" there to keep the tan look.
+- **[Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework):** the camouflage blotches take each empire's color; the tan, the dark frame and the lights stay. The paint maps ship with this mod; the framework finds them on its own. Pick "Original" there to keep the tan look. Its [Ship Painter](Refreshed-Shipset-Color-Framework#ship-painter) (3.1 or later) paints these ships in colors you choose: main, secondary, accent and trim lights, for all ships or per group (Warships, Civilian, Stations, Fighters). It needs this pack's version 1.0.2 or later.
 - **[Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes):** its Dhayut colors repaint the old textures, so they're grayed out while this mod is installed.
 - **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines and weapon effects; no overlap.

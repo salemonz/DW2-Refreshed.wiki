@@ -280,6 +280,9 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
+**1.0.15 (not yet released)**
+- Fixed: in very large late games (over 100,000 ships, at war with many empires) the game paused for about a quarter of a second every second, so it moved in surges. The check for enemy fleets on system badges now asks about far fewer ships, and the mod's periodic updates (alerts, mining, fuel, bases, colony rings, scanner outlines and others) now take turns on separate frames instead of landing on the same one; in a player's save the worst pause dropped to about 35 ms and the frame rate rose from 88 to 119.
+
 **1.0.14 (2026-12-03)**
 - For mod authors: other code mods can now ping a place on the map in this mod's ping styles, through the launcher's live channel "dw2r.map.ping" (a star system, planet, ship, fleet, creature, space item or a point in space; arrow with a label at the screen edge when off screen). Nothing changes for players unless another mod uses it. See "For mod authors: map pings" above.
 - The "Your fuel stores" setting now has a picture in the launcher.

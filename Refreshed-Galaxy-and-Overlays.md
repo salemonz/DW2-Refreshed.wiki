@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.14](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.14)
+- **Current version:** [1.0.15](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.15)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -280,7 +280,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.15 (not yet released)**
+**1.0.15 (2026-12-05)**
 - Fixed: in very large late games (over 100,000 ships, at war with many empires) the game paused for about a quarter of a second every second, so it moved in surges. The check for enemy fleets on system badges now asks about far fewer ships, and the mod's periodic updates (alerts, mining, fuel, bases, colony rings, scanner outlines and others) now take turns on separate frames instead of landing on the same one; in a player's save the worst pause dropped to about 35 ms and the frame rate rose from 88 to 119.
 
 **1.0.14 (2026-12-03)**

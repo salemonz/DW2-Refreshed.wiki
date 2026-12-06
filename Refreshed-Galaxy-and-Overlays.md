@@ -192,6 +192,7 @@ The first switch turns the whole group off and brings back the game's symbols an
 | Ship symbols at a fixed size | On / Off | On | Ship and fleet symbols stay the same size on screen at every zoom (a little larger close in) and face the screen, instead of growing until they crowd the map.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/symbols-fixed-size.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/symbols-fixed-size.jpg" width="320" alt="Ship symbols at a fixed size"></a> |
 | Upright ship symbols | On / Off | On | Keeps ship and fleet symbols upright at any map rotation (the game draws them upside down in its default view). See [Compatibility](#compatibility) for Troop Logistics and other mods that turn symbols. |
 | Ship symbols close in and selection reticle | On / Off | On | In the system and location views, ship symbols fade out once you can see the ships. The selected and hovered ship, planet or star get the square reticle in place of the game's ring, and your ships in trouble show status badges. Shift + comma shows reticles around every ship. Needs A symbol for every ship role.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/ship-frames.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/ship-frames.jpg" width="320" alt="Ship symbols close in and selection reticle"></a> |
+| Ships over battle debris | On / Off | On | In the system and location views, a ship under the mouse is hovered and selected instead of the battle debris lying over it (the game picks the smallest thing under the mouse, so wreckage won). Debris stays clickable where no ship is under the mouse. |
 
 ### Panels
 
@@ -279,6 +280,11 @@ A ping returns its id (above 0). Otherwise: 0 nothing done, -1 this mod's pings 
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.16 (not yet released)**
+- Fixed: in battles, hovering or clicking a ship often brought up or selected the battle debris lying over it instead. In the system and location views, a ship under the mouse now wins over debris; debris stays clickable where no ship is under the mouse. New setting "Ships over battle debris" (on) in Ship symbols and markers.
+- Fixed: when an empire was destroyed, its border, glow and name stayed on the galaxy map until the save was reloaded. They now go as soon as the game hands its space to others (a few seconds of game time).
+- Fixed: after a conquest, territory near nebulae could be rebuilt again and again (a short pause each time) as a few points switched back and forth. When an empire is destroyed, territory near nebulae now follows within about 5 seconds.
 
 **1.0.15 (2026-12-05)**
 - Fixed: in very large late games (over 100,000 ships, at war with many empires) the game paused for about a quarter of a second every second, so it moved in surges. The check for enemy fleets on system badges now asks about far fewer ships, and the mod's periodic updates (alerts, mining, fuel, bases, colony rings, scanner outlines and others) now take turns on separate frames instead of landing on the same one; in a player's save the worst pause dropped to about 35 ms and the frame rate rose from 88 to 119.

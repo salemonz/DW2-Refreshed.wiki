@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.17](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.17)
+- **Current version:** [1.0.18](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.18)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -282,7 +282,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.18 (not yet released)**
+**1.0.18 (2026-12-07)**
 - New setting "Hide links to capital" (off) in Map overlays: on, no lines between systems at all, neither this mod's trunks and spurs nor the game's dashes. Colony rings and spaceport hexagons stay.
 
 **1.0.17 (2026-12-07)**

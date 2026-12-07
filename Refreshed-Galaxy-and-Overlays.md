@@ -281,6 +281,9 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
+**1.0.17 (not yet released)**
+- Fixed: a long build queue in a planet's BUILDING row merged into a few overlapping symbols and looked cut off. The row now shows the first builds at full size, then "+N more" for the rest. Hover over "+N more" to list the rest by design; click it to open the construction yards, where each yard's whole queue is listed.
+
 **1.0.16 (2026-12-06)**
 - Fixed: in battles, hovering or clicking a ship often brought up or selected the battle debris lying over it instead. In the system and location views, a ship under the mouse now wins over debris; debris stays clickable where no ship is under the mouse. New setting "Ships over battle debris" (on) in Ship symbols and markers.
 - Fixed: when an empire was destroyed, its border, glow and name stayed on the galaxy map until the save was reloaded. They now go as soon as the game hands its space to others (a few seconds of game time).

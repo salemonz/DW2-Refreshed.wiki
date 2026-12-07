@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.16](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.16)
+- **Current version:** [1.0.17](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.17)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -281,7 +281,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.17 (not yet released)**
+**1.0.17 (2026-12-07)**
 - Fixed: a long build queue in a planet's BUILDING row merged into a few overlapping symbols and looked cut off. The row now shows the first builds at full size, then "+N more" for the rest. Hover over "+N more" to list the rest by design; click it to open the construction yards, where each yard's whole queue is listed.
 
 **1.0.16 (2026-12-06)**

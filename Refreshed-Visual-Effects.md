@@ -138,11 +138,16 @@ The lava-core look is gone. Hulls scorch with blackened sections that keep their
 
 ### Death
 
-Ships no longer just vanish in one fireball. They die in stages.
+Ships no longer just vanish in one fireball. They die in stages, and nothing is ever seen to simply disappear.
 
-- **The lead-up.** Small explosions chain across the hull and quicken, up to 16 on stations and capital ships, while the wreck drifts on.
-- **The finale.** The hull goes in a full-size fireball, with a thin energy shockwave running far out and fading.
-- **Scaled by size,** from about a second on a small ship to over three on a station.
+- **The lead-up.** Small blasts build across the hull into larger ones, timed to the ship's size: escorts go quickly, capital ships take longer, stations longest of all.
+- **The finale.** A final blast with a bright flash, a shockwave and a spray of sparks. Each fireball opens with a white pop that briefly lights the hull around it, billows out and cools.
+- **Breaking apart.** Most ships break at their narrow points (wings, booms, pods) into charred pieces with glowing torn edges. The pieces drift apart and slow to a stop, then each goes up in its own blast or behind a flash.
+- **Stations** stay whole: explosions spread across the hull, small fires burn on it, then the core goes critical and the station disappears in a large whiteout.
+- **Reactor colors.** Explosions take the color of the ship's best reactor: ember for fission, blazing orange for fusion, gold, rose, plasma blue, teal and violet for the more advanced reactors. Hive ships die in toxic green.
+- **Strike craft** die in a small, quick flash.
+- **Space creatures** die like living things: their glow flickers out, soft clouds in their color drift off, and a gentle flash covers the change to their carcass, which sheds faint glowing motes for a while.
+- **Wreckage** the game leaves behind is drawn smaller, to fit the ship it came from, and other ships keep clear of a dying ship until the explosion is over.
 - **Less explosion noise.** The constant fireballs from ordinary hits are gone. Shield shimmer and armor burns already show when a ship or station is taking hits.
 
 ![A ship dying in stages](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/ship-dying-stages.gif)
@@ -163,11 +168,20 @@ Effects are built to read from fleet view as well as up close. Beams, missiles a
 
 ### Credits
 
-Lead-up explosion art comes from Distant Worlds: Universe. Finale fireballs are the game's own. Everything else was made for this mod.
+The fireballs are the mod's own fluid simulations. Some lead-up blasts come from Distant Worlds: Universe, and a backup fireball, used only if the mod's own art can't load, is from Unity Labs' free effects (CC0). Everything else was made for this mod.
 
 ## Settings
 
-Refreshed Visual Effects has no player settings. Enable it in the DW2 Mod Launcher and every effect is on.
+Every effect is on by default. In the DW2 Mod Launcher, open the mod's settings to switch any of them off and get the game's own look for that effect instead. A change takes effect after a restart.
+
+| Group | Switches |
+|---|---|
+| Weapons | Beams, Bolts and slugs, Missiles, Energy torpedoes |
+| Hits | Shield shimmer, Armor hits |
+| Ships | Ship deaths, Hull damage and construction, Engine plumes, Strike craft trails, Warp, Running lights, Docking lanes |
+| Planets | Planetary shields |
+
+With shield shimmer off, shots still stop at the shield as long as any weapon look is on.
 
 ## Compatibility
 
@@ -175,14 +189,15 @@ Refreshed Visual Effects has no player settings. Enable it in the DW2 Mod Launch
 - **[Refreshed Planets and Stars](Refreshed-Planets-and-Stars):** pairs well. Weapon fire and death explosions draw correctly over planet rings, and bombardment marks sit on top of its planet damage, which stays as it is.
 - **Other mods:** tested alongside a list of 23 mods with no conflicts. Troop Logistics works with it, and Settings Keeper is not needed.
 - **Weapons from other mods:** weapons that use the game's stock bolt art should pick up a matching style, but that hasn't been tested.
-- **Conflicts:** a mod that replaces the same shaders will conflict.
+- **Conflicts:** none known. The mod replaces none of the game's files: its shaders and art sit under its own names and are swapped in from code, and a shader of ours that fails to load leaves the game's own in place.
 - **Load order:** no special order needed.
 
 ## Troubleshooting
 
 - **Engine plumes look like the game's own and the game's status line shows a warning:** the mod's art files didn't load. Unsubscribe and resubscribe on the Workshop (or reinstall the mod folder), then restart the game.
 - **Frame rate drops in big fights:** expected to a degree. The effects cost roughly 5 ms a frame in a 200-ship fight.
-- **Weapon effects missing:** make sure you're on the latest version and that no other mod replaces the same weapon or shield shaders.
+- **Weapon effects missing:** make sure you're on the latest version, and check the mod's settings in the launcher: an effect switched off there shows the game's own look.
+- **Don't like one of the effects:** switch it off in the mod's settings (see Settings above).
 
 For general steps, see [Troubleshooting](Troubleshooting).
 

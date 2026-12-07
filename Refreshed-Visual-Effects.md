@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.32](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.32)
+- **Current version:** [1.0.33](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.33)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -202,6 +202,15 @@ With shield shimmer off, shots still stop at the shield as long as any weapon lo
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**[1.0.33](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.33) (2026-12-07)**
+- Ship deaths are rebuilt: chains of blasts timed to each ship's size, a final flash with a shockwave and sparks, and explosions in the color of the ship's reactor (toxic green for the Hive).
+- Most ships break at their narrow points into charred pieces with glowing torn edges that drift apart and go up one by one. Stations stay whole, burn, and go out in a large whiteout.
+- New explosion art made for the mod; strike craft die in a small flash; space creatures die like living things.
+- Ships no longer fly into a dying ship for its wreckage, and the game's wreckage is drawn smaller to fit the ship.
+- New launcher options switch off any of 14 effects for the game's own look (see Settings).
+- The mod no longer replaces any of the game's files, and a shader of ours that fails to load leaves the game's in place.
+- Fixed: a stall of up to a second the first time a station died. Large battles run faster.
 
 **1.0.32 (2026-12-04)**
 - Ackdarian running lights follow their own theme, the working lights of a harbor people: a slow sea-foam swell along warships with a red warning on top, navigation lights and amber work beacons on civilian ships, freighter beacons while docking, a lighthouse on every spaceport, and docking lanes marked by red and green channel buoys.

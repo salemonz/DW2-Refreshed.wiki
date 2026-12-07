@@ -150,7 +150,7 @@ Ships no longer just vanish in one fireball. They die in stages, and nothing is 
 - **Wreckage** the game leaves behind is drawn smaller, to fit the ship it came from, and other ships keep clear of a dying ship until the explosion is over.
 - **Less explosion noise.** The constant fireballs from ordinary hits are gone. Shield shimmer and armor burns already show when a ship or station is taking hits.
 
-![A ship dying in stages](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/ship-dying-stages.gif)
+![A cruiser dying in stages: blasts building across the hull, the final flash and the glow fading](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/ship-death-cascade.gif)
 
 ### Construction
 

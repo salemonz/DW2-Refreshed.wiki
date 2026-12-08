@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.33](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.33)
+- **Current version:** [1.0.34](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.34)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -202,6 +202,9 @@ With shield shimmer off, shots still stop at the shield as long as any weapon lo
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**[1.0.34](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.34) (2026-12-08)**
+- Teekan running lights match [Refreshed Ship Textures: Teekan](Refreshed-Ship-Textures-Teekan): salvaged fixtures, warm white on warships with a red warning that catches like a bad contact, navigation lights and mismatched bulbs on civilian ships, an amber work beacon on mining ships and constructors, red warnings on stations, and docking lanes edged with mismatched bulbs.
 
 **[1.0.33](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.33) (2026-12-07)**
 - Ship deaths are rebuilt: chains of blasts timed to each ship's size, a final flash with a shockwave and sparks, and explosions in the color of the ship's reactor (toxic green for the Hive).

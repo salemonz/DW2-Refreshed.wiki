@@ -17,6 +17,7 @@
 - [Ship Textures: Dhayut](Refreshed-Ship-Textures-Dhayut)
 - [Ship Textures: Mortalen](Refreshed-Ship-Textures-Mortalen)
 - [Ship Textures: Ackdarian](Refreshed-Ship-Textures-Ackdarian)
+- [Ship Textures: Teekan](Refreshed-Ship-Textures-Teekan)
 
 **Galaxy and planets**
 - [Galaxy and Overlays](Refreshed-Galaxy-and-Overlays)

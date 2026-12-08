@@ -56,7 +56,7 @@ All five stations (small, medium and large spaceport, mining station, research s
 - **[Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes):** its Dhayut colors repaint the old textures, so they're grayed out while this mod is installed.
 - **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines and weapon effects; no overlap.
-- **[Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human)**, **[Zenox](Refreshed-Ship-Textures-Zenox)**, **[Mortalen](Refreshed-Ship-Textures-Mortalen)** and **[Ackdarian](Refreshed-Ship-Textures-Ackdarian):** each race is its own mod; use any mix.
+- **[Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human)**, **[Zenox](Refreshed-Ship-Textures-Zenox)**, **[Mortalen](Refreshed-Ship-Textures-Mortalen)**, **[Ackdarian](Refreshed-Ship-Textures-Ackdarian)** and **[Teekan](Refreshed-Ship-Textures-Teekan):** each race is its own mod; use any mix.
 - Mods that replace Dhayut ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history

@@ -2,8 +2,8 @@
 
 ## At a glance
 
-- **Current version:** 1.0.0
-- **Steam Workshop:** Refreshed Ship Textures: Teekan
+- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Teekan-v1.0.0)
+- **Steam Workshop:** [Refreshed Ship Textures: Teekan](https://steamcommunity.com/sharedfiles/filedetails/?id=3852757868)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
 - **Where you see it:** every Teekan ship, fighter, drone and station, in the system view and up close.
@@ -72,5 +72,5 @@ Freighters, liner, refueler, explorer, mining ship, constructor and Prospector (
 
 ## Version history
 
-**1.0.0**
+**[1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Teekan-v1.0.0) (2026-12-07)**
 - First release: every Teekan ship and station retextured.

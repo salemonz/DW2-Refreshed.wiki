@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.9.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.9.1)
+- **Current version:** [1.10.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.10.0)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -213,6 +213,9 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.10.0 (2026-12-09)**
+- Clouds up close: medium-thick cloud now shows rounded cumulus tops lit from the sun's side (the densest storm masses and cloud under anvils stay smooth), with finer, more fibrous edges, fading in only as you zoom in (planets seen whole look as before). Up to about 1 ms per frame with a planet filling the screen.
 
 **1.9.1 (2026-12-02)**
 - Smoother first look at new planets: the one-time preparation of a planet's terrain map no longer stalls the game while it waits for the graphics card. That frame used to take about five times as long as usual, enough to feel as a stutter when zooming out over planets seen for the first time; it now takes about twice as long, and the map arrives half a second later.

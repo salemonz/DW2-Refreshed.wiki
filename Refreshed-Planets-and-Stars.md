@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.10.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.10.0)
+- **Current version:** [1.11.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.11.0)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -31,7 +31,7 @@ The base game (left) and Refreshed (right), same planet, same view:
 - **City lights driven by population.** Pinpricks about a pixel wide at any zoom that build into glowing cities, with hubs, winding roads and towns along them, faint outskirts and dark regions left even on crowded worlds. Cities start in the climate their people prefer (cold-loving peoples in the cooler high latitudes, heat-loving ones near the equator) and spread out from there; hubs light first as a world fills up, and lights go out when it empties. Every people has its own lamp colors and way of building (hive mounds, planned grids, webs, coastal strips, scattered villages or a few great cities), and every planet its own layout. Every people living on a world lights its own cities at its own population, so mixed worlds show several kinds of cities side by side; water peoples live at their own depths (Wekkarus out on the deep sea floor, Ackdarians on the shelves and coasts, Quameno along coasts and rivers). Lights keep off lakes and lava.
 - **Auroras** around the poles on the night side, colored by each world's air, brighter around active stars. Brightness, size, height and how many worlds have them are all adjustable.
 - **Bombardment leaves scars.** Fires spread after each strike and die down within months; charred land stays until the planet is repaired.
-- **Gas giants and rings.** Many belts and zones with sheared edges, blue-green ice giants, brown dwarfs glowing through their clouds, and Saturn-, Jupiter- or Uranus-like rings shadowed by their planet.
+- **Gas giants and rings.** Many belts and zones in rich colors, with weather that rolls into eddies along their edges, hazy Saturn-like and ice giants, brown dwarfs glowing through their clouds, and Saturn-, Jupiter- or Uranus-like rings shadowed by their planet.
 - **Ice worlds** look like snowball planets: wind-blown snow, exposed rock on the ranges, small frozen lakes and blowing snow. Ice caps have crisp margins and drifting floes.
 - **Other worlds:** Io-like sulphur worlds, cratered moons with ray systems and dark and light patches, and icy moons with belts of parallel ridges and fractures like Saturn's moon Enceladus.
 
@@ -151,7 +151,7 @@ Every on/off switch falls back to the game's own look when you turn it off.
 | Realistic planet clouds | On or off | On | Clouds close to the ground, with storm systems, thunderstorms with lightning (most on ocean worlds), volcanic ash plumes over lava worlds, slow drifting motion and matching cloud shadows. |
 | Cloud cover | None, Clearer, Normal, Heavy | Normal | How cloudy planets are. None: no clouds at all (and no lightning). Needs realistic planet clouds. |
 | Weather | Calm, Some Storms, Full Weather | Full Weather | How stormy planets are. Full Weather: storm systems with lightning, thunderstorms that build their own towering clouds, and fuller cloud on wet worlds, so night sides keep some city lights under cloud. Some Storms: the same storms and lightning with clearer skies between them. Calm: clear skies, few storms and only rare lightning. Needs realistic planet clouds. |
-| Realistic gas giants | On or off | On | Gas giants with many belts and zones, jets that shear the band edges into curls and soft mottled poles; ice giants as smooth blue-green haze; brown dwarfs glowing through their clouds. Each planet keeps its own colors. |
+| Realistic gas giants | On or off | On | Gas giants with many belts and zones in five shades of their palette, weather that rolls into eddies along the band edges, haze on Saturn-like worlds and soft mottled poles; ice giants as smooth blue-green haze; brown dwarfs glowing through their clouds. Each planet keeps its own colors. |
 | Realistic planet rings | On or off | On | Saturn-like bright rings with gaps and fine ringlets, thin dusty Jupiter-like rings, or a few dark Uranus-like ringlets; lit by the sun and shadowed by the planet. |
 
 ### Planet art
@@ -213,6 +213,9 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.11.0 (2026-12-09)**
+- Gas giants: the weather now rolls into eddies and curls along the band edges instead of smearing, strongly in stormy stretches and gently in calm ones; each giant's bands take their colors from five shades of its palette, so neighboring bands differ in hue too; Saturn-like and ice giants sit under a haze that softens their contrast and detail (Uranus-like worlds with a brighter haze over one pole); saturation varies gently across the disc; and a few giants get sharp agate-like bands with thin bright rims. Belts are deeper and richer against the pale zones (rust, amber, cobalt, teal), so giants are no longer mostly white and cream, and the zones carry darker swirls. About 0.25 ms per frame with a giant filling most of the screen.
 
 **1.10.0 (2026-12-09)**
 - Clouds up close: medium-thick cloud now shows rounded cumulus tops lit from the sun's side (the densest storm masses and cloud under anvils stay smooth), with finer, more fibrous edges, fading in only as you zoom in (planets seen whole look as before). Up to about 1 ms per frame with a planet filling the screen.

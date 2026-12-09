@@ -1,0 +1,75 @@
+**Every Quameno ship and station retextured: porcelain hulls, glass full of drifting light, dark domes with glowing canals.**
+
+## At a glance
+
+- **Current version:** 1.0.0
+- **Steam Workshop:** Refreshed Ship Textures: Quameno
+- **What it touches:** visual only. Nothing changes gameplay.
+- **Saves:** safe to add to or remove from a game in progress.
+- **Where you see it:** every Quameno ship, fighter, drone and station, in the system view and up close. Securan ships use the Quameno textures in the base game, so they get this look too.
+- **Requires:** nothing beyond the game. Tested with Distant Worlds 2 version 1.3.8.8. No Steam? Install it from the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases)'s Browse Mod Catalog.
+
+Yes, GenAI is used in my workflow.
+
+## What it does
+
+The base game's Quameno ships are pearl-white hulls with an oily rainbow sheen, soft camouflage blotches, near-black panels, big orange honeycomb domes and rows of orange portholes. The Quameno are tall, graceful amphibians, the most peaceful race in the galaxy, who build around great glass domes. This mod keeps the Quameno hull designs and rebuilds their surfaces as "lagoon light": a calm porcelain hull, with the light held inside glass, the way light sits in shallow water.
+
+![A Quameno battleship in the base game and with this mod](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-quameno/compare.jpg)
+
+## Warships
+
+Escort, frigate, destroyer, cruiser, battleship, carrier and the troop transports:
+
+- **Porcelain hull.** A pale, smooth porcelain in place of the oily rainbow pearl.
+- **Living glass.** The base game's navy panels become deep indigo glass. Inside it, small points of blue-violet light crowd along faint drifting lines, like plankton in a current, with a soft haze that carries them at a distance. Each panel has a lit rim.
+- **Windows.** The big round orange portholes become fine rows of small lit windows along the saucer rims and window slots, sized for the people inside, lit in runs.
+- **No orange.** Small lights and trim are blue-violet.
+
+![Warships, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-quameno/warships.jpg)
+
+## Civilian ships
+
+Freighters, liner, refueler, explorer, mining ship, constructor and colony ship carry the same porcelain and living glass, with the same rows of small windows in place of the portholes.
+
+![Civilian ships, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-quameno/civilians.jpg)
+
+## Domes
+
+- **Dark glass with glowing canals.** Every dome (shared by every Quameno ship and station) becomes clear dark glass with blue-violet canals running down from a lit crown and glowing rings, instead of the orange honeycomb.
+- **The decks inside** show through the glass, lit a cool white.
+
+## Stations
+
+Space port, star base, star citadel, mining station and research station:
+
+- **Plain dark glass.** The glass bands on the stations are dark, so the saucers read as stacked rings.
+- **Soft tiers.** Tops in pale porcelain, walls in a cooler gray-blue, undersides in slate, with panel seams following each saucer.
+- **Windows.** Rows of small lit windows fill the window slots; the long porthole bands around the saucer rims become thin segmented light stripes.
+
+![Stations, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-quameno/stations.jpg)
+
+## Turrets, engines, fighters
+
+- **Turrets, launchers, engines and fittings** (shared by every Quameno ship) get the same porcelain and glass; the shield generators' orange hex turns blue-violet.
+- **Fighters and drones** match the fleet.
+
+## Lights
+
+- **On the shadow side** the hull goes dark and the light lives in the glass, the domes and the window rows.
+
+![Ships from the shadow side, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-quameno/shadow-side.jpg)
+
+## Compatibility
+
+- **[Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework):** the indigo glass takes each empire's color; the porcelain, windows and domes stay. The paint maps ship with this mod; the framework finds them on its own. Pick "Original" there to keep the indigo. Its **Ship Painter** (3.1 or later) paints these ships in colors you choose: main (the glass) and secondary (the porcelain hull).
+- **[Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes):** its Quameno colors repaint the old textures and domes, so they're grayed out while this mod is installed.
+- **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
+- **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines, weapon effects, shields and docking lanes; no overlap.
+- **[Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human)**, **[Zenox](Refreshed-Ship-Textures-Zenox)**, **[Dhayut](Refreshed-Ship-Textures-Dhayut)**, **[Mortalen](Refreshed-Ship-Textures-Mortalen)**, **[Ackdarian](Refreshed-Ship-Textures-Ackdarian)** and **[Teekan](Refreshed-Ship-Textures-Teekan):** each race is its own mod; use any mix.
+- Mods that replace Quameno ship textures or models conflict with this one: the one loaded last wins.
+
+## Version history
+
+**1.0.0**
+- First release: every Quameno ship and station retextured.

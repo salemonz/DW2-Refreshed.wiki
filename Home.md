@@ -22,6 +22,7 @@ The **Refreshed** mods give *Distant Worlds 2* a new look and clearer informatio
 | [Refreshed Ship Textures: Mortalen](Refreshed-Ship-Textures-Mortalen) | Every Mortalen ship and station retextured: dark armor, red heraldry, and banners of the tribes. | [1.0.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Mortalen-v1.0.3) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849963484) |
 | [Refreshed Ship Textures: Ackdarian](Refreshed-Ship-Textures-Ackdarian) | Every Ackdarian ship and station retextured: pearl and kelp, etched lines that glow like sea foam. | [1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Ackdarian-v1.0.1) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850730160) |
 | [Refreshed Ship Textures: Teekan](Refreshed-Ship-Textures-Teekan) | Every Teekan ship and station retextured: salvaged plating, rugs on the decks, a traveling market in space. | [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Teekan-v1.0.0) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3852757868) |
+| [Refreshed Ship Textures: Quameno](Refreshed-Ship-Textures-Quameno) | Every Quameno ship and station retextured: porcelain hulls, glass full of drifting light, dark domes with glowing canals. | [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Quameno-v1.0.0) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3853366136) |
 
 ### Galaxy, systems and planets
 

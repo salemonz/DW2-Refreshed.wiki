@@ -2,8 +2,8 @@
 
 ## At a glance
 
-- **Current version:** 1.0.0
-- **Steam Workshop:** Refreshed Ship Textures: Quameno
+- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Quameno-v1.0.0)
+- **Steam Workshop:** [Refreshed Ship Textures: Quameno](https://steamcommunity.com/sharedfiles/filedetails/?id=3853366136)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
 - **Where you see it:** every Quameno ship, fighter, drone and station, in the system view and up close. Securan ships use the Quameno textures in the base game, so they get this look too.
@@ -71,5 +71,5 @@ Space port, star base, star citadel, mining station and research station:
 
 ## Version history
 
-**1.0.0**
+**[1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Quameno-v1.0.0) (2026-12-09)**
 - First release: every Quameno ship and station retextured.

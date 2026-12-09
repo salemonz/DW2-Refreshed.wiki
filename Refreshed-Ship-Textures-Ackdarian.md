@@ -70,7 +70,7 @@ Civilian ships keep the pearl plating and the etched lines, but each role has it
 - **[Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes):** its Ackdarian colors repaint the old textures, so they're grayed out while this mod is installed.
 - **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines, weapon effects and docking lanes; no overlap.
-- **[Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human)**, **[Zenox](Refreshed-Ship-Textures-Zenox)**, **[Dhayut](Refreshed-Ship-Textures-Dhayut)**, **[Mortalen](Refreshed-Ship-Textures-Mortalen)** and **[Teekan](Refreshed-Ship-Textures-Teekan):** each race is its own mod; use any mix.
+- **[Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human)**, **[Zenox](Refreshed-Ship-Textures-Zenox)**, **[Dhayut](Refreshed-Ship-Textures-Dhayut)**, **[Mortalen](Refreshed-Ship-Textures-Mortalen)**, **[Teekan](Refreshed-Ship-Textures-Teekan)** and **[Quameno](Refreshed-Ship-Textures-Quameno):** each race is its own mod; use any mix.
 - Mods that replace Ackdarian ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history

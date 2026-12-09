@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.34](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.34)
+- **Current version:** [1.0.35](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.35)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -75,7 +75,7 @@ Every comparison below is the same scene with the mod off (left) and on (right).
 - **Every race has its own rhythm:**
   - **Shakturi:** one heartbeat for the whole race. Every Shakturi ship and station in view swells twice and rests, all together.
   - **Ikkuro:** a sonar ping, a ring of light spreading out from the middle of the ship every few seconds.
-  - **Quameno:** a slow wave of light drifting from bow to stern.
+  - **Quameno:** lagoon light. Every light rests at a faint cool white, and a slow glow drifting from bow to stern tints it blue-violet as it passes, like light moving through water. Battleships, carriers and cruisers carry a red warning light on top that breathes slowly in and out, never blinking, for the most peaceful race in the galaxy. Civilian ships show steady navigation lights (a white masthead and stern light, red and green sidelights), and refuelers a red masthead. Stations glow the same cool white, with breathing red warning lights on their highest and outermost points, and their docking lanes stay violet. The Securan fly Quameno ships, so theirs match. Made to match [Refreshed Ship Textures: Quameno](Refreshed-Ship-Textures-Quameno).
   - **Zenox:** calm light from within, never flashing. Steady pale aqua-white lights with a faint, slow ripple from bow to stern; rose and pale green wingtip lights on the outer engine spikes or side fins; rose warning lights on fin and spire tips that slowly breathe in and out. Stations add steady side markers and cool white work lights by their docking bays (amber on mining stations), and their docking lanes are pale aqua with a cool white pulse gliding along them. Made to match [Refreshed Ship Textures: Zenox](Refreshed-Ship-Textures-Zenox), whose painted light fittings these lights sit on.
   - **Boskara:** running dark, with only the odd slow glow, like eyes in the dark.
   - **Teekan:** salvaged fixtures, every lamp taken off something else, on uneven timing with a light or two that sputters like bad wiring. Warships carry one warm white, the navy having at least standardized its lamps, with a red warning light on top that catches like a bad contact each time it comes on. Civilian ships show proper navigation lights (a white masthead and stern light, red and green sidelights) that burn steady and now and then sputter, and every other light is a mismatched bulb: sodium, warm white, cool white or amber, different on every ship, like the strings of bulbs painted on their hulls. Refuelers keep a steady red masthead, the one light they keep in good repair, and mining ships and constructors carry an amber work beacon that now and then misses a beat. Spaceports are lit warm white and the mining and research stations wear the mismatched bulbs, with red warning lights on their highest and outermost points. Docking lanes are edged with mismatched bulbs, with a warm comet chasing along them. Made to match [Refreshed Ship Textures: Teekan](Refreshed-Ship-Textures-Teekan).
@@ -202,6 +202,9 @@ With shield shimmer off, shots still stop at the shield as long as any weapon lo
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**[1.0.35](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.35) (2026-12-09)**
+- Quameno running lights match [Refreshed Ship Textures: Quameno](Refreshed-Ship-Textures-Quameno): a faint cool white with a blue-violet glow drifting from bow to stern, slowly breathing red warnings on large warships and stations, and navigation lights on civilian ships. The Securan, who fly Quameno ships, match too.
 
 **[1.0.34](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.34) (2026-12-08)**
 - Teekan running lights match [Refreshed Ship Textures: Teekan](Refreshed-Ship-Textures-Teekan): salvaged fixtures, warm white on warships with a red warning that catches like a bad contact, navigation lights and mismatched bulbs on civilian ships, an amber work beacon on mining ships and constructors, red warnings on stations, and docking lanes edged with mismatched bulbs.

@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Ackdarian-v1.0.1)
+- **Current version:** [1.1.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Ackdarian-v1.1.0)
 - **Steam Workshop:** [Refreshed Ship Textures: Ackdarian](https://steamcommunity.com/sharedfiles/filedetails/?id=3850730160)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -76,6 +76,11 @@ Civilian ships keep the pearl plating and the etched lines, but each role has it
 - Mods that replace Ackdarian ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history
+
+**1.1.0 (2026-12-10)**
+- The steady lights now cast soft pools of light on the hull around them: the warships' sea-foam markers and the civilian ships' warm work lights, which light where the work is. Lights that flash or rotate cast none.
+- Warships carry a few small, repaired-over battle scars on the forward and side hull, and a faint heat tint near the engines. A well-kept fleet, so they stay subtle.
+- Empire colors and the Ship Painter leave the new scars unpainted.
 
 **[1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Ackdarian-v1.0.1) (2026-12-05)**
 - Ready for the Ship Painter in Refreshed Shipset Color Framework 3.1: paint your Ackdarian ships in your own main, secondary, accent and trim light colors. The paint masks are updated to the format it reads, so the colors show at every zoom.

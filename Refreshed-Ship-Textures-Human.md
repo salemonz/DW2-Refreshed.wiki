@@ -64,7 +64,8 @@ The base game lights weapon brackets, trim and hangars in the same bright cyan, 
 - **Civilian ships** carry more light: cargo floodlights, walkway lights between container stacks, lit accommodation.
 - **Stations** light their docks and work zones, and carry marker lights at their corners and highest points, red on the outer extremities. They're painted into the texture, so they're subtle from far away.
 - Every lamp sits on a real fitting, and the fitting's lit half faces the light it throws.
-- The battleship, carrier, cruiser, Pioneer and liner carry a mount for a forward masthead light on the deck ahead of the tower, as real ships of that size do; Refreshed Visual Effects lights it in a coming update.
+- The battleship, carrier, cruiser, Pioneer and liner carry a mount for a forward masthead light on the deck ahead of the tower, as real ships of that size do; Refreshed Visual Effects (1.0.37 or later) lights it.
+- The steady navigation lights (masthead and stern) throw a soft pool of light on the deck, mast and tower around them, only in the direction each light shines. Blinking lights get none.
 
 ![Ships and a station from the shadow side, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures/shadow-side.jpg)
 

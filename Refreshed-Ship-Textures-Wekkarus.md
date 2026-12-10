@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Wekkarus-v1.0.1)
+- **Current version:** [1.0.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Wekkarus-v1.0.2)
 - **Steam Workshop:** [Refreshed Ship Textures: Wekkarus](https://steamcommunity.com/sharedfiles/filedetails/?id=3853666120)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -67,6 +67,10 @@ Space port, star base, star citadel, mining station and research station:
 - Mods that replace Wekkarus ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history
+
+**1.0.2 (2026-12-10)**
+- The steady aqua lights now cast a soft pool of light on the shell around them, like light in deep water.
+- Warships carry a few battle scars (scorch marks with a short gouge) and a faint heat tint near the engines. Empire colors and the Ship Painter leave the marks unpainted.
 
 **[1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Wekkarus-v1.0.1) (2026-12-09)**
 - With Refreshed Shipset Color Framework 3.1.2 or later, colors from the Ship Painter or your empire color look like paint on the metal hull instead of colored chrome.

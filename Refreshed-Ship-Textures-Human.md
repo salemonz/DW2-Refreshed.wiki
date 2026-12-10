@@ -53,7 +53,7 @@ All five Human stations, at 8K for sharp detail up close: small, medium and larg
 
 The base game lights weapon brackets, trim and hangars in the same bright cyan, so a ship in shadow is a cluster of cyan blotches. This mod gives each kind of light its own job:
 
-- **Windows** glow warm, set in proper window bands on the hull's crew decks. The bridge stands out.
+- **Windows** glow warm: small framed window panels on the hull's crew decks, each holding rows of rectangular windows in bays of four, two decks where the hull has room. A deck window is about a third the height of the bridge band, so the bridge stands out.
 - **Hangars** show a dim warm interior, a white landing line and amber guide lights.
 - **Weapon mounts** stay dark: no ship would light up its own targets.
 - **Engines** keep their glow.
@@ -64,6 +64,7 @@ The base game lights weapon brackets, trim and hangars in the same bright cyan, 
 - **Civilian ships** carry more light: cargo floodlights, walkway lights between container stacks, lit accommodation.
 - **Stations** light their docks and work zones, and carry marker lights at their corners and highest points, red on the outer extremities. They're painted into the texture, so they're subtle from far away.
 - Every lamp sits on a real fitting, and the fitting's lit half faces the light it throws.
+- The battleship, carrier, cruiser, Pioneer and liner carry a mount for a forward masthead light on the deck ahead of the tower, as real ships of that size do; Refreshed Visual Effects lights it in a coming update.
 
 ![Ships and a station from the shadow side, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures/shadow-side.jpg)
 

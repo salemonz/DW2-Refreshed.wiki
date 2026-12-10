@@ -24,6 +24,7 @@ Gunship, frigate, destroyer, cruiser, battleship, carrier and both troop transpo
 - **Desert camouflage.** The outer armor plating is tan with soft dark-brown blotches. Panels the base game painted brown stay a shade darker, so the hull keeps its two-tone panel rhythm under the camouflage.
 - **A dark frame.** Recesses, spars, joints and the old blue trim are near-black metal. The inner, enclosed parts of each hull are plain dark umber, so the camouflaged outer plating stands out against a dark core.
 - **Clean lines.** Every panel edge follows the base game's own panel layout. The smeared blue and stains of the original textures are gone.
+- **Battle-worn.** Grime packs the crevices, panel edges are scorched in uneven stretches and carbon runs along the seams. The wear repeats wherever a texture part repeats, since Dhayut ships share their textures. Painted colors leave the worn spots alone.
 - **Small orange lights.** Windows are rows of small orange panes, the big flank bays dim warm interiors, and sparse orange accent lights sit in the dark structure.
 - **Turrets, engines and other components** (shared by every Dhayut ship) wear the same camouflage and dark frame.
 
@@ -31,7 +32,7 @@ Gunship, frigate, destroyer, cruiser, battleship, carrier and both troop transpo
 
 ## Civilian ships
 
-Dhayut civilian ships are built from the same parts as their warships and share their textures: freighters, liner, refueler, explorer, mining ship, constructor and the Subjugator. With [Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework) installed they wear their own paler version of the camouflage; without it they share the warships' look.
+Dhayut civilian ships are built from the same parts as their warships and share their textures: freighters, liner, refueler, explorer, mining ship, constructor and the Subjugator. With [Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework) installed they wear their own paler version of the camouflage; without it they share the warships' look. Their wear is lighter: desert dust in the crevices and scuffed panel edges.
 
 ![Civilian ships, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-dhayut/civilians.jpg)
 

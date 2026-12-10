@@ -27,6 +27,7 @@ Escort, frigate, destroyer, cruiser, battleship, carrier and both troop transpor
 - **Dorsal ribs** glow a dim teal over a dark recess, instead of bright cyan bars.
 - **Engine spikes** (shared by every Zenox ship): dark alloy with a bronze heat tint at the root, a teal energy channel running toward the tip, and pale edge inlays. A glowing triangular port marks where each exhaust plume starts.
 - **Weapon pedestals** are dark crystal blocks instead of flat cyan cubes.
+- **Battle scars.** A few clean scorch marks with short gouges on the ivory, and a faint heat tint near the engines. Never on the crystal or the windows.
 
 ![Warships, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-zenox/warships.jpg)
 

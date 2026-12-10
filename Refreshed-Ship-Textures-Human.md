@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.0.5)
+- **Current version:** [1.1.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.1.0)
 - **Steam Workshop:** [Refreshed Ship Textures: Human](https://steamcommunity.com/sharedfiles/filedetails/?id=3848728443)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -82,6 +82,10 @@ Ambient occlusion is baked from each model: recesses, joints and the gaps betwee
 - Mods that replace Human ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history
+
+**1.1.0 (2026-12-10)**
+- New windows on every Human ship and station: small framed window panels with a raised rim, holding rows of rectangular windows in bays of four, two decks where the hull has room. Windows are now about a third of their old size, so a deck window no longer matches the bridge. Floodlights, hangars, bridge bands and marker lights are unchanged.
+- Light mounts for a forward masthead light on the battleship, carrier, cruiser, Pioneer and liner: a small lamp housing on the forward deck, for Refreshed Visual Effects to light in a coming update.
 
 **1.0.5 (2026-12-05)**
 - Ready for the Ship Painter in Refreshed Shipset Color Framework 3.1: paint your Human ships in your own main, secondary and accent colors. The paint masks are updated to the format it reads, so the colors show at every zoom, and weathered plating keeps its grime and wear under any paint.

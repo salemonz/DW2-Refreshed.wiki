@@ -32,6 +32,8 @@ Escort, frigate, destroyer, cruiser, battleship, carrier and the troop transport
 
 Freighters, liner, refueler, explorer, mining ship, constructor and colony ship carry the same porcelain and living glass, with the same rows of small windows in place of the portholes.
 
+- **Working wear.** Ships that work show it: grime in the creases, porcelain chipped along the edges down to the darker metal, thin docking scrapes along the sides and soot round the engines. The mining ship and constructor are the most worn, then the freighters and the refueler; the explorer and colony ship lightly; the liner stays clean. The glass and the lights are never marked.
+
 ![Civilian ships, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-quameno/civilians.jpg)
 
 ## Domes

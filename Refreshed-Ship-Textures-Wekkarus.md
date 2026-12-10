@@ -57,7 +57,7 @@ Space port, star base, star citadel, mining station and research station:
 
 ## Compatibility
 
-- **[Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework):** the red enamel takes each empire's color; the blue shell stays. The paint maps ship with this mod; the framework finds them on its own. Pick "Original" there to keep the red. Its **Ship Painter** (3.1 or later) paints these ships in colors you choose: main (the shell), secondary (the dark joints), accent (the enamel) and trim lights (the glow lines). The station windows and hangar lights stay as they are.
+- **[Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework):** the red enamel takes each empire's color; the blue shell stays. The paint maps ship with this mod; the framework finds them on its own. Pick "Original" there to keep the red. Its **Ship Painter** (3.1 or later) paints these ships in colors you choose: main (the shell), secondary (the dark joints), accent (the enamel) and trim lights (the glow lines). From framework 3.1.2 with this pack's 1.0.1, the painted parts look like paint rather than colored chrome; the unpainted parts keep their metal finish. The station windows and hangar lights stay as they are.
 - **[Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes):** its Wekkarus colors repaint the old textures, so they're grayed out while this mod is installed.
 - **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines, weapon effects, shields and docking lanes; no overlap.

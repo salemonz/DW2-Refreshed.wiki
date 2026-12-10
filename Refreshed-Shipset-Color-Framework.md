@@ -55,7 +55,7 @@ On races with a [Refreshed Ship Textures](#compatibility) pack (Human, Zenox, Dh
 
 ![The Ship Painter](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-painter.jpg)
 
-- **Four colors:** **Main** (the main hull paint), **Secondary** (the second paint tone), **Accent** (trim and markings) and **Trim Lights** (the decorative lit lines; windows, hangars, engines and running lights keep their own colors). A race shows only the colors its pack offers: Human has no Trim Lights.
+- **Four colors:** **Main** (the main hull paint), **Secondary** (the second paint tone), **Accent** (trim and markings) and **Trim Lights** (the decorative lit lines; windows, hangars, engines and running lights keep their own colors). A race shows only the colors its pack offers: Human has no Trim Lights. Wekkarus hulls are bare metal; from 3.1.2 (with its pack's 1.0.1) the painted parts look like paint rather than colored chrome, and the unpainted parts keep their metal finish.
 - **Pick a color:** select a color on the right, then click one of the 24 swatches, or **Empire Color 1** or **Empire Color 2** to make it follow your empire's colors (it changes with your flag). Each color has a strength slider, from the pack's own look (0%) to the full new color. Trim Lights also have a brightness slider; at 0 they go dark.
 - **Preview any hull:** click a hull on the left. Nothing in the galaxy changes until you apply.
 - **Apply:** to **All ships**, or only to **Warships**, **Civilian**, **Stations** or **Fighters**, so each group can wear its own color set. Troop transports count as warships; explorers, construction ships and tankers as civilian; defensive bases, mining and research stations as stations.

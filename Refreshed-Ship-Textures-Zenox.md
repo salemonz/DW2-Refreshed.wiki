@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.4](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.4)
+- **Current version:** [1.0.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.5)
 - **Steam Workshop:** [Refreshed Ship Textures: Zenox](https://steamcommunity.com/sharedfiles/filedetails/?id=3849264431)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -75,6 +75,9 @@ The Zenox light their ships from within, not with lamps on the hull:
 - **Known:** the long-haul freighter's three engine-root blocks render plain white. That's a flaw in the base game's model (no material on those parts), not this mod.
 
 ## Version history
+
+**1.0.5 (2026-12-10)**
+- Warships carry a few battle scars on the ivory hull: scorch marks with a short gouge, and a faint heat tint near the engines. Empire colors and the Ship Painter leave the marks unpainted.
 
 **1.0.4 (2026-12-05)**
 - Ready for the Ship Painter in Refreshed Shipset Color Framework 3.1: paint your Zenox ships in your own main, secondary, accent and trim light colors. The paint masks are updated to the format it reads, so the colors show at every zoom.

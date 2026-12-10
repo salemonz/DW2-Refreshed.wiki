@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.36](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.36)
+- **Current version:** [1.0.37](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.37)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -71,7 +71,7 @@ Every comparison below is the same scene with the mod off (left) and on (right).
 
 **Running lights** (EVE Online inspired). Soft glows in place of solid dots, each race with its own lighting language. They fade away at distance.
 
-- **Human ships carry navigation lights, as at sea.** Green to starboard and red to port (a Human tradition: other races' sidelights are their own color on both sides), white on the tower and at the stern, all steady, while the yellow hull markers strobe. Like a real ship's, the sidelights show only from ahead and their own side, the stern light only from behind, and the tower lights only from ahead and the sides. Refuelers carry a red light for their dangerous cargo, and red warning lights on station spires blink slowly, once every four seconds.
+- **Human ships carry navigation lights, as at sea.** Green to starboard and red to port (a Human tradition: other races' sidelights are their own color on both sides), white on the tower and at the stern, all steady, while the yellow hull markers strobe. Like a real ship's, the sidelights show only from ahead and their own side, the stern light only from behind, and the tower lights only from ahead and the sides. Battleships, carriers, cruisers, Pioneers and passenger liners also carry a second, lower masthead light forward, as real ships over about 50 meters do, on the deck lamp fitting [Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human) paints there. Refuelers carry a red light for their dangerous cargo, and red warning lights on station spires blink slowly, once every four seconds.
 - **Every race has its own rhythm:**
   - **Shakturi:** one heartbeat for the whole race. Every Shakturi ship and station in view swells twice and rests, all together.
   - **Ikkuro:** a sonar ping, a ring of light spreading out from the middle of the ship every few seconds.
@@ -203,6 +203,9 @@ With shield shimmer off, shots still stop at the shield as long as any weapon lo
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**[1.0.37](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.37) (2026-12-10)**
+- Human battleships, carriers, cruisers, Pioneers and passenger liners carry a second, lower masthead light forward: a steady white seen from ahead and the sides, on the deck lamp fitting [Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human) paints there.
 
 **[1.0.36](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.36) (2026-12-09)**
 - Wekkarus running lights match [Refreshed Ship Textures: Wekkarus](Refreshed-Ship-Textures-Wekkarus): steady, dim pale aqua-white lights, a red lure swelling at the bow of warships, slowly breathing red warnings on large warships and stations, and aqua docking lanes with a slow cool-white swell.

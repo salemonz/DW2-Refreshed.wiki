@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Dhayut-v1.0.2)
+- **Current version:** [1.0.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Dhayut-v1.0.3)
 - **Steam Workshop:** [Refreshed Ship Textures: Dhayut](https://steamcommunity.com/sharedfiles/filedetails/?id=3849471427)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -61,6 +61,9 @@ All five stations (small, medium and large spaceport, mining station, research s
 - Mods that replace Dhayut ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history
+
+**1.0.3 (2026-12-10)**
+- Battle-worn warships: grime in the crevices, scorched panel edges and carbon along the seams. Civilian ships with Refreshed Shipset Color Framework get lighter desert dust and scuffed edges. Painted colors leave the worn spots alone.
 
 **1.0.2 (2026-12-05)**
 - Ready for the Ship Painter in Refreshed Shipset Color Framework 3.1: paint your Dhayut ships in your own main, secondary, accent and trim light colors. The paint masks are updated to the format it reads, so the colors show at every zoom.

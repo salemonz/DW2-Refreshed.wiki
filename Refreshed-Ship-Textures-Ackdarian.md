@@ -25,6 +25,7 @@ Gunship, frigate, destroyer, cruiser, battleship, carrier and the troop transpor
 - **Etched lines.** The base game's panel lines become clean grooves cut into the hull, each with a faint sea-foam glow at the bottom. Where kelp meets pearl, a thin gold inlay runs along the edge.
 - **Pebbled plating.** The base game's regular brick tiles become rounded, pebble-like armor. The rest of the paneling is kept, including the dark square panel clusters, and darker inset plates break up the big pale faces.
 - **Champagne marks.** The base game's orange status marks and hazard chevrons turn a soft champagne.
+- **Battle scars, lightly.** A few small, repaired-over scars on the forward and side hull, each a scorch mark with a short gouge, and a faint heat tint near the engines. A well-kept fleet, so they stay subtle.
 
 ![Warships, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-ackdarian/warships.jpg)
 
@@ -60,13 +61,14 @@ Civilian ships keep the pearl plating and the etched lines, but each role has it
 
 - **Sea foam instead of cyan.** Every glow keeps the base game's shape and falloff, in a softer sea-foam color.
 - **No blooming blocks.** Large lit panels are toned down so nothing blooms to white in sun, and the pale pearl is kept below glare level.
+- **Light pools.** The steady lights of [Refreshed Visual Effects](Refreshed-Visual-Effects) cast a soft pool of light on the hull around them: sea foam round the warships' markers, warm work light round the civilian ships' lamps, lighting where the work is. Lights that flash or rotate cast none.
 - **Engines** keep their glow.
 
 ![Ships from the shadow side, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-ackdarian/shadow-side.jpg)
 
 ## Compatibility
 
-- **[Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework):** the kelp on warships, stations, fighters and drones, and each civilian role's paint, take each empire's color; the pearl, the gold and the lights stay. The paint maps ship with this mod; the framework finds them on its own. Pick "Original" there to keep the kelp green. This mod also ships the four-channel masks for the framework's upcoming Ship Painter (main, secondary, accent, trim lights). Its [Ship Painter](Refreshed-Shipset-Color-Framework#ship-painter) (3.1 or later) paints these ships in colors you choose: main, secondary, accent and trim lights, for all ships or per group (Warships, Civilian, Stations, Fighters). It needs this pack's version 1.0.1 or later.
+- **[Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework):** the kelp on warships, stations, fighters and drones, and each civilian role's paint, take each empire's color; the pearl, the gold, the lights and the battle scars stay. The paint maps ship with this mod; the framework finds them on its own. Pick "Original" there to keep the kelp green. This mod also ships the four-channel masks for the framework's upcoming Ship Painter (main, secondary, accent, trim lights). Its [Ship Painter](Refreshed-Shipset-Color-Framework#ship-painter) (3.1 or later) paints these ships in colors you choose: main, secondary, accent and trim lights, for all ships or per group (Warships, Civilian, Stations, Fighters). It needs this pack's version 1.0.1 or later.
 - **[Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes):** its Ackdarian colors repaint the old textures, so they're grayed out while this mod is installed.
 - **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines, weapon effects and docking lanes; no overlap.

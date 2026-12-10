@@ -25,6 +25,7 @@ Escort, frigate, destroyer, cruiser, battleship, carrier and the troop transport
 - **Red enamel.** The base game's gold patches become orange-red enamel. Small ones glow softly like embers.
 - **Joints and recesses** are near-black, so the shell plates stand out.
 - **Glow lines.** The cyan lines along the hull stay, a touch bluer; the orange ones stay orange.
+- **Battle scars.** A few scorch marks with short gouges on the shell, and a faint heat tint near the engines. Never on the enamel or the lights.
 
 ![Warships, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-wekkarus/warships.jpg)
 
@@ -51,6 +52,7 @@ Space port, star base, star citadel, mining station and research station:
 
 ## Lights
 
+- **Light in deep water.** The steady aqua lights of [Refreshed Visual Effects](Refreshed-Visual-Effects) cast a soft pool of light on the shell around them, on ships and stations. The red lure at the bow pulses, so it casts none.
 - **On the shadow side** the shell goes deep blue, and the glow lines, the red embers and the station windows carry the ship.
 
 ![Ships from the shadow side, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-wekkarus/shadow-side.jpg)

@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.1.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.1.0)
+- **Current version:** [1.1.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.1.1)
 - **Steam Workshop:** [Refreshed Ship Textures: Human](https://steamcommunity.com/sharedfiles/filedetails/?id=3848728443)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -83,6 +83,11 @@ Ambient occlusion is baked from each model: recesses, joints and the gaps betwee
 - Mods that replace Human ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history
+
+**1.1.1 (2026-12-10)**
+- The forward masthead light on the battleship, carrier, cruiser, Pioneer and liner now throws a soft pool of light on the deck around its mount, forward and to the sides (it's hidden from astern, like the light).
+- The other steady navigation lights on every Human ship now light their surroundings too: the masthead lights on the tower and mast light the mast and tower top, and the stern light lights the deck around it, each only in the direction it shines. The refueler's red warning light casts a faint red glow.
+- The forward masthead light's mount no longer takes Ship Painter colors on the carrier, Pioneer and liner.
 
 **1.1.0 (2026-12-10)**
 - New windows on every Human ship and station: small framed window panels with a raised rim, holding rows of rectangular windows in bays of four, two decks where the hull has room. Windows are now about a third of their old size, so a deck window no longer matches the bridge. Floodlights, hangars, bridge bands and marker lights are unchanged.

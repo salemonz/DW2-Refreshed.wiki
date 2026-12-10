@@ -19,6 +19,7 @@
 - [Ship Textures: Ackdarian](Refreshed-Ship-Textures-Ackdarian)
 - [Ship Textures: Teekan](Refreshed-Ship-Textures-Teekan)
 - [Ship Textures: Quameno](Refreshed-Ship-Textures-Quameno)
+- [Ship Textures: Wekkarus](Refreshed-Ship-Textures-Wekkarus)
 
 **Galaxy and planets**
 - [Galaxy and Overlays](Refreshed-Galaxy-and-Overlays)

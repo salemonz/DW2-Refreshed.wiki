@@ -2,8 +2,8 @@
 
 ## At a glance
 
-- **Current version:** 1.0.0
-- **Steam Workshop:** Refreshed Ship Textures: Wekkarus
+- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Wekkarus-v1.0.0)
+- **Steam Workshop:** [Refreshed Ship Textures: Wekkarus](https://steamcommunity.com/sharedfiles/filedetails/?id=3853666120)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
 - **Where you see it:** every Wekkarus ship, fighter, drone and station, in the system view and up close.
@@ -66,5 +66,5 @@ Space port, star base, star citadel, mining station and research station:
 
 ## Version history
 
-**1.0.0**
+**[1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Wekkarus-v1.0.0) (2026-12-09)**
 - First release: every Wekkarus ship and station retextured.

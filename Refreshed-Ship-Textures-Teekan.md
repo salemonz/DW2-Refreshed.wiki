@@ -25,6 +25,7 @@ Gunship, frigate, destroyer, cruiser, battleship, carrier and the troop transpor
 - **Borrowed paint.** About one plate in eight still wears the faded livery of the ship it came from (other races' stripes and colors), half painted over with red-brown primer, rust blooming through.
 - **Company paint.** The base game's slate-teal panels become an old company coat in the same teal, faded on top, chipped to rust at the edges, with stencil marks and an ochre clan stripe painted along the panel edges.
 - **Hand-painted labels** and tally marks on some plates.
+- **Battle scars.** A few scorch marks with short gouges on the forward and side hull, soot round the gun mounts and a faint heat tint near the engines. On these patched hulls they read as part of the wear, not as fresh damage.
 - **Windows** are rows of small trapezoid panes in rimmed frames set into the walls, each pane lit at its own level, some runs dark. Roof windows are gone.
 - **Task lamps.** A few warm work lamps light the turret decks, the hangar mouths and the deck in front of the bridge; plain armor stays dark.
 
@@ -63,7 +64,7 @@ Freighters, liner, refueler, explorer, mining ship, constructor and Prospector (
 
 ## Compatibility
 
-- **[Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework):** the company paint (teal on warships and spaceports, sand on civilians and trade stations) takes each empire's color; the rust, salvage, borrowed liveries, rugs and lamps stay. The paint maps ship with this mod; the framework finds them on its own. Pick "Original" there to keep the teal and sand. Its **Ship Painter** (3.1 or later) paints these ships in colors you choose: main (company paint), secondary (primer), accent (clan stripe, labels and tally marks) and trim lights (the bulb strings).
+- **[Refreshed Shipset Color Framework](Refreshed-Shipset-Color-Framework):** the company paint (teal on warships and spaceports, sand on civilians and trade stations) takes each empire's color; the rust, salvage, borrowed liveries, battle scars, rugs and lamps stay. The paint maps ship with this mod; the framework finds them on its own. Pick "Original" there to keep the teal and sand. Its **Ship Painter** (3.1 or later) paints these ships in colors you choose: main (company paint), secondary (primer), accent (clan stripe, labels and tally marks) and trim lights (the bulb strings).
 - **[Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes):** its Teekan colors repaint the old textures, so they're grayed out while this mod is installed.
 - **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines, weapon effects and docking lanes; no overlap.

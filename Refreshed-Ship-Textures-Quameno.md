@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Quameno-v1.0.0)
+- **Current version:** [1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Quameno-v1.0.1)
 - **Steam Workshop:** [Refreshed Ship Textures: Quameno](https://steamcommunity.com/sharedfiles/filedetails/?id=3853366136)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -72,6 +72,9 @@ Space port, star base, star citadel, mining station and research station:
 - Mods that replace Quameno ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history
+
+**1.0.1 (2026-12-10)**
+- Working ships show wear from their trade: grime in the creases, chipped porcelain along the edges, docking scrapes and engine soot. The mining ship and constructor are the most worn, then the freighters and the refueler; the explorer and colony ship lightly; the liner stays clean. The Ship Painter leaves the marks unpainted.
 
 **[1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Quameno-v1.0.0) (2026-12-09)**
 - First release: every Quameno ship and station retextured.

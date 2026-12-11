@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.1.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Flags-v1.1.0)
+- **Current version:** [1.1.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Flags-v1.1.1)
 - **Steam Workshop:** [Refreshed Flags v2](https://steamcommunity.com/sharedfiles/filedetails/?id=3829956114)
 - **What it touches:** flag art and the flag picker. It changes no game data: the flags live in their own folder, and the picker and editor changes are made in code.
 - **Existing saves:** safe to add to a running game. AI flags change only for empires created afterwards.
@@ -96,6 +96,10 @@ Open the DW2 Mod Launcher, select Refreshed Flags v2 in the mod list and open it
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.1.1** (2026-12-11)
+- Faster new-game setup: the game no longer reads every flag's colors again each time it lists the flags (five or more times per setup). Opening the setup and changing pages or flags no longer stutters with this mod's 381 flags.
+- Fixed: a Refugee Fleet start could give your empire the color of the flag you had before, not the one you picked. With Empire Color on "Flag", your empire now always starts in your flag's color.
 
 **1.1.0** (2026-12-05)
 - Change your flag during play from Refreshed Shipset Color Framework's Ship Painter: its "Change flag" button now opens this mod's flag picker, with every playable race's flags grouped. The pick sets your flag and empire color, as in the Game Editor.

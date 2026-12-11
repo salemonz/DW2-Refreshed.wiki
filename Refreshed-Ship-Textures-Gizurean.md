@@ -2,8 +2,8 @@
 
 ## At a glance
 
-- **Current version:** 1.0.0
-- **Steam Workshop:** Refreshed Ship Textures: Gizurean
+- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Gizurean-v1.0.0)
+- **Steam Workshop:** [Refreshed Ship Textures: Gizurean](https://steamcommunity.com/sharedfiles/filedetails/?id=3854593188)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
 - **Where you see it:** every Gizurean ship, fighter, drone and station, in the system view and up close.
@@ -65,5 +65,5 @@ The fighters, bombers and drones use the ship textures, so they match the fleet.
 
 ## Version history
 
-**1.0.0**
+**1.0.0** (2026-12-11)
 - First release: every Gizurean ship and station retextured.

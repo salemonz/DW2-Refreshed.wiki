@@ -59,7 +59,7 @@ The fighters, bombers and drones match the fleet.
 - **[Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes):** its Boskara colors repaint the old textures, so they're grayed out while this mod is installed.
 - **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines, weapon effects, shields and docking lanes; no overlap.
-- **[Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human)**, **[Zenox](Refreshed-Ship-Textures-Zenox)**, **[Dhayut](Refreshed-Ship-Textures-Dhayut)**, **[Mortalen](Refreshed-Ship-Textures-Mortalen)**, **[Ackdarian](Refreshed-Ship-Textures-Ackdarian)**, **[Teekan](Refreshed-Ship-Textures-Teekan)**, **[Quameno](Refreshed-Ship-Textures-Quameno)**, **[Wekkarus](Refreshed-Ship-Textures-Wekkarus)** and **[Atuuk](Refreshed-Ship-Textures-Atuuk):** each race is its own mod; use any mix.
+- **[Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human)**, **[Zenox](Refreshed-Ship-Textures-Zenox)**, **[Dhayut](Refreshed-Ship-Textures-Dhayut)**, **[Mortalen](Refreshed-Ship-Textures-Mortalen)**, **[Ackdarian](Refreshed-Ship-Textures-Ackdarian)**, **[Teekan](Refreshed-Ship-Textures-Teekan)**, **[Quameno](Refreshed-Ship-Textures-Quameno)**, **[Wekkarus](Refreshed-Ship-Textures-Wekkarus)**, **[Atuuk](Refreshed-Ship-Textures-Atuuk)** and **[Gizurean](Refreshed-Ship-Textures-Gizurean):** each race is its own mod; use any mix.
 - Mods that replace Boskara ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history

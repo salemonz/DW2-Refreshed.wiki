@@ -22,6 +22,7 @@
 - [Ship Textures: Wekkarus](Refreshed-Ship-Textures-Wekkarus)
 - [Ship Textures: Atuuk](Refreshed-Ship-Textures-Atuuk)
 - [Ship Textures: Boskara](Refreshed-Ship-Textures-Boskara)
+- [Ship Textures: Gizurean](Refreshed-Ship-Textures-Gizurean)
 
 **Galaxy and planets**
 - [Galaxy and Overlays](Refreshed-Galaxy-and-Overlays)

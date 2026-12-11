@@ -20,6 +20,7 @@
 - [Ship Textures: Teekan](Refreshed-Ship-Textures-Teekan)
 - [Ship Textures: Quameno](Refreshed-Ship-Textures-Quameno)
 - [Ship Textures: Wekkarus](Refreshed-Ship-Textures-Wekkarus)
+- [Ship Textures: Atuuk](Refreshed-Ship-Textures-Atuuk)
 
 **Galaxy and planets**
 - [Galaxy and Overlays](Refreshed-Galaxy-and-Overlays)

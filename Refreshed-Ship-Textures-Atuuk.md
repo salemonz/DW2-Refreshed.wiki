@@ -2,8 +2,8 @@
 
 ## At a glance
 
-- **Current version:** 1.0.0
-- **Steam Workshop:** Refreshed Ship Textures: Atuuk
+- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Atuuk-v1.0.0)
+- **Steam Workshop:** [Refreshed Ship Textures: Atuuk](https://steamcommunity.com/sharedfiles/filedetails/?id=3854168199)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
 - **Where you see it:** every Atuuk ship, fighter, drone and station, in the system view and up close.
@@ -68,5 +68,5 @@ Space port, star base, star citadel, mining station and research station get the
 
 ## Version history
 
-**1.0.0**
+**1.0.0** (2026-12-10)
 - First release: every Atuuk ship and station retextured.

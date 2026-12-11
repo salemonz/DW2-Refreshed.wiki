@@ -68,7 +68,7 @@ Freighters, liner, refueler, explorer, mining ship, constructor and Prospector (
 - **[Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes):** its Teekan colors repaint the old textures, so they're grayed out while this mod is installed.
 - **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines, weapon effects and docking lanes; no overlap.
-- **[Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human)**, **[Zenox](Refreshed-Ship-Textures-Zenox)**, **[Dhayut](Refreshed-Ship-Textures-Dhayut)**, **[Mortalen](Refreshed-Ship-Textures-Mortalen)**, **[Ackdarian](Refreshed-Ship-Textures-Ackdarian)**, **[Quameno](Refreshed-Ship-Textures-Quameno)** and **[Wekkarus](Refreshed-Ship-Textures-Wekkarus):** each race is its own mod; use any mix.
+- **[Refreshed Ship Textures: Human](Refreshed-Ship-Textures-Human)**, **[Zenox](Refreshed-Ship-Textures-Zenox)**, **[Dhayut](Refreshed-Ship-Textures-Dhayut)**, **[Mortalen](Refreshed-Ship-Textures-Mortalen)**, **[Ackdarian](Refreshed-Ship-Textures-Ackdarian)**, **[Quameno](Refreshed-Ship-Textures-Quameno)**, **[Wekkarus](Refreshed-Ship-Textures-Wekkarus)** and **[Atuuk](Refreshed-Ship-Textures-Atuuk):** each race is its own mod; use any mix.
 - Mods that replace Teekan ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history

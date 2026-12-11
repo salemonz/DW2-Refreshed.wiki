@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.39](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.39)
+- **Current version:** [1.0.40](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.40)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -204,6 +204,9 @@ With shield shimmer off, shots still stop at the shield as long as any weapon lo
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**[1.0.40](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.40) (2026-12-11)**
+- Fewer shader recompiles: this mod's ship shaders now have their own place in the game's shader cache, so playing a session without it (another mod list or profile) no longer makes the game rebuild every ship shader the next time it's on. The first launch after updating builds them once.
 
 **[1.0.39](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.39) (2026-12-11)**
 - Boskara running lights match [Refreshed Ship Textures: Boskara](Refreshed-Ship-Textures-Boskara): cold teal lights that stay dark and open in slow dim swells, deep red warnings breathing on the highest point of warships and stations, and teal docking lanes with a slow magma-orange glow creeping in.

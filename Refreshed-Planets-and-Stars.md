@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.11.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.11.0)
+- **Current version:** [1.11.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.11.1)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -213,6 +213,9 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.11.1 (2026-12-11)**
+- Fewer shader recompiles: this mod's planet and star shaders now have their own place in the game's shader cache, so playing a session without it (another mod list or profile) no longer makes the game rebuild them the next time it's on. The first launch after updating builds them once.
 
 **1.11.0 (2026-12-09)**
 - Gas giants: the weather now rolls into eddies and curls along the band edges instead of smearing, strongly in stormy stretches and gently in calm ones; each giant's bands take their colors from five shades of its palette, so neighboring bands differ in hue too; Saturn-like and ice giants sit under a haze that softens their contrast and detail (Uranus-like worlds with a brighter haze over one pole); saturation varies gently across the disc; and a few giants get sharp agate-like bands with thin bright rims. Belts are deeper and richer against the pale zones (rust, amber, cobalt, teal), so giants are no longer mostly white and cream, and the zones carry darker swirls. About 0.25 ms per frame with a giant filling most of the screen.

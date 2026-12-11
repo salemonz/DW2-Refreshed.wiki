@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.19](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.19)
+- **Current version:** [1.0.20](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.20)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -281,6 +281,9 @@ A ping returns its id (above 0). Otherwise: 0 nothing done, -1 this mod's pings 
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.20 (2026-12-11)**
+- Fewer shader recompiles: this mod's map shaders now have their own place in the game's shader cache, so playing a session without it (another mod list or profile) no longer makes the game rebuild them the next time it's on. The first launch after updating builds them once.
 
 **1.0.19 (2026-12-09)**
 - Fixed: fuel stores on badges and planet panels counted fuel that other empires keep at your colonies and stations (the "Other" column of the game's Resources & Stock Levels window), so a dry store could show as stocked. Only your own fuel counts now.

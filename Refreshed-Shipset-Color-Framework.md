@@ -51,7 +51,7 @@ With a [Refreshed Ship Textures](#compatibility) pack installed, that race's new
 
 ### Ship Painter
 
-On races with a [Refreshed Ship Textures](#compatibility) pack (Human, Zenox, Dhayut, Mortalen, Ackdarian, Teekan, Quameno, Wekkarus, Atuuk), you can paint your ships yourself. Open it with the **Ship Painter** button on the **Designs** window (beside Delete Selected), or with the **Ship Painter** button beside Ship Color in the Game Editor, which paints any empire. It needs the pack's latest version: older versions don't carry the painter's maps.
+On races with a [Refreshed Ship Textures](#compatibility) pack (Human, Zenox, Dhayut, Mortalen, Ackdarian, Teekan, Quameno, Wekkarus, Atuuk, Boskara), you can paint your ships yourself. Open it with the **Ship Painter** button on the **Designs** window (beside Delete Selected), or with the **Ship Painter** button beside Ship Color in the Game Editor, which paints any empire. It needs the pack's latest version: older versions don't carry the painter's maps.
 
 ![The Ship Painter](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/colors/ship-painter.jpg)
 
@@ -135,7 +135,7 @@ Open the **DW2 Mod Launcher**, select **Refreshed Shipset Color Framework**, and
 
 - [Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes): adds four named colors per race for the original textures. It needs this mod.
 - [Refreshed Flags v2](Refreshed-Flags): the natural partner. It has the Empire Color button, next to the flag, and ships follow the color you pick there. Without Flags v2, the empire color follows the flag, as in the base game. The Ship Painter's Change flag button opens its flag picker (version 1.1 or later; earlier, your race's own flags).
-- **Refreshed Ship Textures packs** ([Human](Refreshed-Ship-Textures-Human), [Zenox](Refreshed-Ship-Textures-Zenox), [Dhayut](Refreshed-Ship-Textures-Dhayut), [Mortalen](Refreshed-Ship-Textures-Mortalen), [Ackdarian](Refreshed-Ship-Textures-Ackdarian), [Teekan](Refreshed-Ship-Textures-Teekan), [Quameno](Refreshed-Ship-Textures-Quameno), [Wekkarus](Refreshed-Ship-Textures-Wekkarus), [Atuuk](Refreshed-Ship-Textures-Atuuk)): each pack ships the maps this mod uses, so its new textures take the empire color and the Ship Painter's colors, and Mortalen's hull crests take the empire's emblem. Named colors for that race show grayed out (see [Named colors](#named-colors)). An empire that had a named color shows its empire color while the pack is installed, and gets its named color back if the pack is removed.
+- **Refreshed Ship Textures packs** ([Human](Refreshed-Ship-Textures-Human), [Zenox](Refreshed-Ship-Textures-Zenox), [Dhayut](Refreshed-Ship-Textures-Dhayut), [Mortalen](Refreshed-Ship-Textures-Mortalen), [Ackdarian](Refreshed-Ship-Textures-Ackdarian), [Teekan](Refreshed-Ship-Textures-Teekan), [Quameno](Refreshed-Ship-Textures-Quameno), [Wekkarus](Refreshed-Ship-Textures-Wekkarus), [Atuuk](Refreshed-Ship-Textures-Atuuk), [Boskara](Refreshed-Ship-Textures-Boskara)): each pack ships the maps this mod uses, so its new textures take the empire color and the Ship Painter's colors, and Mortalen's hull crests take the empire's emblem. Named colors for that race show grayed out (see [Named colors](#named-colors)). An empire that had a named color shows its empire color while the pack is installed, and gets its named color back if the pack is removed.
 
 **Other mods**
 

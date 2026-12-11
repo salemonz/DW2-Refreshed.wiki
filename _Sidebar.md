@@ -21,6 +21,7 @@
 - [Ship Textures: Quameno](Refreshed-Ship-Textures-Quameno)
 - [Ship Textures: Wekkarus](Refreshed-Ship-Textures-Wekkarus)
 - [Ship Textures: Atuuk](Refreshed-Ship-Textures-Atuuk)
+- [Ship Textures: Boskara](Refreshed-Ship-Textures-Boskara)
 
 **Galaxy and planets**
 - [Galaxy and Overlays](Refreshed-Galaxy-and-Overlays)

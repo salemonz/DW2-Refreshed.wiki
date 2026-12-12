@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Teekan-v1.0.1)
+- **Current version:** [1.0.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Teekan-v1.0.2)
 - **Steam Workshop:** [Refreshed Ship Textures: Teekan](https://steamcommunity.com/sharedfiles/filedetails/?id=3852757868)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -73,7 +73,10 @@ Freighters, liner, refueler, explorer, mining ship, constructor and Prospector (
 
 ## Version history
 
-**1.0.1 (2026-12-10)**
+**1.0.2 (2026-12-12)**
+- The steady navigation lights of Refreshed Visual Effects' new lighting set now cast a soft pool of light on the hull and sit on small lamp fittings.
+
+**[1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Teekan-v1.0.1) (2026-12-10)**
 - Warships carry a few battle scars (scorch marks with a short gouge), soot round the gun mounts and a faint heat tint near the engines. Empire colors and the Ship Painter leave the marks unpainted.
 
 **[1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Teekan-v1.0.0) (2026-12-07)**

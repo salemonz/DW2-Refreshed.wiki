@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.5)
+- **Current version:** [1.0.6](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.6)
 - **Steam Workshop:** [Refreshed Ship Textures: Zenox](https://steamcommunity.com/sharedfiles/filedetails/?id=3849264431)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -76,7 +76,10 @@ The Zenox light their ships from within, not with lamps on the hull:
 
 ## Version history
 
-**1.0.5 (2026-12-10)**
+**1.0.6 (2026-12-12)**
+- The steady navigation lights of Refreshed Visual Effects' new lighting set now cast a soft pool of light on the ceramic and sit on small lamp fittings.
+
+**[1.0.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.5) (2026-12-10)**
 - Warships carry a few battle scars on the ivory hull: scorch marks with a short gouge, and a faint heat tint near the engines. Empire colors and the Ship Painter leave the marks unpainted.
 
 **1.0.4 (2026-12-05)**

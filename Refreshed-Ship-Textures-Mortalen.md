@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.1.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Mortalen-v1.1.0)
+- **Current version:** [1.1.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Mortalen-v1.1.1)
 - **Steam Workshop:** [Refreshed Ship Textures: Mortalen](https://steamcommunity.com/sharedfiles/filedetails/?id=3849963484)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -80,7 +80,10 @@ Working ships show their trade: grime in the recesses, worn plate edges, docking
 
 ## Version history
 
-**1.1.0 (2026-12-10)**
+**1.1.1 (2026-12-12)**
+- Small lamp fittings now sit under the lanterns and navigation lights of Refreshed Visual Effects' new lighting set, and the soft light pools follow the new light positions.
+
+**[1.1.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Mortalen-v1.1.0) (2026-12-10)**
 - Warships carry battle scars: scorched impacts with bare metal at their core on the forward and side armor, soot around the gun mounts and a faint heat tint near the engines. Heraldry, banners and crests are left unmarked.
 - Working ships show their trade: grime in the recesses, worn plate edges, docking scrapes and exhaust soot on freighters, refuelers, mining ships and constructors, a lighter touch on explorers and colony ships. Passenger liners stay clean.
 - The steady gold lanterns and navigation lights now cast a soft pool of light on the hull around them, so the ships glow faintly on their shadow side.

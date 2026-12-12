@@ -39,7 +39,7 @@ Freighters, liner, refueler, explorer, mining ship, constructor and the Broodspa
 
 ## Stations
 
-Space port, star base, star citadel, mining station and research station: the same basalt and magma, with the cracks a little dimmer so the stations' own lights stand out.
+Space port, star base, star citadel, mining station and research station: the same basalt and magma; the cracks glow at the same calm level on ships and stations, so the docking eyes and bays stand out.
 
 ![Stations, base game left, this mod right](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/shiptextures-boskara/stations.jpg)
 

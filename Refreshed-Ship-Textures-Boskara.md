@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Boskara-v1.0.0)
+- **Current version:** [1.0.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Boskara-v1.0.1)
 - **Steam Workshop:** [Refreshed Ship Textures: Boskara](https://steamcommunity.com/sharedfiles/filedetails/?id=3854401241)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -63,6 +63,9 @@ The fighters, bombers and drones match the fleet.
 - Mods that replace Boskara ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history
+
+**1.0.1** (2026-12-11)
+- Calmer magma: the cracks on every ship now glow at the stations' level, dimmer and with fewer of them lit, so the hull no longer reads as mostly fire.
 
 **1.0.0** (2026-12-11)
 - First release: every Boskara ship and station retextured.

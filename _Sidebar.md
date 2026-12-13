@@ -23,6 +23,7 @@
 - [Ship Textures: Atuuk](Refreshed-Ship-Textures-Atuuk)
 - [Ship Textures: Boskara](Refreshed-Ship-Textures-Boskara)
 - [Ship Textures: Gizurean](Refreshed-Ship-Textures-Gizurean)
+- [Ship Textures: Haakonish](Refreshed-Ship-Textures-Haakonish)
 
 **Galaxy and planets**
 - [Galaxy and Overlays](Refreshed-Galaxy-and-Overlays)

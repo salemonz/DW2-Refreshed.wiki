@@ -2,8 +2,8 @@
 
 ## At a glance
 
-- **Current version:** 1.0.0
-- **Steam Workshop:** Refreshed Ship Textures: Haakonish
+- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Haakonish-v1.0.0)
+- **Steam Workshop:** [Refreshed Ship Textures: Haakonish](https://steamcommunity.com/sharedfiles/filedetails/?id=3855403811)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
 - **Where you see it:** every Haakonish ship, fighter, bomber and station, in the system view and up close.
@@ -64,5 +64,5 @@ The fighter and bomber texture is in the same look, so the craft match the fleet
 
 ## Version history
 
-**1.0.0**
+**1.0.0** (2026-12-13)
 - First release: every Haakonish ship and station retextured.

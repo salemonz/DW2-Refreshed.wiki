@@ -79,7 +79,7 @@ Ambient occlusion is baked from each model: recesses, joints and the gaps betwee
 - **[Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes):** its Human colors repaint the old textures, so they're grayed out while this mod is installed.
 - **[Refreshed Lighting](Refreshed-Lighting):** made for it. The textures also look right under the game's own lighting.
 - **[Refreshed Visual Effects](Refreshed-Visual-Effects):** draws running lights, engines and weapon effects; no overlap.
-- **Other races** are unchanged here. Each race ships as its own mod: [Refreshed Ship Textures: Zenox](Refreshed-Ship-Textures-Zenox), [Dhayut](Refreshed-Ship-Textures-Dhayut), [Mortalen](Refreshed-Ship-Textures-Mortalen), [Ackdarian](Refreshed-Ship-Textures-Ackdarian), [Teekan](Refreshed-Ship-Textures-Teekan), [Quameno](Refreshed-Ship-Textures-Quameno), [Wekkarus](Refreshed-Ship-Textures-Wekkarus), [Atuuk](Refreshed-Ship-Textures-Atuuk), [Boskara](Refreshed-Ship-Textures-Boskara) and [Gizurean](Refreshed-Ship-Textures-Gizurean) so far.
+- **Other races** are unchanged here. Each race ships as its own mod: [Refreshed Ship Textures: Zenox](Refreshed-Ship-Textures-Zenox), [Dhayut](Refreshed-Ship-Textures-Dhayut), [Mortalen](Refreshed-Ship-Textures-Mortalen), [Ackdarian](Refreshed-Ship-Textures-Ackdarian), [Teekan](Refreshed-Ship-Textures-Teekan), [Quameno](Refreshed-Ship-Textures-Quameno), [Wekkarus](Refreshed-Ship-Textures-Wekkarus), [Atuuk](Refreshed-Ship-Textures-Atuuk), [Boskara](Refreshed-Ship-Textures-Boskara), [Gizurean](Refreshed-Ship-Textures-Gizurean) and [Haakonish](Refreshed-Ship-Textures-Haakonish) so far.
 - Mods that replace Human ship textures or models conflict with this one: the one loaded last wins.
 
 ## Version history

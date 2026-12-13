@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.1.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.1.2)
+- **Current version:** [1.1.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.1.3)
 - **Steam Workshop:** [Refreshed Ship Textures: Human](https://steamcommunity.com/sharedfiles/filedetails/?id=3848728443)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -84,7 +84,10 @@ Ambient occlusion is baked from each model: recesses, joints and the gaps betwee
 
 ## Version history
 
-**1.1.2 (2026-12-12)**
+**1.1.3 (2026-12-12)**
+- Matches Refreshed Visual Effects 1.0.42: the carrier's island mast lights get their light pools back (the deck light that no longer shines lost its fitting and pool), and the gunship's masthead pool follows the light to its new spot on the hull.
+
+**[1.1.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.1.2) (2026-12-12)**
 - Every Human ship now has a soft wash of light running forward down its top deck from lamps high on the superstructure, so ships read as lit from above in shadow.
 - Light pools redrawn for Refreshed Visual Effects' new navigation lights: pools and small lamp fittings at the new masthead lights, and old pools removed where a light no longer shines (the carrier's island mast).
 - The small and medium spaceports' arm-tip lights now light the hull around them, and the mining station has new work lights on its block walls and hub.

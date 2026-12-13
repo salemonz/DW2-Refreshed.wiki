@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.1.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Ackdarian-v1.1.1)
+- **Current version:** [1.1.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Ackdarian-v1.1.2)
 - **Steam Workshop:** [Refreshed Ship Textures: Ackdarian](https://steamcommunity.com/sharedfiles/filedetails/?id=3850730160)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -77,7 +77,10 @@ Civilian ships keep the pearl plating and the etched lines, but each role has it
 
 ## Version history
 
-**1.1.1 (2026-12-12)**
+**1.1.2 (2026-12-12)**
+- Matches Refreshed Visual Effects 1.0.42: the masthead light pools and fittings on the cruiser, gunship, frigate and refueler follow the lights to their new spots, no longer under a red warning light.
+
+**[1.1.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Ackdarian-v1.1.1) (2026-12-12)**
 - The light pools follow Refreshed Visual Effects' new lighting set, and each steady light now sits on a small lamp fitting.
 
 **[1.1.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Ackdarian-v1.1.0) (2026-12-10)**

@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Wekkarus-v1.0.3)
+- **Current version:** [1.0.4](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Wekkarus-v1.0.4)
 - **Steam Workshop:** [Refreshed Ship Textures: Wekkarus](https://steamcommunity.com/sharedfiles/filedetails/?id=3853666120)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -68,7 +68,10 @@ Space port, star base, star citadel, mining station and research station:
 
 ## Version history
 
-**1.0.3 (2026-12-12)**
+**1.0.4 (2026-12-12)**
+- Matches Refreshed Visual Effects 1.0.42: the battleship's masthead pool and fitting follow the light to its new spot, no longer under the red lure.
+
+**[1.0.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Wekkarus-v1.0.3) (2026-12-12)**
 - The aqua light pools follow Refreshed Visual Effects' new lighting set, and each steady light now sits on a small lamp fitting. Pools that no longer had a light are gone.
 
 **[1.0.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Wekkarus-v1.0.2) (2026-12-10)**

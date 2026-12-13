@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.41](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.41)
+- **Current version:** [1.0.42](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.42)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -208,6 +208,10 @@ With shield shimmer off, shots still stop at the shield as long as any weapon lo
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**[1.0.42](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.42) (2026-12-12)**
+- Human carriers light the mast lights on their island again.
+- Added navigation lights no longer float above the hull where a ship's own light was in the way: they move to a clear spot on the plating (most visible on the Human destroyer and small troop transport).
 
 **[1.0.41](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.41) (2026-12-12)**
 - Every ship of every race carries a full set of navigation lights: steady sidelights at its widest point, a masthead light forward, a stern light, a second masthead aft on long hulls, and on warships the race's red warning on its highest point. Each race's own lights stay; the new ones only fill in what was missing, and every one sits on the hull.

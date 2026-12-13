@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.20](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.20)
+- **Current version:** [1.0.21](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.21)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -283,7 +283,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.21 (not yet released)**
+**1.0.21 (2026-12-13)**
 - New setting "Battle debris can't be clicked" (on) in Ship symbols and markers: close in, the wreckage of destroyed ships no longer brings up a hover panel or takes clicks, so the ship, planet or other thing behind it is picked instead. Debris can no longer be right-clicked for salvage by hand; automated salvage is unchanged. Cargo containers, escape pods and other items stay clickable.
 
 **1.0.20 (2026-12-11)**

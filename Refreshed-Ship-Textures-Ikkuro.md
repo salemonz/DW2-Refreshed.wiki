@@ -2,8 +2,8 @@
 
 ## At a glance
 
-- **Current version:** 1.0.0
-- **Steam Workshop:** Refreshed Ship Textures: Ikkuro
+- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Ikkuro-v1.0.0)
+- **Steam Workshop:** [Refreshed Ship Textures: Ikkuro](https://steamcommunity.com/sharedfiles/filedetails/?id=3855812183)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
 - **Where you see it:** every Ikkuro ship, fighter, drone and station, in the system view and up close.
@@ -64,5 +64,5 @@ The fighter, bomber and drone texture is in the warship bark with painted stripe
 
 ## Version history
 
-**1.0.0**
+**1.0.0** (2026-12-13)
 - First release: every Ikkuro ship and station retextured.

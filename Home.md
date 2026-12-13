@@ -42,7 +42,7 @@ The **Refreshed** mods give *Distant Worlds 2* a new look and clearer informatio
 | Mod | What it does | Version | Steam |
 |---|---|---|---|
 | [Refreshed Flags](Refreshed-Flags) | Hundreds of new flags for every race, AI empires that fly them, a flag picker that shows them all, and flag changes mid-game. | [1.1.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Flags-v1.1.1) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3829956114) |
-| [Refreshed Ground Units](Refreshed-Ground-Units) | Every race fights with its own ground troops, in full color, on a ground combat screen you can read. | [1.1.9](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ground-Units-v1.1.9) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3828649663) |
+| [Refreshed Ground Units](Refreshed-Ground-Units) | Every race fights with its own ground troops, in full color, on a ground combat screen you can read. | [1.1.10](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ground-Units-v1.1.10) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3828649663) |
 
 ### Colonies
 

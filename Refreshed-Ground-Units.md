@@ -2,11 +2,11 @@
 
 ## At a glance
 
-- **Current version:** [1.1.9](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ground-Units-v1.1.9)
+- **Current version:** [1.1.10](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ground-Units-v1.1.10)
 - **Steam Workshop:** [Refreshed Ground Units v2](https://steamcommunity.com/sharedfiles/filedetails/?id=3828649663)
 - **What it touches:** troop art and the screens that show troops. It changes no game data: the images are set in code, not by replacing the troop files.
 - **Existing saves:** safe to add to a running game, including saves started with the old Refreshed Ground Units or without any mod. Safe to remove.
-- **Requirements:** the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases). It does not work through the game's own Modifications menu. Setting pictures and grayed-out settings need launcher 1.0.41 or newer. Tested with Distant Worlds 2 version 1.3.8.4.
+- **Requirements:** the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases). It does not work through the game's own Modifications menu. Setting pictures and grayed-out settings need launcher 1.0.41 or newer. Tested with Distant Worlds 2 version 1.3.8.8.
 
 This is the new version of Refreshed Ground Units. If you use the old Refreshed Ground Units, unsubscribe from it first. Your saves keep working.
 
@@ -116,6 +116,9 @@ Troop Logistics has these features too. Each mod draws a feature only while its 
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.1.10** (2026-12-13)
+- DW2 Mod Launcher no longer flags this mod with Troop Logistics 1.0.66 and later on the planet panel (checked: they work together). Nothing in the game changes.
 
 **1.1.9** (2026-12-01)
 - DW2 Mod Launcher no longer flags a conflict with Troop Logistics 1.0.64 on the colony panel's item rows (its new station button changes only the BUILDING row). Nothing in the game changes.

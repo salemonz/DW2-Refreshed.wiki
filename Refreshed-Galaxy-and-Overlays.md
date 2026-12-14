@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.21](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.21)
+- **Current version:** [1.0.22](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.22)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -284,7 +284,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.22 (not yet released)**
+**1.0.22 (2026-12-13)**
 - New setting "Hubs, Troop HQ and staging zones" (on) in Panels: with Mordachai's Freighter Logistics or Troop Logistics, your construction hubs (a crate stack), Troop HQ (a banner) and staging zones (a rally point) are marked after the name on galaxy badges and planet panels, and listed on the planet's hover panel. Where a system's badge isn't showing them (zoomed out past the badges, a badge hidden by its neighbors, or the game's badges turned off), they show as a small row of glyphs at the upper right of the colony ring. Without those mods nothing changes.
 
 **1.0.21 (2026-12-13)**

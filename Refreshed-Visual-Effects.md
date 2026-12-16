@@ -2,11 +2,11 @@
 
 ## At a glance
 
-- **Current version:** [1.0.42](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.42)
+- **Current version:** [1.0.43](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.43)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
-- **Requires:** [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases). Tested with Distant Worlds 2 version 1.3.8.4.
+- **Requires:** [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases). Tested with Distant Worlds 2 version 1.3.8.8.
 
 ## What it does
 
@@ -40,7 +40,13 @@ Every comparison below is the same scene with the mod off (left) and on (right).
 
 ### Weapons
 
-- **Beams:** thin lances with a white-hot core instead of thick colored bars. Each family fires differently: pulsing lasers, racing rail streams, flickering lances. They start at the turret, with a small muzzle glow.
+- **Beams:** thin lances that shoot out, strike and vanish, instead of thick colored bars that hang in space. Each family fires differently: Fusion beams throb in three surges, Shatterforce fires a burst of short pulses, rail streams race, lances flicker. They start at the turret, with a small muzzle glow. Point defense beams are quick, thin flicks.
+- **A color for every family:** red Thuon beams, orange Particle, gold Shatterforce, lime Fusion, green Dealbreaker, turquoise Phased Array, sky blue Star, blue Phaser, violet Graviton, magenta Resonant Graviton, pink Omega. Blasters, ion weapons and energy torpedoes are colored the same way, with matching muzzle flashes and shield hits. Weapons recolored by another mod keep that mod's color.
+
+![Weapon colors in earlier versions of this mod and now](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/weapon-family-colors.jpg)
+
+*Each weapon in earlier versions of this mod (before) and since 1.0.43 (after).*
+
 - **Bolts:** 52 direct-fire weapons in six styles that climb with tech level, from plain kinetic needles and energy bolts up to darts, comets and exotic shapes.
 - **Kinetic slugs:** three weights by role. Point defense fires small chips, main guns a warm tracer, and heavy guns a longer, brighter round, so a main gun reads heavier than point defense. Muzzle flashes on guns and missiles are a quick flash with nothing lingering.
 - **Missiles:** a hot engine streak and a thin smoke trail along the path they actually fly, so you can watch a salvo leave the tubes and curl onto its target. They pop when shot down.
@@ -50,6 +56,10 @@ Every comparison below is the same scene with the mod off (left) and on (right).
 - **Energy torpedoes:** 43 weapons in five looks: Flare, Star, Rays, Vortex and Tendrils. Volatile packets of energy barely held together. They break up in sparks when shot down.
 
 ![Energy torpedoes in flight](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/energy-torpedoes-flight.gif)
+
+- **Area weapons:** a thin shockwave in the weapon's color spreads to the edge of the damage, so you can see its reach and the ships inside it, instead of a purple ball that hides them. Ion bursts crackle with lightning, and gravity bursts pull light inward to a dark core. The burst plays only where the shot lands.
+
+![An ion burst and a black hole burst with the mod off and on](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/area-weapon-bursts.gif)
 
 ### Ships
 
@@ -182,7 +192,7 @@ Every effect is on by default. In the DW2 Mod Launcher, open the mod's settings 
 
 | Group | Switches |
 |---|---|
-| Weapons | Beams, Bolts and slugs, Missiles, Energy torpedoes |
+| Weapons | Beams, Bolts and slugs, Missiles, Energy torpedoes, Area weapon bursts |
 | Hits | Shield shimmer, Armor hits |
 | Ships | Ship deaths, Hull damage and construction, Engine plumes, Strike craft trails, Warp, Running lights, Docking lanes |
 | Planets | Planetary shields |
@@ -194,7 +204,8 @@ With shield shimmer off, shots still stop at the shield as long as any weapon lo
 - **[Refreshed Lighting](Refreshed-Lighting):** pairs well. Shields, beams and engines read clearly against its darker scene.
 - **[Refreshed Planets and Stars](Refreshed-Planets-and-Stars):** pairs well. Weapon fire and death explosions draw correctly over planet rings, and bombardment marks sit on top of its planet damage, which stays as it is.
 - **Other mods:** tested alongside a list of 23 mods with no conflicts. Troop Logistics works with it, and Settings Keeper is not needed.
-- **Weapons from other mods:** weapons that use the game's stock bolt art should pick up a matching style, but that hasn't been tested.
+- **XL:** its renamed weapons get the same looks and family colors. Weapons XL recolored, such as Ion Cannons and Shatterforce, keep XL's color.
+- **Weapons from other mods:** weapons that use the game's stock bolt art, or whose names include one of the game's weapon families, should pick up a matching style. Only XL's have been tested.
 - **Conflicts:** none known. The mod replaces none of the game's files: its shaders and art sit under its own names and are swapped in from code, and a shader of ours that fails to load leaves the game's own in place.
 - **Load order:** no special order needed.
 
@@ -208,6 +219,17 @@ With shield shimmer off, shots still stop at the shield as long as any weapon lo
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**[1.0.43](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.43) (2026-12-15)**
+- Beams no longer fill a battle with lines. A beam now shoots out from its weapon, strikes, thins to a hairline and is gone in about half a second; the heaviest beams hold a little longer. Shield flashes, glows and burns wait for the beam to arrive. Damage and timing in the game are unchanged.
+- Shatterforce beams fire as a burst of three short pulses that fly to the target, instead of a line joining the two ships.
+- Fusion beams throb in three strong surges.
+- Energy weapons show their colors instead of bleaching to white, and each family has a color of its own: red Thuon beams, orange Particle, gold Shatterforce, lime Fusion, green Dealbreaker, turquoise Phased Array, sky blue Star, blue Phaser, violet Graviton, magenta Resonant Graviton and pink Omega. Blasters, ion weapons and energy torpedoes are colored the same way, along with their muzzle flashes and shield hits. Weapons recolored by another mod keep that mod's color.
+- Area weapons burst as a thin shockwave in the weapon's color that shows how far the damage reaches, instead of a purple ball that hides the ships inside. Ion bursts crackle with lightning, and gravity bursts pull light inward to a dark core. New launcher option: Area weapon bursts.
+- Area weapons no longer burst as the shot leaves the gun; the burst only plays where it lands.
+- Point defense beams are quick, thin flicks instead of staying lit.
+- Beams that miss end just past their target instead of crossing the battle.
+- A beam no longer stretches across the screen when its target, or the ship firing it, jumps away.
 
 **[1.0.42](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.42) (2026-12-12)**
 - Human carriers light the mast lights on their island again.

@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.11.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.11.1)
+- **Current version:** [1.12.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.12.0)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -29,7 +29,7 @@ The base game (left) and Refreshed (right), same planet, same view:
 - **Clouds and weather.** Three cloud layers with a subtle drop shadow along one edge, and broad storms that build, spread anvils, mature and thin out. The weather pauses with the game. Ocean worlds see the most storms and deserts only the odd weak one. Clouds never repeat. Turn cover up or down, or off, in the settings.
 - **Thin atmospheres.** A bright rim on the day side, a soft line between day and night and a warm twilight band where sunlight crosses more air.
 - **City lights driven by population.** Pinpricks about a pixel wide at any zoom that build into glowing cities, with hubs, winding roads and towns along them, faint outskirts and dark regions left even on crowded worlds. Cities start in the climate their people prefer (cold-loving peoples in the cooler high latitudes, heat-loving ones near the equator) and spread out from there; hubs light first as a world fills up, and lights go out when it empties. Every people has its own lamp colors and way of building (hive mounds, planned grids, webs, coastal strips, scattered villages or a few great cities), and every planet its own layout. Every people living on a world lights its own cities at its own population, so mixed worlds show several kinds of cities side by side; water peoples live at their own depths (Wekkarus out on the deep sea floor, Ackdarians on the shelves and coasts, Quameno along coasts and rivers). Lights keep off lakes and lava.
-- **Auroras** around the poles on the night side, colored by each world's air, brighter around active stars. Brightness, size, height and how many worlds have them are all adjustable.
+- **Auroras that come and go** around the poles on the night side, colored by each world's air. About half of the worlds that could have them have a magnetic field and can show them. Storms on the star light those up, the closest planets first: an aurora builds over about a minute, spreads toward the equator, then fades. Active stars such as red dwarfs storm more often. How often they show, how far they reach, and their brightness and height are all adjustable.
 - **Bombardment leaves scars.** Fires spread after each strike and die down within months; charred land stays until the planet is repaired.
 - **Gas giants and rings.** Many belts and zones in rich colors, with weather that rolls into eddies along their edges, hazy Saturn-like and ice giants, brown dwarfs glowing through their clouds, and Saturn-, Jupiter- or Uranus-like rings shadowed by their planet.
 - **Ice worlds** look like snowball planets: wind-blown snow, exposed rock on the ranges, small frozen lakes and blowing snow. Ice caps have crisp margins and drifting floes.
@@ -147,6 +147,7 @@ Every on/off switch falls back to the game's own look when you turn it off.
 | Mixed populations | On or off | On | Every people living on a world lights its own cities, at its own population and in its own colors, way of building and preferred climate: a minority of a few million shows a few lights, a large one its own cities beside the majority's. Water peoples live at their own depths: Wekkarus out on the deep sea floor, Ackdarians on the shelves and coasts, Quameno along coasts and rivers. Off: the owning empire's people lights the whole world. Needs city lights by population. |
 | Realistic planet atmospheres | On or off | On | A thin atmosphere that fades out like real air: a bright rim on the day side, a warm twilight band and nothing on the night side. |
 | Auroras | On or off | On | Glowing aurora curtains around the poles on the night side, colored by each world's air and brighter around active stars. Needs realistic atmospheres. |
+| Aurora frequency | Rare, Occasional, Frequent, Always | Occasional | How often auroras appear. Some worlds have a magnetic field and some don't; storms on the star light up the worlds that do, building and then fading over a few minutes of play. Active stars such as red dwarfs storm more often. Always: every world whose air can glow, all the time. Needs auroras. |
 | Aurora reach | Polar, Normal, Wide | Normal | How far the aurora ovals reach from the poles. Normal is about 70 degrees latitude; Wide reaches well toward the equator. Needs auroras. |
 | Realistic planet clouds | On or off | On | Clouds close to the ground, with storm systems, thunderstorms with lightning (most on ocean worlds), volcanic ash plumes over lava worlds, slow drifting motion and matching cloud shadows. |
 | Cloud cover | None, Clearer, Normal, Heavy | Normal | How cloudy planets are. None: no clouds at all (and no lightning). Needs realistic planet clouds. |
@@ -184,8 +185,8 @@ Exact strengths, used only with **Fine-tune by hand** on. The sliders are grayed
 | Cloud cover amount | 0 to 1.5 | 1 | How cloudy planets are. 0.5 is noticeably clearer; 0 means no clouds at all (and no lightning). Needs realistic planet clouds. |
 | Lightning brightness | 0 to 2 | 1 | How bright thunderstorm and ash lightning flashes are on the night side. 0: no lightning. Needs realistic planet clouds. |
 | Aurora brightness | 0 to 3 | 1 | How bright auroras are. 0: none. |
-| Planets with auroras | 0 to 1 | 1 | Share of planets that have auroras: 1 is every world whose air can glow, 0.5 about half of them. The same planets keep theirs. |
-| Star activity | 0 to 2 | 1 | How much the star matters: active stars (red dwarfs, neutron stars, blue giants) drive brighter auroras, quiet white dwarfs fainter ones. 0 makes every star alike; 2 doubles the difference. |
+| Planets with auroras | 0 to 1 | 1 | Share of the planets picked by Aurora frequency that keep their auroras: 1 is all of them, 0.5 about half. The same planets keep theirs. |
+| Star activity | 0 to 2 | 1 | How much the star matters: active stars (red dwarfs, neutron stars, blue giants) drive brighter and more frequent auroras, quiet white dwarfs fainter and rarer ones. 0 makes every star alike; 2 doubles the difference. |
 | Aurora oval size | 0.5 to 2 | 1 | How far the aurora ovals reach from the poles. 1 is about 70 degrees latitude; higher reaches further toward the equator. |
 | Aurora curtain height | 0.5 to 2.5 | 1 | How tall the aurora curtains rise above the ground. |
 
@@ -213,6 +214,10 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.12.0 (2026-12-15)**
+- Auroras now come and go instead of always being on. About half of the worlds that could have auroras now have a magnetic field and can show them; storms on the star light those up, the closest planets first, building over about a minute, spreading toward the equator, then fading. Active stars such as red dwarfs storm more often. New setting "Aurora frequency": Rare, Occasional (default), Frequent, or Always (every world, all the time, as before).
+- Sulfur worlds: fine ground detail now fades in as you zoom closer, with ragged edges on the color patches and volcanic pits, so the ground no longer looks blurry up close, most noticeably on the night side. Their night side is also a little darker, closer to other worlds. About 0.15 ms per frame with a sulfur world filling most of the screen.
 
 **1.11.1 (2026-12-11)**
 - Fewer shader recompiles: this mod's planet and star shaders now have their own place in the game's shader cache, so playing a session without it (another mod list or profile) no longer makes the game rebuild them the next time it's on. The first launch after updating builds them once.

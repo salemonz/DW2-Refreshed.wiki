@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.22](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.22)
+- **Current version:** [1.0.23](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.23)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -286,7 +286,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.23 (not yet released)**
+**1.0.23 (2026-12-15)**
 - Plain nebulae (the ones without a storm) can be seen again in Bold Galaxy: they were drawn as black dust, which disappeared against black space, and are now a soft blue haze. New setting "Plain nebulae" in Adjust the preset, in place of "Nebulae as dark dust": Soft blue haze, Warm haze, Dark dust (the look until now) or Game's haze. Dark Galaxy keeps its slate haze, and a choice you made in the old setting still applies.
 - New setting "Faint nebula outlines" (off) in Map overlays: nebula outlines stay on the galaxy map as faint lines, without the Nebula Boundaries button.
 - New setting "Galaxy core glow" in Adjust the preset: dims or brightens the glow at the galaxy's center without changing the arms.

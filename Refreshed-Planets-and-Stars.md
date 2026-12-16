@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.12.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.12.0)
+- **Current version:** [1.12.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.12.1)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -214,6 +214,9 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.12.1 (2026-12-16)**
+- Faster close-ups with the same look. Worlds with clouds that fill most of the screen now take about 20 to 30% less time per frame (a continental world up close 16.7 to 12.1 ms, an ocean world 15.5 to 12.5 ms, both at 2560x1440 on an RTX 5070 Ti), lava worlds about 12%. The planet shaders now skip work that can't show: cloud layers hidden by thicker cloud, mountain, snow and ice detail where there is none, and lava detail away from the lava.
 
 **1.12.0 (2026-12-15)**
 - Auroras now come and go instead of always being on. About half of the worlds that could have auroras now have a magnetic field and can show them; storms on the star light those up, the closest planets first, building over about a minute, spreading toward the equator, then fading. Active stars such as red dwarfs storm more often. New setting "Aurora frequency": Rare, Occasional (default), Frequent, or Always (every world, all the time, as before).

@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.44](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.44)
+- **Current version:** [1.0.45](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.45)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -45,7 +45,7 @@ Every comparison below is the same scene with the mod off (left) and on (right).
 
 ![Weapon colors in earlier versions of this mod and now](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/weapon-family-colors.jpg)
 
-*Each weapon in versions of this mod before 1.0.43 (before) and in 1.0.44 (after), enlarged.*
+*Each weapon in versions of this mod before 1.0.43 (before) and in 1.0.45 (after), enlarged.*
 
 - **Bolts:** 52 direct-fire weapons in six styles that climb with tech level, from plain kinetic needles and energy bolts up to darts, comets and exotic shapes. Energy bolts are glowing drops in the weapon's color.
 - **Kinetic slugs:** thin and white-hot, so they don't read as beams or energy bolts. Cannons fire warm tracers with a tongue of fire at the muzzle, rail guns fire white darts trailing blue sparks, Hail Cannons fire machine gun bursts, and point defense guns and autocannons fire streams of tracers. Bolts and slugs fly straight from the gun to the spot they hit.
@@ -219,6 +219,9 @@ With shield shimmer off, shots still stop at the shield as long as any weapon lo
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**[1.0.45](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.45) (2026-12-16)**
+- Energy bolts have rounded noses. Up close, their glow used to be cut off flat at the front.
 
 **[1.0.44](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.44) (2026-12-16)**
 - Beams, energy bolts and ballistic weapons are easier to tell apart. Every beam is now one unbroken line between the ships, with its character woven round it: tendrils on Shatterforce, coils on Phased, waves on Graviton, arcs on Electromagnetic. Shatterforce no longer fires as separate pulses. Energy bolts are rounder glowing drops, and slugs are thin and white-hot.

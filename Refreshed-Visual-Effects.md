@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.43](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.43)
+- **Current version:** [1.0.44](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.44)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -40,15 +40,15 @@ Every comparison below is the same scene with the mod off (left) and on (right).
 
 ### Weapons
 
-- **Beams:** thin lances that shoot out, strike and vanish, instead of thick colored bars that hang in space. Each family fires differently: Fusion beams throb in three surges, Shatterforce fires a burst of short pulses, rail streams race, lances flicker. They start at the turret, with a small muzzle glow. Point defense beams are quick, thin flicks.
+- **Beams:** thin, unbroken lances that shoot out, strike and vanish, instead of thick colored bars that hang in space. Each family has its own pattern woven round the line: tendrils on Shatterforce, coils on Phased, waves on Graviton, arcs on Electromagnetic. Fusion beams throb in three surges. They start at the turret, with a small muzzle glow. Point defense beams are quick, thin flicks.
 - **A color for every family:** red Thuon beams, orange Particle, gold Shatterforce, lime Fusion, green Dealbreaker, turquoise Phased Array, sky blue Star, blue Phaser, violet Graviton, magenta Resonant Graviton, pink Omega. Blasters, ion weapons and energy torpedoes are colored the same way, with matching muzzle flashes and shield hits. Weapons recolored by another mod keep that mod's color.
 
 ![Weapon colors in earlier versions of this mod and now](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/weapon-family-colors.jpg)
 
-*Each weapon in earlier versions of this mod (before) and since 1.0.43 (after).*
+*Each weapon's color in earlier versions of this mod (before) and since 1.0.43 (after). Some shapes have changed since.*
 
-- **Bolts:** 52 direct-fire weapons in six styles that climb with tech level, from plain kinetic needles and energy bolts up to darts, comets and exotic shapes.
-- **Kinetic slugs:** three weights by role. Point defense fires small chips, main guns a warm tracer, and heavy guns a longer, brighter round, so a main gun reads heavier than point defense. Muzzle flashes on guns and missiles are a quick flash with nothing lingering.
+- **Bolts:** 52 direct-fire weapons in six styles that climb with tech level, from plain kinetic needles and energy bolts up to darts, comets and exotic shapes. Energy bolts are glowing drops in the weapon's color.
+- **Kinetic slugs:** thin and white-hot, so they don't read as beams or energy bolts. Cannons fire warm tracers with a tongue of fire at the muzzle, rail guns fire white darts trailing blue sparks, Hail Cannons fire machine gun bursts, and point defense guns and autocannons fire streams of tracers. Bolts and slugs fly straight from the gun to the spot they hit.
 - **Missiles:** a hot engine streak and a thin smoke trail along the path they actually fly, so you can watch a salvo leave the tubes and curl onto its target. They pop when shot down.
 
 ![A missile salvo with engine streaks and smoke trails](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/missile-salvo-engine-streaks.gif)
@@ -57,9 +57,9 @@ Every comparison below is the same scene with the mod off (left) and on (right).
 
 ![Energy torpedoes in flight](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/energy-torpedoes-flight.gif)
 
-- **Area weapons:** a thin shockwave in the weapon's color spreads to the edge of the damage, so you can see its reach and the ships inside it, instead of a purple ball that hides them. Ion bursts crackle with lightning, and gravity bursts pull light inward to a dark core. The burst plays only where the shot lands.
+- **Area weapons:** a torn cloud of energy in the weapon's color fills the area it damages, and you can still see the ships inside, instead of a purple ball that hides them. Ion bursts crackle with lightning, and gravity bursts pull light inward to a dark core. The burst plays only where the shot lands.
 
-![An ion burst and a black hole burst with the mod off and on](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/area-weapon-bursts.gif)
+![An ion burst and a gravity burst among a group of ships](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/area-weapon-bursts.gif)
 
 ### Ships
 
@@ -219,6 +219,12 @@ With shield shimmer off, shots still stop at the shield as long as any weapon lo
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**[1.0.44](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.44) (2026-12-16)**
+- Beams, energy bolts and ballistic weapons are easier to tell apart. Every beam is now one unbroken line between the ships, with its character woven round it: tendrils on Shatterforce, coils on Phased, waves on Graviton, arcs on Electromagnetic. Shatterforce no longer fires as separate pulses. Energy bolts are rounder glowing drops, and slugs are thin and white-hot.
+- Guns have proper muzzle flashes: a tongue of fire on cannons, a cold blue-white spark on rail guns. Rail gun slugs are white darts trailing blue sparks, and cannon shells are warm streaks. Slugs are smaller, and their trails no longer show through the ship that fired them. Hail Cannons fire machine gun bursts, and point defense guns and autocannons fire streams of tracers. Damage and rate of fire are unchanged.
+- Bolts and slugs fly straight from the gun to the spot they hit, instead of curving toward it on the way. Slugs are easier to see from far away.
+- Area weapons burst as a full, torn cloud of energy filling the area they damage, instead of flat rings around the ships. Ion bursts are laced with lightning, and gravity bursts still fall into a dark core.
 
 **[1.0.43](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.43) (2026-12-15)**
 - Beams no longer fill a battle with lines. A beam now shoots out from its weapon, strikes, thins to a hairline and is gone in about half a second; the heaviest beams hold a little longer. Shield flashes, glows and burns wait for the beam to arrive. Damage and timing in the game are unchanged.

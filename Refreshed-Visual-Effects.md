@@ -45,7 +45,7 @@ Every comparison below is the same scene with the mod off (left) and on (right).
 
 ![Weapon colors in earlier versions of this mod and now](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/vfx/weapon-family-colors.jpg)
 
-*Each weapon's color in earlier versions of this mod (before) and since 1.0.43 (after). Some shapes have changed since.*
+*Each weapon in versions of this mod before 1.0.43 (before) and in 1.0.44 (after), enlarged.*
 
 - **Bolts:** 52 direct-fire weapons in six styles that climb with tech level, from plain kinetic needles and energy bolts up to darts, comets and exotic shapes. Energy bolts are glowing drops in the weapon's color.
 - **Kinetic slugs:** thin and white-hot, so they don't read as beams or energy bolts. Cannons fire warm tracers with a tongue of fire at the muzzle, rail guns fire white darts trailing blue sparks, Hail Cannons fire machine gun bursts, and point defense guns and autocannons fire streams of tracers. Bolts and slugs fly straight from the gun to the spot they hit.

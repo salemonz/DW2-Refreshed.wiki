@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.23](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.23)
+- **Current version:** [1.0.24](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.24)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -286,7 +286,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.24 (not yet released)**
+**1.0.24 (2026-12-18)**
 - Compatibility notes for Settings Keeper 1.0.83 and War Chest 1.0.57, so the mod launcher no longer warns about this mod with them. Nothing changes in the game.
 
 **1.0.23 (2026-12-15)**

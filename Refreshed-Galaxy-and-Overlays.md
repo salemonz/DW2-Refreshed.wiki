@@ -286,6 +286,9 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
+**1.0.24 (not yet released)**
+- Compatibility notes for Settings Keeper 1.0.83 and War Chest 1.0.57, so the mod launcher no longer warns about this mod with them. Nothing changes in the game.
+
 **1.0.23 (2026-12-15)**
 - Plain nebulae (the ones without a storm) can be seen again in Bold Galaxy: they were drawn as black dust, which disappeared against black space, and are now a soft blue haze. New setting "Plain nebulae" in Adjust the preset, in place of "Nebulae as dark dust": Soft blue haze, Warm haze, Dark dust (the look until now) or Game's haze. Dark Galaxy keeps its slate haze, and a choice you made in the old setting still applies.
 - New setting "Faint nebula outlines" (off) in Map overlays: nebula outlines stay on the galaxy map as faint lines, without the Nebula Boundaries button.

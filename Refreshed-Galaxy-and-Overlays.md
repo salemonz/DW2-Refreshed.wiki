@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.24](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.24)
+- **Current version:** [1.0.25](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.25)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -287,7 +287,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.25 (not yet released)**
+**1.0.25 (2026-12-20)**
 - A message's map ping no longer stays on screen while its preview stays open under a resting mouse: after 20 seconds the arrow and its label fade, as when the mouse moves away.
 - Ship status labels: close in, a hovered or selected ship (and every ship in the Tactical view) gets a line under its reticle with its role symbol, its owner's flag, small shield, armor and hull gauges and its name, colored by what the ship means to you (your warships blue-gray, your civilian ships green, enemies red, others gray). The same label Refreshed Comms shows under a ship that speaks. New setting "Ship status labels".
 - Close in, ship symbols, reticles, labels and marks no longer draw over the game's message popups or the panels and buttons at the bottom of the screen.

@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.45](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.45)
+- **Current version:** [1.0.46](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.46)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -219,6 +219,10 @@ With shield shimmer off, shots still stop at the shield as long as any weapon lo
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**[1.0.46](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.46) (2026-12-20)**
+- Small and fighter Forge Rail Batteries now fire like the rest of their family: white darts trailing blue sparks, with a cold blue-white flash. They used to look like cannons.
+- A little less work in large games: the check for ghost ships now looks only at the ships in view, not every ship in the galaxy.
 
 **[1.0.45](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.45) (2026-12-16)**
 - Energy bolts have rounded noses. Up close, their glow used to be cut off flat at the front.

@@ -9,7 +9,7 @@
 - **What it touches:** visual only. No real ships, nothing to select, nothing that changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
 - **Requires:** the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases), 1.0.41 or newer to see the setting pictures.
-- **Tested with:** Distant Worlds 2 version 1.3.8.4.
+- **Tested with:** Distant Worlds 2 version 1.3.8.8.
 
 ## What it does
 
@@ -56,7 +56,7 @@ Traffic grows with the colony, in steps:
 
 ### Day and night
 
-Hubs and craft are lit by the system's star and fall into the planet's shadow on the night side, where the hubs' windows and floodlights glow softly. Hubs drift slowly round the planet.
+Hubs and craft are lit by the system's star, with a soft sheen on their hulls, and fall into the planet's shadow on the night side. There the hubs' windows and floodlights come up in each race's own light color, and a ring of small landing lights marks the gap where the traffic flies in. In sunlight the lights stay soft. Hubs drift slowly round the planet.
 
 ![A Haakonish hub on the night side, over the city lights](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/traffic/haakonish-hub-night-side.jpg)
 

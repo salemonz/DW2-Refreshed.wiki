@@ -4,7 +4,7 @@
 
 ## At a glance
 
-- **Current version:** [0.9.8](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Orbital-Traffic-v0.9.8)
+- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Orbital-Traffic-v1.0.0)
 - **Steam Workshop:** [Refreshed Orbital Traffic](https://steamcommunity.com/sharedfiles/filedetails/?id=3842774959)
 - **What it touches:** visual only. No real ships, nothing to select, nothing that changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -94,6 +94,13 @@ Open the **DW2 Mod Launcher**, select **Refreshed Orbital Traffic**, and open it
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.0 (2026-12-20)**
+- Hub lights now show in each race's own color (cyan, blue and green lights were coming out mint, violet and yellowish).
+- Hub windows and floodlights are softer in sunlight and brighter on the night side.
+- Small landing lights ring the gap of each hub, where the traffic flies in.
+- Gizurean and Teekan hubs have new deck textures: finer carapace plates for the Gizurean, calm rings of deck panels for the Teekan.
+- Hubs and craft shade smoothly on curved surfaces instead of facet by facet, with a faint sun highlight and edge light.
 
 **0.9.8 (2026-11-30)**
 - Signed release: DW2 Mod Launcher can now confirm this update comes from the mod's author. Nothing in the game changes.

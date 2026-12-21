@@ -26,6 +26,7 @@
 - [Ship Textures: Gizurean](Refreshed-Ship-Textures-Gizurean)
 - [Ship Textures: Haakonish](Refreshed-Ship-Textures-Haakonish)
 - [Ship Textures: Ikkuro](Refreshed-Ship-Textures-Ikkuro)
+- [Ship Textures: Shakturi](Refreshed-Ship-Textures-Shakturi)
 
 **Galaxy and planets**
 - [Galaxy and Overlays](Refreshed-Galaxy-and-Overlays)

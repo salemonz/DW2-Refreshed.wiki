@@ -2,8 +2,8 @@
 
 ## At a glance
 
-- **Current version:** 1.0.0
-- **Steam Workshop:** Refreshed Ship Textures: Shakturi
+- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Shakturi-v1.0.0)
+- **Steam Workshop:** [Refreshed Ship Textures: Shakturi](https://steamcommunity.com/sharedfiles/filedetails/?id=3856347564)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
 - **Where you see it:** every Shakturi ship, fighter, drone and station, in the system view and up close.
@@ -62,5 +62,5 @@ The fighter, bomber and drone texture is in the same bone and blood, so the craf
 
 ## Version history
 
-**1.0.0**
+**1.0.0** (2026-12-14)
 - First release: every Shakturi ship and station retextured.

@@ -311,6 +311,9 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
+**1.0.27 (not yet released)**
+- Fixed: a system's badge flickered open and closed while the mouse was on it, with the fuel drop and hub, Troop HQ and staging zone symbols beside the star. The badge now stays open while you point at it, and pointing at a system no longer moves other names.
+
 **1.0.26 (2026-12-21)**
 - A calmer galaxy map. Away from the mouse, a system shows only what helps you at that distance: your colonies' and every capital's names, then every settled system as you zoom in, on one line without a panel. Point at a system, select it or zoom in close for the full badge. Stars you haven't visited are smaller and dimmer. To go back to the badges as they were, set Labels to Full in the new Map display window.
 - Systems where you only have stations get a thin bracket around the star, with symbols beside it for your fuel, bases and mining. A blue drop marks where you mine fuel at every distance, and your other fuel stores as you zoom in.

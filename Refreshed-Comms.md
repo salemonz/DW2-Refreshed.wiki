@@ -4,7 +4,7 @@
 
 ## At a glance
 
-- **Current version:** [0.6.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Comms-v0.6.0) (beta)
+- **Current version:** [0.6.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Comms-v0.6.3) (beta)
 - **Steam Workshop:** [Refreshed Comms](https://steamcommunity.com/sharedfiles/filedetails/?id=3860066890)
 - **Beta:** everything works and has been tested in long games, but the lines and pacing are still being tuned. If a line reads wrong, or comms get too busy or too quiet, say so in the Workshop comments or [report it here](https://github.com/salemonz/DW2-Refreshed/issues).
 - **What it touches:** text on screen only. Comms report what happens; they change nothing in the game.
@@ -21,11 +21,13 @@ In vanilla, ships fight and die and you barely notice, and there's no easy way t
 - **Full** (the default): each new message floats briefly just under the ship, fleet or colony saying it, with its symbol, gauges and name over the text, and the chat box keeps every line so you can read back what faded.
 - **Chat box only:** the chat box alone.
 
-The small switch left of the **Local** tab changes the view in play: it shows the view in use (an eye in a box for Full, three lines of text for the chat box). The comms button at the chat box's lower left opens and closes comms. **Closed means quiet:** only the button shows, with no count of missed messages and no sound.
+The small switch left of the **Local** tab changes the view in play: it shows the view in use (an eye in a box for Full, three lines of text for the chat box). The comms button at the chat box's lower corner opens and closes comms. **Closed means quiet:** only the button shows, with no count of missed messages and no sound.
 
 ### The chat box
 
 The chat box sits above the selection panel at the lower left, as wide as the panel. It's meant to be left open: at rest it has no frame, just text over a soft shadow, older lines dimmed. The frame, close button and scrollbar appear with the mouse over it. Empty space in it clicks through to the map. While an empire list at the top left is expanded, the chat box steps aside.
+
+Prefer it on the other side? Set **Comms position** to Right in the settings: the chat box then sits above the buttons at the lower right, with the comms button at its lower right corner. The game's message banners stop above it, so the two never overlap.
 
 Each message is one line:
 
@@ -61,7 +63,7 @@ The tabs run along the bottom of the chat box, right of the button.
 
 ### Who speaks
 
-- **Fleets** speak for their ships about the fight: enemy sighted and how many, engaging, taking fire (and how many of their ships), a loss, a kill, reinforcements, the enemy retreating or fled, pursuing, all clear.
+- **Fleets** speak for their ships about the fight: enemy sighted and how many, engaging, taking fire (and how many of their ships), a loss, a kill, reinforcements, the enemy retreating or fled, pursuing, all clear. "They've jumped out" and "all clear" come only once no hostile ship you can see is left in the system; when only some of them run, the fleet calls out the one that is leaving.
 - **Each ship** reports its own condition, never grouped: shields below half, shields failing, armor gone, hull hit, going down, its retreat, and heading for repairs afterwards. Each call comes once and only again after the ship has been repaired.
 - **A ship in no fleet** speaks for itself about everything.
 - **Civilians** (freighters, miners, passenger liners, explorers, constructors, colony ships) are chattier than warships: they call for help, panic and run, each type in its own words. A colony ship's crew worries about its sleepers.
@@ -94,10 +96,11 @@ Idle chatter goes quiet above 2x game speed, and while that system has a fight.
 
 Every line fits its speaker. Content is layered:
 
-- **Race:** all 13 playable races speak in their own voice, built from their lore, temperament and personality: how they talk, what they care about, how they panic, what they call their escape craft. Proud Mortalen warriors welcome a worthy fight and never apologize for it; Teekan traders count the cost of every dent; the Wekkarus speak slowly of the deep; Gizurean shout as a swarm. Other races speak a plain voice.
+- **Race:** all 13 playable races speak in their own voice, built from their lore, temperament and personality: how they talk, what they care about, how they panic, what they call their escape craft. Proud Mortalen warriors welcome a worthy fight and never apologize for it; Teekan traders count the cost of every dent; the Wekkarus speak slowly of the deep; Gizurean are always hungry and very sure of themselves; Zenox tell stories about everything. Other races speak a plain voice.
 - **Persona:** each fleet and warship has a character, kept for the whole game: plain, bold, careful, commanding, unsure, unruly or ruthless, each told the way its race would. A fleet whose admiral has character traits takes its persona from them.
 - **Government:** a hive mind says "we" and feels its losses as one body; republics, monarchies, guilds, technocracies and the rest show through in some of the lines.
-- **Pirates** have a voice of their own, raiders, smugglers and mercenaries alike: shares, the take, the crew's vote.
+- **Pirates** have a voice of their own, raiders, smugglers and mercenaries alike: shares, the take, the crew's vote. Anyone who lives on a planet is "dirtborne".
+- **To strangers:** taunts and greetings for foreign ships are more theatrical than what a crew says to its own.
 - **Against one enemy:** a few lines come up only against an old foe.
 
 Recent lines aren't repeated.
@@ -117,6 +120,7 @@ Open the **DW2 Mod Launcher**, select **Refreshed Comms**, and open its mod sett
 |---|---|---|---|
 | Open comms when a game starts | On, Off | On | Show the chat box as soon as a game starts or loads. Off: only the comms button shows until you click it. |
 | Comms view | Full, Chat box only | Full | Full: each new message floats briefly under its speaker, and the chat box keeps every line. Chat box only: the chat box alone. The switch left of the Local tab changes it in play. |
+| Comms position | Left, Right | Left | Left: above the selection panel. Right: above the buttons at the lower right, with the game's message banners kept above the chat box. |
 | Follow the camera into battles | On, Off | On | Comms switch to a battle's tab while you look at its system, and back to Local when you look away. Off: Local points to the battle and you click in. |
 | Idle chatter on Local | On, Off | On | Your ships' and stations' routine talk on Local, zoomed in close in peacetime. Off: Local only points you to battles. |
 | Enemy taunts | On, Off | On | Now and then an enemy warship hails yours: a threat, gloating or defiance. |
@@ -143,7 +147,7 @@ The lines are plain text files in the mod's `lines\en\` folder, one file per voi
 
 ## Troubleshooting
 
-- **No messages:** open comms with the button above the selection panel's left end. Only your own empire speaks.
+- **No messages:** open comms with the button above the selection panel's left end (or, with **Comms position** on Right, above the buttons at the lower right). Only your own empire speaks.
 - **Local is quiet:** zoom in close on a ship, station or colony and hold the camera still a few seconds, at 2x game speed or slower. Check that **Idle chatter on Local** is on and **Chatter level** isn't Minimal.
 - **Too much or too little:** change **Chatter level**, or turn **Enemy taunts** or **Idle chatter on Local** off.
 - **Messages float over the screen and you'd rather they didn't:** set **Comms view** to Chat box only, or click the switch left of the Local tab.
@@ -151,6 +155,19 @@ The lines are plain text files in the mod's `lines\en\` folder, one file per voi
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**0.6.3 (2026-12-22)**
+- New setting **Comms position**: Left (as before) or Right, above the buttons at the lower right.
+- Fixed: ships no longer say the enemy is gone while enemies are still in the system.
+- Lines: 11 races and the pirates revised with more character, with new taunts and greetings for foreign ships. Raiders, smugglers and mercenaries have taunts of their own.
+- Lines: races no longer mention old history that the game's stories reveal.
+- Line packs can aim lines at any enemy that isn't a pirate (`vs empires`, see `lines\README.txt`).
+
+**0.6.2 (2026-12-20)**
+- Lines: Teekan first-contact calls reworded to sound more like traders.
+
+**0.6.1 (2026-12-20)**
+- Workshop page only: the preview picture and the beta note.
 
 **0.6.0 (2026-12-20)**
 - First release (beta), on Steam and in DW2 Mod Launcher's Browse Mod Catalog.

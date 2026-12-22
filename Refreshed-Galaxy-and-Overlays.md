@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.26](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.26)
+- **Current version:** [1.0.27](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.27)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -311,7 +311,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.27 (not yet released)**
+**1.0.27 (2026-12-21)**
 - Fixed: a system's badge flickered open and closed while the mouse was on it, with the fuel drop and hub, Troop HQ and staging zone symbols beside the star. The badge now stays open while you point at it, and pointing at a system no longer moves other names.
 
 **1.0.26 (2026-12-21)**

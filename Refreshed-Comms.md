@@ -29,6 +29,8 @@ The chat box sits above the selection panel at the lower left, as wide as the pa
 
 Prefer it on the other side? Set **Comms position** to Right in the settings: the chat box then sits above the buttons at the lower right, with the comms button at its lower right corner. The game's message banners stop above it, so the two never overlap.
 
+![Comms position on Right: the chat box above the buttons at the lower right, in a battle over Karusos](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/comms/chat-box-right.jpg)
+
 Each message is one line:
 
 - the date (month.day);

@@ -60,7 +60,7 @@ The game's thick ring sat on top of the ship you picked. This mod uses a thin sq
 
 #### The Map display window
 
-The Map display button sits to the left of the game's zoom buttons (bottom right). It opens a window for how the map looks while you play. Your choices are kept between games, and the button turns orange while anything isn't at its default.
+The Map display button (stacked map layers) sits to the left of the game's zoom buttons (bottom right). It opens a window for how the map looks while you play. Your choices are kept between games, and the button turns orange while anything isn't at its default.
 
 - **Labels:** Calm (the default: quiet names and marks, details when you point at a system or zoom in) or Full (every system's badge, as before 1.0.26).
 - **Fuel marks:** On or Off, a drop beside each system where you have fuel. With Off, a low or empty refueling point at your colonies still shows. Only with Calm labels.
@@ -315,7 +315,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 - A calmer galaxy map. Away from the mouse, a system shows only what helps you at that distance: your colonies' and every capital's names, then every settled system as you zoom in, on one line without a panel. Point at a system, select it or zoom in close for the full badge. Stars you haven't visited are smaller and dimmer. To go back to the badges as they were, set Labels to Full in the new Map display window.
 - Systems where you only have stations get a thin bracket around the star, with symbols beside it for your fuel, bases and mining. A blue drop marks where you mine fuel at every distance, and your other fuel stores as you zoom in.
 - Danger alerts say what the danger is: a skull for pirates, a creature for space creatures, and the exclamation mark for anything else. With calm labels they show only where you have a colony or a station; the rest are on the system's badge when you point at it, so old sightings no longer fill the map.
-- One Map display button replaces the three buttons beside the zoom buttons. Its window sets labels, fuel marks, territory, ships close in and ship symbols, says what each choice does, and has a reset. Your earlier choices are kept, and Shift + comma still works.
+- One Map display button (stacked map layers) replaces the three buttons beside the zoom buttons. Its window sets labels, fuel marks, territory, ships close in and ship symbols, says what each choice does, and has a reset. Your earlier choices are kept, and Shift + comma still works.
 - Names on the calm map move aside for rings, brackets and symbols, and hold still while you move the map.
 - Pointing at a system's label opens that system. Before, the game often opened a neighbor instead, or a system while you pointed at empty space.
 - Badges and panels are smaller on screens up to 1200 pixels high (1080p): they now match the size of the game's own interface. Overall overlay size still makes them bigger or smaller.

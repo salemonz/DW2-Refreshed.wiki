@@ -58,15 +58,19 @@ The game's thick ring sat on top of the ship you picked. This mod uses a thin sq
 
 ![The game's selection ring and this mod's reticle](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/reticle.gif)
 
-#### Three buttons
+#### The Map display window
 
-Three buttons sit to the left of the game's zoom buttons (bottom right). Your choices are kept between games. A button turns orange while it isn't at its default.
+The Map display button sits to the left of the game's zoom buttons (bottom right). It opens a window for how the map looks while you play. Your choices are kept between games, and the button turns orange while anything isn't at its default.
 
+- **Labels:** Calm (the default: quiet names and marks, details when you point at a system or zoom in) or Full (every system's badge, as before 1.0.26).
+- **Fuel marks:** On or Off, a drop beside each system where you have fuel. With Off, a low or empty refueling point at your colonies still shows. Only with Calm labels.
 - **Territory:** Full, Borders only (no fill, so the galaxy shows through) or Off.
 - **Ships close in:** Normal, Tactical (reticles on every ship, also **Shift + comma**) or Clean (nothing over the ships, for watching battles).
-- **Symbols:** opens the symbol window (click again to close it), where you set each ship and station role to Full, Faded or Hidden, or pick a set. The sets: Everything; Private sector faded (the default: freighter, passenger and mining ship symbols, and mining and resort stations, at about a fifth of their strength); Private sector hidden; and Military focus (warships, fleets, spaceports and defensive bases in full, the rest faded). A ship you hover or select always shows, and hidden ships can still be clicked.
+- **Ship symbols:** pick a set, or press "Choose symbols..." for the symbol window, where you set each ship and station role to Full, Faded or Hidden, or pick a set. The sets: Everything; Private sector faded (the default: freighter, passenger and mining ship symbols, and mining and resort stations, at about a fifth of their strength); Private sector hidden; and Military focus (warships, fleets, spaceports and defensive bases in full, the rest faded). A ship you hover or select always shows, and hidden ships can still be clicked.
 
-![The three buttons and their choices](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/buttons.png)
+"Reset to default" puts the whole window back. The launcher decides which features are on; this window decides how they look while you play.
+
+![The Map display window](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/buttons.png)
 
 The symbol window has a row for every ship and station role, in two columns. Each group's heading row sets the whole group at once (it shows no choice while the group is mixed), the sets run along the top ("Custom" shows when your choices match none of them), and "Reset to default" brings back Private sector faded. Choices apply in every view and to every empire, and are kept between games. Fighters and bombers have no symbols, and space creatures keep the game's own.
 
@@ -96,6 +100,24 @@ The game's wide travel, attack and flow arrows become **comet lines**: a thin li
 
 ![The game's arrows and this mod's comet lines, on the galaxy map and in a battle](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/arrows.jpg)
 
+#### Calm labels: what shows at each distance
+
+With Labels set to Calm, each system shows only what helps at that distance, on one line without a panel:
+
+- **Farthest out:** no names or alerts. Rings, hexagons, links, and a drop where you mine fuel.
+- **Far:** also your colonies' names, with an unhappy or angry face where approval is low, and alerts.
+- **Middle:** also every capital's name, and symbols for your bases and mining stations.
+- **Close:** the name of every settled system and every star you've explored, and your colonies' full badges.
+- **Point at or select a system** at any of these for its full badge.
+
+Stars no ship of yours has visited are smaller and dimmer. Names move aside for rings, brackets and symbols, and hold still while the map moves.
+
+- **Bracket around a star:** you have stations there but no colony or spaceport. To its right: a fuel drop, then your bases, then a pick for mining. Where stars are packed together only the fuel drop fits; point at the system for the rest.
+- **Fuel drops:** where you mine fuel (Caslon), a large drop at every distance. From the middle distance in, also a small drop where you hold 2,000 or more, and an amber or hollow red one where your own refueling point is low or empty.
+- **Danger alerts** name the cause: a skull for pirates, a creature for space creatures, an exclamation mark for anything else. They show where you have a colony or a station. Dangers elsewhere are on the system's badge when you point at it.
+
+![The same map with Full and with Calm labels](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/labels.jpg)
+
 #### Colony rings that tell you something
 
 - **Double ring:** a colony. **Single faint ring:** outposts only.
@@ -113,7 +135,7 @@ The game's wide travel, attack and flow arrows become **comet lines**: a thin li
 - **Stations on the badges:** station symbols stay off the galaxy map. The system badge lists them, a pick marks where your mining stations work, and hovering it (or a planet panel in the system view) lists what they mine.
 - **Resources:** hover a badge to see what else the system holds, in a gray tray (led by an outline pick) under what you mine. On your own systems this shows at all times when the game's Location Badges are set to Detailed. A sparkle after a name marks a super-luxury, or a resource your empire is short of that you don't mine there yet.
 - **Fuel stores:** how much fuel (Caslon) your colonies, spaceports and stations hold. The fuel drop after a system's name turns amber when it holds under 2,000 and becomes a hollow red drop when a refueling point of yours there has none. Hover a badge (or set the game's Location Badges to Detailed, for your systems) for a fuel row with the total and where it is ("17.8K · Colonies 14.4K · Stations 3.4K"). In the system view, planet panels show the amount beside the planet: after the troops on your colony, or after the mining row where your station holds it. A spaceport at a colony shares the colony's store, so it counts once. Only your own fuel counts, as in the On Hand column of the game's Resources & Stock Levels window; fuel other empires keep there is left out. Other empires' stores aren't shown: their refueling points keep the plain drop.
-- **Calmer system badges:** faint at rest, never piled up (your systems and capitals win the space), full strength when something's wrong. Alert discs for danger, enemy fleets, invasions, boarding, plagues (a green virus) and disasters (an ochre volcano); a planet's hover panel names the plague or disaster and how long it has left. Ground strength shows for every empire's colonies as the game shows it: exact for yours and those in sight, the game's estimate otherwise.
+- **System badges** (when you point at a system, close in, or everywhere with Full labels): faint at rest, never piled up (your systems and capitals win the space), full strength when something's wrong. Alert discs for danger (pirates, creatures or other), enemy fleets, invasions, boarding, plagues (a green virus) and disasters (an ochre volcano); a planet's hover panel names the plague or disaster and how long it has left. Ground strength shows for every empire's colonies as the game shows it: exact for yours and those in sight, the game's estimate otherwise.
 - **This mod's panels for every hover** (ships, fleets, bases, planets, stars, creatures, space items) and quieter planet panels in the system view. They follow the game's User interface size.
 - **Calm, readable colors:** every panel has a nearly dark background with a hint of its owner's color, and names, borders and ship symbols use each empire's own color, never oversaturated or washed toward white.
 - **Pings** as fixed-size markers: places waiting to be looked at, list items you point at, places a list highlights, and message locations, with a labeled arrow pointing the way when off screen.
@@ -135,7 +157,7 @@ Open the **DW2 Mod Launcher**, select **Refreshed Galaxy and Overlays**, and ope
 
 Each group's first switch turns the whole group back to the game's look; the switches under it turn single parts off. A setting grayed out in the launcher has no effect until the switch above it is on.
 
-Sizes: **Overlay size** scales everything this mod draws. On top of that, the game's own **User interface size** (Very Large and Extra Large make everything bigger) and **Ship and Base Symbols Scale** (ship symbols) also apply.
+Sizes: **Overlay size** scales everything this mod draws. On screens up to 1200 pixels high (1080p), Normal matches the game's own interface size. On top of that, the game's own **User interface size** (Very Large and Extra Large make everything bigger) and **Ship and Base Symbols Scale** (ship symbols) also apply.
 
 ### Galaxy map look
 
@@ -228,7 +250,7 @@ The first switch turns the whole group off and brings back the game's own overla
 | Clearer map pings | On / Off | On | Pings as fixed-size markers: a gold ring with ticks for places waiting to be looked at, a white ring with closing brackets for things pointed at in a list, slowly turning red-orange arcs for places a list shows (such as Dangerous Locations), and rings in a message's color for its location, with a labeled arrow about a third of the screen in from the edge when off screen.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/map-pings.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/map-pings.jpg" width="320" alt="Clearer map pings"></a> |
 | Comet lines for travel and attacks | On / Off | On | Where ships go, what attacks what, and resource flows as thin lines with pulses running along them, in place of the game's wide arrows. In battles they pass under the ships.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/direction-lines.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/direction-lines.jpg" width="320" alt="Comet lines for travel and attacks"></a> |
 | Overlay shadows | On / Off | On | The same small drop shadow as the ship symbols on circles around systems, lines between systems, travel lines and arrows, the selection circle, fuel range and colony markers. |
-| Territory and ship view buttons | On / Off | On | Adds the buttons left of the game's zoom buttons (Territory, Ships close in, Symbols). Off hides them.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlay-buttons.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlay-buttons.jpg" width="320" alt="Territory and ship view buttons"></a> |
+| Map display button | On / Off | On | A button left of the game's zoom buttons that opens the [Map display window](#the-map-display-window): labels, fuel marks, territory, ships close in and ship symbols. Off hides the button; what you chose in the window still applies.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlay-buttons.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlay-buttons.jpg" width="320" alt="Map display button"></a> |
 | Clearer system names | On / Off | On | Draws system names brighter, with a dark outline, so they stand out from the background. |
 
 ### Build screens
@@ -279,13 +301,25 @@ A ping returns its id (above 0). Otherwise: 0 nothing done, -1 this mod's pings 
 - **The launcher's status line says "Bundle not loaded".** The game didn't load the mod's art and shaders. Check that the mod is enabled in the mod list, then reinstall it (unsubscribe and resubscribe on the Workshop) if it still shows.
 - **A setting does nothing.** Most settings need a game restart. Also check that it isn't grayed out under a group switch, and read the mod's status line in the launcher: it says when a part is left to another mod (for example upright symbols).
 - **Everything got bigger after 1.0.1.** Overlay size now starts one step up. Pick Smaller for the old Normal size; if you had picked Larger before, you now get the biggest size, so pick Normal to go back.
-- **Territory, reticles or civilian ships seem missing.** Check the three buttons left of the zoom buttons. A button that isn't at its default turns orange.
+- **System badges or star names seem missing.** Labels start at Calm since 1.0.26. Point at a system or zoom in to see its badge, or set Labels to Full in the Map display window.
+- **Territory, reticles or civilian ships seem missing.** Open the Map display window (the button left of the zoom buttons; it turns orange while anything isn't at its default) and press "Reset to default".
+- **Badges and panels got smaller after 1.0.26.** On screens up to 1200 pixels high they now match the game's own interface size. Pick Larger in Overall overlay size, or a larger User interface size in the game.
 - **Symbols, badges or panels are too small or too large.** Change Overlay size, or the game's User interface size and Ship and Base Symbols Scale.
 - **You want the game's look back for one part.** Turn off that group's first switch ("Use this mod's ship symbols", "...panels" or "...map overlays").
 
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.26 (not yet released)**
+- A calmer galaxy map. Away from the mouse, a system shows only what helps you at that distance: your colonies' and every capital's names, then every settled system as you zoom in, on one line without a panel. Point at a system, select it or zoom in close for the full badge. Stars you haven't visited are smaller and dimmer. To go back to the badges as they were, set Labels to Full in the new Map display window.
+- Systems where you only have stations get a thin bracket around the star, with symbols beside it for your fuel, bases and mining. A blue drop marks where you mine fuel at every distance, and your other fuel stores as you zoom in.
+- Danger alerts say what the danger is: a skull for pirates, a creature for space creatures, and the exclamation mark for anything else. With calm labels they show only where you have a colony or a station; the rest are on the system's badge when you point at it, so old sightings no longer fill the map.
+- One Map display button replaces the three buttons beside the zoom buttons. Its window sets labels, fuel marks, territory, ships close in and ship symbols, says what each choice does, and has a reset. Your earlier choices are kept, and Shift + comma still works.
+- Names on the calm map move aside for rings, brackets and symbols, and hold still while you move the map.
+- Pointing at a system's label opens that system. Before, the game often opened a neighbor instead, or a system while you pointed at empty space.
+- Badges and panels are smaller on screens up to 1200 pixels high (1080p): they now match the size of the game's own interface. Overall overlay size still makes them bigger or smaller.
+- Badge opacity also sets how strong the calm names are.
 
 **1.0.25 (2026-12-20)**
 - A message's map ping no longer stays on screen while its preview stays open under a resting mouse: after 20 seconds the arrow and its label fade, as when the mouse moves away.

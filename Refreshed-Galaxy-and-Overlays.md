@@ -311,6 +311,9 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
+**1.0.28 (not yet released)**
+- Fixed: the game could crash to desktop while the mouse moved over the galaxy map (since 1.0.26). Thank you to the players who sent reports.
+
 **1.0.27 (2026-12-21)**
 - Fixed: a system's badge flickered open and closed while the mouse was on it, with the fuel drop and hub, Troop HQ and staging zone symbols beside the star. The badge now stays open while you point at it, and pointing at a system no longer moves other names.
 

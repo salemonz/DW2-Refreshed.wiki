@@ -4,7 +4,7 @@
 
 ## At a glance
 
-- **Current version:** [0.6.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Comms-v0.6.3) (beta)
+- **Current version:** [0.6.4](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Comms-v0.6.4) (beta)
 - **Steam Workshop:** [Refreshed Comms](https://steamcommunity.com/sharedfiles/filedetails/?id=3860066890)
 - **Beta:** everything works and has been tested in long games, but the lines and pacing are still being tuned. If a line reads wrong, or comms get too busy or too quiet, say so in the Workshop comments or [report it here](https://github.com/salemonz/DW2-Refreshed/issues).
 - **What it touches:** text on screen only. Comms report what happens; they change nothing in the game.
@@ -157,6 +157,9 @@ The lines are plain text files in the mod's `lines\en\` folder, one file per voi
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**0.6.4 (2026-12-22)**
+- Settings: **Comms position** shows a preview picture of Left and Right in the launcher.
 
 **0.6.3 (2026-12-22)**
 - New setting **Comms position**: Left (as before) or Right, above the buttons at the lower right.

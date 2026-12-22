@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [3.1.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v3.1.2)
+- **Current version:** [3.1.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v3.1.3)
 - **Steam Workshop:** [Refreshed Shipset Color Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3833408745)
 - **New name:** this mod was **Refreshed Shipset Colors** until 3.0.0. Its named colors moved to [Refreshed Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes); install it to keep them.
 - **What it touches:** ship looks only. It doesn't change any game data.
@@ -157,6 +157,7 @@ Open the **DW2 Mod Launcher**, select **Refreshed Shipset Color Framework**, and
 - **An empire's ships are nearly black or gray.** Very dark and gray empire colors use the empire's secondary color; if that's dark too, pick a brighter empire color.
 - **No Empire Color button on the new game page.** It's in [Refreshed Flags v2](Refreshed-Flags).
 - **A race or ship has no colors.** Only the game's own shipsets have colors, a few ships have no painted parts (see the table above), and ships from other mods keep their own look.
+- **The Ship Color button is missing on the new game page, with a "Ship color button failed" error.** Update to 3.1.3 or later. Older versions failed when a translation or another mod changed the game's "Empire Flag" or "Fleet Flag" text.
 - **No Ship Painter button.** It shows only for races with a Refreshed Ship Textures pack installed and up to date (the mod's status may say a pack "has older painter masks": update that pack). Gizurean and other races without a pack have no painter.
 - **A painted color doesn't show on some parts.** Machinery (turret bodies, engine housings), glass, lights, decals and wear marks keep their look under any paint, by design. Dark colors on dark hulls (Navy or Black on Dhayut or Mortalen as the main color) barely show.
 - **A Mortalen ship shows the painted shield, not my emblem.** The cruiser always does (its crest is mirrored). On other ships: check the setting **Empire emblems on hull crests**, and that the flag has an emblem on a plain field.
@@ -164,6 +165,9 @@ Open the **DW2 Mod Launcher**, select **Refreshed Shipset Color Framework**, and
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**3.1.3 (2026-12-22)**
+- Fixed: the Ship Color button was missing from new-game setup, with an error message, when a translation or another mod changed the game's "Empire Flag" or "Fleet Flag" text.
 
 **3.1.2 (2026-12-09)**
 - Ship Painter: on races whose hulls are bare metal (Wekkarus, with Refreshed Ship Textures: Wekkarus 1.0.1 or later), painted areas now read as paint instead of colored chrome, so bright colors and white come out as chosen and stay visible on the shadow side. Unpainted parts keep their metal finish.

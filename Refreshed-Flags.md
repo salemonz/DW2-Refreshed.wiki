@@ -2,11 +2,11 @@
 
 ## At a glance
 
-- **Current version:** [1.1.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Flags-v1.1.1)
+- **Current version:** [1.1.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Flags-v1.1.2)
 - **Steam Workshop:** [Refreshed Flags v2](https://steamcommunity.com/sharedfiles/filedetails/?id=3829956114)
 - **What it touches:** flag art and the flag picker. It changes no game data: the flags live in their own folder, and the picker and editor changes are made in code.
 - **Existing saves:** safe to add to a running game. AI flags change only for empires created afterwards.
-- **Requirements:** the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases). It does not work through the game's own Modifications menu. Tested with Distant Worlds 2 version 1.3.8.4.
+- **Requirements:** the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases). It does not work through the game's own Modifications menu. Tested with Distant Worlds 2 version 1.3.8.8.
 
 This is the new version of Refreshed Flags. If you use the old Refreshed Flags or any of the per-race Refreshed Flags mods, unsubscribe from them first (see [Compatibility](#compatibility) about old saves).
 
@@ -90,12 +90,16 @@ Open the DW2 Mod Launcher, select Refreshed Flags v2 in the mod list and open it
 
 - **An empire shows no flag.** Its save uses a flag from the old Refreshed Flags mods, or from this mod after you removed it. Open the Game Editor from the game menu, pick the empire, click its Flag button and choose a new flag.
 - **AI empires still fly only the standard flags.** Check that "AI empires use all flags" is on. It only affects empires created after you turn it on, so existing AI empires keep their flags. Start a new game to see it.
+- **The Empire Color button is missing on the new game page, with a "Empire color button failed" error.** Update to 1.1.2 or later. Older versions failed when a translation or another mod changed the game's "Empire Flag" or "Fleet Flag" text.
 - **Two Empire Color buttons, or none where you expect one.** Update Refreshed Shipset Color Framework (formerly Refreshed Shipset Colors) to the current version along with this mod.
 - **The mod doesn't seem to load.** It needs the DW2 Mod Launcher. Start the game through the launcher with the mod enabled; the game's own Modifications menu can't run it.
 
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.1.2** (2026-12-22)
+- Fixed: the Empire Color button was missing from new-game setup, with an error message, when a translation or another mod changed the game's "Empire Flag" or "Fleet Flag" text.
 
 **1.1.1** (2026-12-11)
 - Faster new-game setup: the game no longer reads every flag's colors again each time it lists the flags (five or more times per setup). Opening the setup and changing pages or flags no longer stutters with this mod's 381 flags.

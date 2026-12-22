@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.25](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.25)
+- **Current version:** [1.0.26](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.26)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -311,7 +311,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.26 (not yet released)**
+**1.0.26 (2026-12-21)**
 - A calmer galaxy map. Away from the mouse, a system shows only what helps you at that distance: your colonies' and every capital's names, then every settled system as you zoom in, on one line without a panel. Point at a system, select it or zoom in close for the full badge. Stars you haven't visited are smaller and dimmer. To go back to the badges as they were, set Labels to Full in the new Map display window.
 - Systems where you only have stations get a thin bracket around the star, with symbols beside it for your fuel, bases and mining. A blue drop marks where you mine fuel at every distance, and your other fuel stores as you zoom in.
 - Danger alerts say what the danger is: a skull for pirates, a creature for space creatures, and the exclamation mark for anything else. With calm labels they show only where you have a colony or a station; the rest are on the system's badge when you point at it, so old sightings no longer fill the map.

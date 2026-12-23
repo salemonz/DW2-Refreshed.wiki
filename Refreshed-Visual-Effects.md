@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.46](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.46)
+- **Current version:** [1.0.47](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.47)
 - **Steam Workshop:** [Refreshed Visual Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=3835033391)
 - **What it touches:** visual only. Nothing changes damage, range, accuracy, or who wins a fight.
 - **Saves:** safe to add to a game in progress. Works on new games and existing saves.
@@ -219,6 +219,12 @@ With shield shimmer off, shots still stop at the shield as long as any weapon lo
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**[1.0.47](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.47) (2026-12-23)**
+- Zooming out while a station or ship is exploding no longer leaves its hull stuck on screen at close-up size until the final blast. Pieces of a broken ship also stay in place in the system view.
+- Stations and ships now explode in full when seen from far out. Past a certain zoom, the blasts and the final flash were missing, and a large station just vanished.
+- Area weapon bursts also show from far out now. They were missing past the same zoom.
+- Loading a save right after starting the game is safer: the mod's shader preparation no longer touches ship materials the game is still loading. No visible problem was ever seen from it.
 
 **[1.0.46](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.46) (2026-12-20)**
 - Small and fighter Forge Rail Batteries now fire like the rest of their family: white darts trailing blue sparks, with a cold blue-white flash. They used to look like cannons.

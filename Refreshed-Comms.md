@@ -4,7 +4,7 @@
 
 ## At a glance
 
-- **Current version:** [0.6.4](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Comms-v0.6.4) (beta)
+- **Current version:** [0.6.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Comms-v0.6.5) (beta)
 - **Steam Workshop:** [Refreshed Comms](https://steamcommunity.com/sharedfiles/filedetails/?id=3860066890)
 - **Beta:** everything works and has been tested in long games, but the lines and pacing are still being tuned. If a line reads wrong, or comms get too busy or too quiet, say so in the Workshop comments or [report it here](https://github.com/salemonz/DW2-Refreshed/issues).
 - **What it touches:** text on screen only. Comms report what happens; they change nothing in the game.
@@ -27,7 +27,7 @@ The small switch left of the **Local** tab changes the view in play: it shows th
 
 The chat box sits above the selection panel at the lower left, as wide as the panel. It's meant to be left open: at rest it has no frame, just text over a soft shadow, older lines dimmed. The frame, close button and scrollbar appear with the mouse over it. Empty space in it clicks through to the map. While an empire list at the top left is expanded, the chat box steps aside.
 
-Prefer it on the other side? Set **Comms position** to Right in the settings: the chat box then sits above the buttons at the lower right, with the comms button at its lower right corner. The game's message banners stop above it, so the two never overlap.
+Prefer it on the other side? Set **Comms position** to Right in the settings: the chat box then sits above the buttons at the lower right, with the comms button at its lower right corner. The game's message banners stop above it, so the two never overlap. When one of the game's popups or decision windows covers that spot, comms hide until it closes.
 
 ![Comms position on Right: the chat box above the buttons at the lower right, in a battle over Karusos](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/comms/chat-box-right.jpg)
 
@@ -157,6 +157,9 @@ The lines are plain text files in the mod's `lines\en\` folder, one file per voi
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**0.6.5 (2026-12-23)**
+- Fixed: with **Comms position** on Right, the chat box no longer draws over the game's message popups and decision windows. It hides while one covers it and comes back when the popup closes.
 
 **0.6.4 (2026-12-22)**
 - Settings: **Comms position** shows a preview picture of Left and Right in the launcher.

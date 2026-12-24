@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.28](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.28)
+- **Current version:** [1.0.29](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.29)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -311,7 +311,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.29 (not yet released)**
+**1.0.29 (2026-12-24)**
 - Fixed: a planet's rings were cut away in a box around its panel. The rings now run right up to the panel.
 
 **1.0.28 (2026-12-22)**

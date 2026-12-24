@@ -10,7 +10,7 @@
 **Ships and battles**
 - [Lighting](Refreshed-Lighting)
 - [Visual Effects](Refreshed-Visual-Effects)
-- [Comms](Refreshed-Comms) (beta)
+- [Comms](Refreshed-Comms)
 - [Shipset Color Framework](Refreshed-Shipset-Color-Framework)
 - [Vanilla Texture Color Schemes](Refreshed-Vanilla-Texture-Color-Schemes)
 - [Ship Textures: Human](Refreshed-Ship-Textures-Human)

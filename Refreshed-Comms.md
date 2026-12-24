@@ -4,9 +4,9 @@
 
 ## At a glance
 
-- **Current version:** [0.6.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Comms-v0.6.5) (beta)
+- **Current version:** [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Comms-v1.0.0)
 - **Steam Workshop:** [Refreshed Comms](https://steamcommunity.com/sharedfiles/filedetails/?id=3860066890)
-- **Beta:** everything works and has been tested in long games, but the lines and pacing are still being tuned. If a line reads wrong, or comms get too busy or too quiet, say so in the Workshop comments or [report it here](https://github.com/salemonz/DW2-Refreshed/issues).
+- **Feedback:** if a line reads wrong, or comms get too busy or too quiet, say so in the Workshop comments or [report it here](https://github.com/salemonz/DW2-Refreshed/issues).
 - **What it touches:** text on screen only. Comms report what happens; they change nothing in the game.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
 - **Requires:** the [DW2 Mod Launcher](https://github.com/lucky-wolf/DW2-Mod-Launcher/releases).
@@ -82,15 +82,18 @@ The tabs run along the bottom of the chat box, right of the button.
 
 Local is for peacetime. It only speaks when you settle the camera close on something: zoomed in, the speaker near the center of the view, the camera still for a few seconds. The ship, station or colony you have selected speaks first. Following a freighter, you'll hear its run; scrolling around giving orders, Local stays quiet.
 
-- Freighters ask port control for docking, and spaceports, mining stations and colonies answer; some exchanges run a few lines, and a few get testy.
-- Miners at the seam, constructors at their site, new ships leaving the yard.
+- Ships talk about what they are really doing: one on its way in asks for a berth, one leaving says so, and one going to be broken up knows it's the last trip.
+- Spaceports, mining stations and colonies answer the ships that call them; some exchanges run a few lines, and a few get testy.
+- Miners at the seam or drawing gas, constructors at their site, new ships leaving the yard.
 - Explorers report what they find: the star, planets, rich deposits, habitable worlds.
 - Stations make announcements: resorts, research stations, defense bases.
-- Your ships greet each other, and now and then a civilian complains to the local authorities.
+- Your ships greet each other and chat about sports and festivals, odd things seen out there and broken equipment, and now and then a civilian complains to the local authorities.
+- Civilians ask your warships for war stories and secrets; each race has its own way of not answering.
+- **News:** ships, stations and colonies pass on what is really happening in your empire and around it: raids and sieges, wars, lost ships, new technology, colonies' moods, pirate bases, ruins, newly charted systems and places worth seeing.
 - Warnings of pirates and space creatures in the system.
 - **Discoveries** (ruins, derelicts, finds) show on Local wherever you are looking.
 
-Idle chatter goes quiet above 2x game speed, and while that system has a fight.
+Everything said on Local shares one pace, with a longer quiet spell after a long conversation. Idle chatter goes quiet above 2x game speed, and while that system has a fight.
 
 ![Local at Elaux Spaceport: port control and freighters](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/comms/port-local.png)
 
@@ -99,7 +102,7 @@ Idle chatter goes quiet above 2x game speed, and while that system has a fight.
 Every line fits its speaker. Content is layered:
 
 - **Race:** all 13 playable races speak in their own voice, built from their lore, temperament and personality: how they talk, what they care about, how they panic, what they call their escape craft. Proud Mortalen warriors welcome a worthy fight and never apologize for it; Teekan traders count the cost of every dent; the Wekkarus speak slowly of the deep; Gizurean are always hungry and very sure of themselves; Zenox tell stories about everything. Other races speak a plain voice.
-- **Persona:** each fleet and warship has a character, kept for the whole game: plain, bold, careful, commanding, unsure, unruly or ruthless, each told the way its race would. A fleet whose admiral has character traits takes its persona from them.
+- **Persona:** each fleet and warship has a character, kept for the whole game: plain, bold, careful, commanding, unsure, unruly or ruthless, each told the way its race would. A fleet whose admiral has character traits takes its persona from them. Commanders keep their persona in peacetime, in small talk, news and how they dodge a question.
 - **Government:** a hive mind says "we" and feels its losses as one body; republics, monarchies, guilds, technocracies and the rest show through in some of the lines.
 - **Pirates** have a voice of their own, raiders, smugglers and mercenaries alike: shares, the take, the crew's vote. Anyone who lives on a planet is "dirtborne".
 - **To strangers:** taunts and greetings for foreign ships are more theatrical than what a crew says to its own.
@@ -138,6 +141,10 @@ The lines are plain text files in the mod's `lines\en\` folder, one file per voi
 - **Only your own empire speaks**: your ships, stations and colonies, plus the odd enemy hail.
 - **Performance:** a fraction of a millisecond per frame. Ships are checked twice a second, and only those in or near a fight closely.
 
+## Credits
+
+fateash collaborated on many of the peacetime conversations and inspired many more.
+
 ## Compatibility
 
 - **Works alone.** Ships show the game's own symbols.
@@ -157,6 +164,19 @@ The lines are plain text files in the mod's `lines\en\` folder, one file per voi
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.0 (2026-12-24)**
+- Out of beta.
+- Ships talk about what they are really doing, and miners at gas giants talk about gas, not ore.
+- News on Local: what is really happening in your empire and around it.
+- Ships chat with each other more, and civilians ask your warships questions they won't answer.
+- Your warships' commanders keep their personality in peacetime.
+- Over 20,000 new lines, nearly all peacetime, so you hear the same one far less often. They don't mean more talk: Local now shares one pace, a little calmer at busy ports. fateash collaborated on many of the new conversations and inspired many more.
+- Fixed: a ship that has told everyone to abandon it no longer goes on to call its shields, fight back or retreat.
+- Fixed: when a fight starts, the first call is the enemy sighted, not the damage.
+- Fixed: fewer messages that contradict themselves.
+- Fixed: with Refreshed Visual Effects, a kill is called as soon as the enemy ship is lost, not after its last explosion.
+- Fixed: wording such as "one Human raider ships" and "a Ackdarian raider".
 
 **0.6.5 (2026-12-23)**
 - Fixed: with **Comms position** on Right, the chat box no longer draws over the game's message popups and decision windows. It hides while one covers it and comes back when the popup closes.

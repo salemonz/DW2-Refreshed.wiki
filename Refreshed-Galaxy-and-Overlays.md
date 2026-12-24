@@ -311,6 +311,9 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
+**1.0.29 (not yet released)**
+- Fixed: a planet's rings were cut away in a box around its panel. The rings now run right up to the panel.
+
 **1.0.28 (2026-12-22)**
 - Fixed: the game could crash to desktop while the mouse moved over the galaxy map (since 1.0.26). Thank you to the players who sent reports.
 

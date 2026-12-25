@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.12.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.12.1)
+- **Current version:** [1.12.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.12.2)
 - **Steam Workshop:** [Refreshed Planets and Stars](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress. Works on new games and existing saves.
@@ -214,6 +214,9 @@ If you changed the sliders in a version before 1.3.0, your values stay in use un
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.12.2 (2026-12-25)**
+- Planet rings no longer shift back and forth between two patterns. The thin ringlets came from a calculation that graphics cards could round two ways, so their spacing could jump from one frame to the next; it now always gives the same result. The fine details of each planet's rings change once with this update.
 
 **1.12.1 (2026-12-16)**
 - Faster close-ups with the same look. Worlds with clouds that fill most of the screen now take about 20 to 30% less time per frame (a continental world up close 16.7 to 12.1 ms, an ocean world 15.5 to 12.5 ms, both at 2560x1440 on an RTX 5070 Ti), lava worlds about 12%. The planet shaders now skip work that can't show: cloud layers hidden by thicker cloud, mountain, snow and ice detail where there is none, and lava detail away from the lava.

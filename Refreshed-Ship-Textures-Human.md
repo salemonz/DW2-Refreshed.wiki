@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.1.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.1.3)
+- **Current version:** [1.1.4](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.1.4)
 - **Steam Workshop:** [Refreshed Ship Textures: Human](https://steamcommunity.com/sharedfiles/filedetails/?id=3848728443)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -84,7 +84,11 @@ Ambient occlusion is baked from each model: recesses, joints and the gaps betwee
 
 ## Version history
 
-**1.1.3 (2026-12-12)**
+**1.1.4 (2026-12-25)**
+- The mining ship, constructor and mining station wear more believably up close: paint is chipped and grimy along their real edges and corners instead of in specks across the flat panels. Empire colors and Ship Painter colors are updated to match.
+- Ship Painter: hull around the windows of ships and stations now takes your colors. It used to keep its original color, which showed as patches under dark color sets.
+
+**[1.1.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.1.3) (2026-12-12)**
 - Matches Refreshed Visual Effects 1.0.42: the carrier's island mast lights get their light pools back (the deck light that no longer shines lost its fitting and pool), and the gunship's masthead pool follows the light to its new spot on the hull.
 
 **[1.1.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Human-v1.1.2) (2026-12-12)**

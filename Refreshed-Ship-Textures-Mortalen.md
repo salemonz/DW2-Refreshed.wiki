@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.1.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Mortalen-v1.1.2)
+- **Current version:** [1.1.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Mortalen-v1.1.3)
 - **Steam Workshop:** [Refreshed Ship Textures: Mortalen](https://steamcommunity.com/sharedfiles/filedetails/?id=3849963484)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -80,7 +80,11 @@ Working ships show their trade: grime in the recesses, worn plate edges, docking
 
 ## Version history
 
-**1.1.2 (2026-12-12)**
+**1.1.3 (2026-12-25)**
+- The freighters, refueler, mining ship, constructor and mining station wear more believably up close: grime and chipped paint now follow the real edges and corners of their armor blocks. Empire colors and Ship Painter colors are updated to match.
+- Ship Painter: the armor above the banners, beside the spine and around small lights now takes your colors instead of staying gray.
+
+**[1.1.2](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Mortalen-v1.1.2) (2026-12-12)**
 - Matches Refreshed Visual Effects 1.0.42: the light pools and fittings on the gunship, frigate and constructor follow the lights to their new spots.
 
 **[1.1.1](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Mortalen-v1.1.1) (2026-12-12)**

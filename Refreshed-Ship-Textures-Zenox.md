@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.6](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.6)
+- **Current version:** [1.0.7](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.7)
 - **Steam Workshop:** [Refreshed Ship Textures: Zenox](https://steamcommunity.com/sharedfiles/filedetails/?id=3849264431)
 - **What it touches:** visual only. Nothing changes gameplay.
 - **Saves:** safe to add to or remove from a game in progress.
@@ -76,7 +76,11 @@ The Zenox light their ships from within, not with lamps on the hull:
 
 ## Version history
 
-**1.0.6 (2026-12-12)**
+**1.0.7 (2026-12-25)**
+- The freighters, mining ship and constructor carry light scuffs along their sharpest edges, so they read as working ships up close while the ceramic stays clean. Empire colors and Ship Painter colors are updated to match.
+- Ship Painter: ivory patches near lights and labels on civilian ships and stations now take your colors. Emblems and crystal panels that stayed partly teal now follow the empire color and the Ship Painter completely.
+
+**[1.0.6](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.6) (2026-12-12)**
 - The steady navigation lights of Refreshed Visual Effects' new lighting set now cast a soft pool of light on the ceramic and sit on small lamp fittings.
 
 **[1.0.5](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Zenox-v1.0.5) (2026-12-10)**

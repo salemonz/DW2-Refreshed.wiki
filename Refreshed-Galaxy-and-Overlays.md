@@ -66,6 +66,7 @@ The Map display button (stacked map layers) sits to the left of the game's zoom 
 - **Fuel marks:** On or Off, a drop beside each system where you have fuel. With Off, a low or empty refueling point at your colonies still shows. Only with Calm labels.
 - **Territory:** Full, Borders only (no fill, so the galaxy shows through) or Off.
 - **Ships close in:** Normal, Tactical (reticles on every ship, also **Shift + comma**) or Clean (nothing over the ships, for watching battles).
+- **Fleet names:** Yours + enemies (the default: your fleets and those of empires at war with you), All (every fleet you can identify) or Off. See [Fleet names](#fleet-names).
 - **Ship symbols:** pick a set, or press "Choose symbols..." for the symbol window, where you set each ship and station role to Full, Faded or Hidden, or pick a set. The sets: Everything; Private sector faded (the default: freighter, passenger and mining ship symbols, and mining and resort stations, at about a fifth of their strength); Private sector hidden; and Military focus (warships, fleets, spaceports and defensive bases in full, the rest faded). A ship you hover or select always shows, and hidden ships can still be clicked.
 
 "Reset to default" puts the whole window back. The launcher decides which features are on; this window decides how they look while you play.
@@ -75,6 +76,15 @@ The Map display button (stacked map layers) sits to the left of the game's zoom 
 The symbol window has a row for every ship and station role, in two columns. Each group's heading row sets the whole group at once (it shows no choice while the group is mixed), the sets run along the top ("Custom" shows when your choices match none of them), and "Reset to default" brings back Private sector faded. Choices apply in every view and to every empire, and are kept between games. Fighters and bombers have no symbols, and space creatures keep the game's own.
 
 ![The symbol window](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/symbol-window.jpg)
+
+#### Fleet names
+
+Each fleet symbol has the fleet's name beside it in its empire's color, with the fleet's mission in small text under it, so you can see who is coming and what they are up to. Names show wherever the game shows a fleet symbol and fade with it as you zoom out.
+
+- A fleet you can't identify has no name. Other empires' missions show only for fleets you have scanned.
+- The name goes to the right of the symbol, or to the left when there is no room there. Where it's crowded the mission line goes first, then the name; enemies come before your own fleets, and a fleet you select or hover is always named (unless Fleet names is Off).
+
+![Fleet names on the galaxy map](https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/fleet-names.jpg)
 
 Close in, ship symbols draw over the ship models, not under them.
 
@@ -250,7 +260,7 @@ The first switch turns the whole group off and brings back the game's own overla
 | Clearer map pings | On / Off | On | Pings as fixed-size markers: a gold ring with ticks for places waiting to be looked at, a white ring with closing brackets for things pointed at in a list, slowly turning red-orange arcs for places a list shows (such as Dangerous Locations), and rings in a message's color for its location, with a labeled arrow about a third of the screen in from the edge when off screen.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/map-pings.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/map-pings.jpg" width="320" alt="Clearer map pings"></a> |
 | Comet lines for travel and attacks | On / Off | On | Where ships go, what attacks what, and resource flows as thin lines with pulses running along them, in place of the game's wide arrows. In battles they pass under the ships.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/direction-lines.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/direction-lines.jpg" width="320" alt="Comet lines for travel and attacks"></a> |
 | Overlay shadows | On / Off | On | The same small drop shadow as the ship symbols on circles around systems, lines between systems, travel lines and arrows, the selection circle, fuel range and colony markers. |
-| Map display button | On / Off | On | A button left of the game's zoom buttons that opens the [Map display window](#the-map-display-window): labels, fuel marks, territory, ships close in and ship symbols. Off hides the button; what you chose in the window still applies.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlay-buttons.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlay-buttons.jpg" width="320" alt="Map display button"></a> |
+| Map display button | On / Off | On | A button left of the game's zoom buttons that opens the [Map display window](#the-map-display-window): labels, fuel marks, territory, ships close in, fleet names and ship symbols. Off hides the button; what you chose in the window still applies.<br><br><a href="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlay-buttons.jpg"><img src="https://raw.githubusercontent.com/wiki/salemonz/DW2-Refreshed/images/gv/settings/overlay-buttons.jpg" width="320" alt="Map display button"></a> |
 | Clearer system names | On / Off | On | Draws system names brighter, with a dark outline, so they stand out from the background. |
 
 ### Build screens
@@ -310,6 +320,9 @@ A ping returns its id (above 0). Otherwise: 0 nothing done, -1 this mod's pings 
 For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
+
+**1.0.30 (not yet released)**
+- Fleet names: each fleet symbol on the map has the fleet's name to its right (or its left when there is no room), in its empire's color, and under it the fleet's mission. By default for your fleets and those of empires at war with you; Fleet names in the Map display window can show all fleets or none. Fleets you can't identify stay unnamed, and other empires' missions show only for fleets you have scanned.
 
 **1.0.29 (2026-12-24)**
 - Fixed: a planet's rings were cut away in a box around its panel. The rings now run right up to the panel.

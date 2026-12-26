@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- **Current version:** [1.0.29](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.29)
+- **Current version:** [1.0.30](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.30)
 - **Steam Workshop:** [Refreshed Galaxy and Overlays](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109)
 - **What it touches:** visual only. Nothing here changes gameplay or game data.
 - **Existing saves:** safe to add to or remove from games in progress. Nothing from this mod is stored in your save.
@@ -321,7 +321,7 @@ For general steps, see [Troubleshooting](Troubleshooting).
 
 ## Version history
 
-**1.0.30 (not yet released)**
+**1.0.30 (2026-12-26)**
 - Fleet names: each fleet symbol on the map has the fleet's name to its right (or its left when there is no room), in its empire's color, and under it the fleet's mission. By default for your fleets and those of empires at war with you; Fleet names in the Map display window can show all fleets or none. Fleets you can't identify stay unnamed, and other empires' missions show only for fleets you have scanned.
 
 **1.0.29 (2026-12-24)**

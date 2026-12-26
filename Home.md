@@ -36,7 +36,7 @@ The **Refreshed** mods give *Distant Worlds 2* a new look and clearer informatio
 
 | Mod | What it does | Version | Steam |
 |---|---|---|---|
-| [Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays) | A better-looking galaxy, plus map overlays, ship symbols and panels that say more and stay out of the way. | [1.0.29](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.29) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109) |
+| [Refreshed Galaxy and Overlays](Refreshed-Galaxy-and-Overlays) | A better-looking galaxy, plus map overlays, ship symbols and panels that say more and stay out of the way. | [1.0.30](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.30) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3840104109) |
 | [Refreshed Planets and Stars](Refreshed-Planets-and-Stars) | Planets, stars and skies redone up close: real-looking worlds, glowing lava, city lights, blazing stars. | [1.12.3](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Planets-And-Stars-v1.12.3) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3838171190) |
 | [Refreshed Orbital Traffic](Refreshed-Orbital-Traffic) | Developed worlds come alive: civilian craft stream between traffic hubs in low orbit, to your spaceports and away into space, styled for every race. | [1.0.0](https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Orbital-Traffic-v1.0.0) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3842774959) |
 
